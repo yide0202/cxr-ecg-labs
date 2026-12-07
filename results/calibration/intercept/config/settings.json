@@ -1,0 +1,109 @@
+{
+  "task": "Topic1 Q7 intercept recalibration only",
+  "status": "PRESPECIFIED_BEFORE_FITTING",
+  "model": "formal mainline_retrain_v2 proposed; original raw logits, no old temperature correction",
+  "seeds": [
+    20260904,
+    20260905,
+    20260906,
+    20260907,
+    20260908
+  ],
+  "combinations": [
+    "001",
+    "010",
+    "100",
+    "011",
+    "101",
+    "110",
+    "111"
+  ],
+  "modality_order": [
+    "CXR",
+    "ECG",
+    "Labs"
+  ],
+  "fit_data": {
+    "split": "validation",
+    "expected_admissions": 418,
+    "role": "development calibration; previously used for checkpoint/model selection"
+  },
+  "evaluation_data": {
+    "internal251": "historically exposed retrospective evaluation",
+    "supplementary3503": "historically exposed and used to identify calibration issue; retrospective evaluation",
+    "new_unseen": "only if audit confirms eligible and never used; no claim absent evidence"
+  },
+  "fit_method": {
+    "library": "statsmodels.GLM",
+    "family": "Binomial logit",
+    "design": "intercept column of ones",
+    "offset": "original model logit, coefficient fixed at1",
+    "maxiter": 100,
+    "tol": 1E-10,
+    "regularization": false,
+    "fallback_algorithm": null,
+    "point_fits": 35,
+    "prediction_formula": "expit(z+alpha)",
+    "original_logits_preferred": true,
+    "probability_only_fallback": "clip to[1e-12,1-1e-12], log(p)-log1p(-p); count affected rows, only if logits absent"
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "evaluation_seed": 20260908,
+    "calibration_seed": 20261129,
+    "unit": "patient cluster, retain all admissions per patient",
+    "across_seeds_combinations": "identical patient draws shared",
+    "primary": "fixed alpha; same eval draws before/after; per-seed metrics then five-seed mean",
+    "secondary": "independent calibration/evaluation patient draws; refit alpha once per calibration draw and apply to matching evaluation draw; paired two-source bootstrap, not Cartesian nested draws",
+    "alpha_ci": "2000 calibration patient-cluster percentile draws; unpenalized GLM model SE also retained",
+    "invalid": "record single-class draw/fit-convergence/separation counts; original whole-cohort single-class redraw policy declared with actual count; other undefined metrics NA, never0"
+  },
+  "metrics": [
+    "mortality",
+    "mean_predicted_probability",
+    "signed_bias_predicted_minus_observed",
+    "calibration_intercept_fixed_slope1",
+    "calibration_slope_free_intercept",
+    "Brier",
+    "NLL",
+    "AUROC",
+    "AUPRC"
+  ],
+  "diagnostic_only": "Evaluation GLMs estimate calibration intercept/slope for assessment; never apply their estimates to predictions",
+  "algebraic_invariants": [
+    "CITL_after=CITL_before-alpha",
+    "calibration_slope_after=calibration_slope_before",
+    "AUROC/AUPRC unchanged for each same seed and mask; actual numerical ordering must be checked"
+  ],
+  "contrast_direction": "calibrated minus original",
+  "primary_interpretation": [
+    "Brier paired difference",
+    "signed and absolute mean risk bias",
+    "CITL proximity to0"
+  ],
+  "aggregation": [
+    "five-seed mean and sample SD of metrics, not probability ensemble",
+    "per combination",
+    "111 complete",
+    "six incomplete equal-weight macro",
+    "seven equal-weight macro"
+  ],
+  "risk_groups": "original verified bin definitions from source audit only; freeze evidence before applying calibration",
+  "seed02_analysis": [
+    "fixed original lowest-bin patients",
+    "regroup after calibration with identical original thresholds"
+  ],
+  "no_changes": [
+    "encoder",
+    "teacher",
+    "fusion",
+    "split",
+    "anchor",
+    "preprocessing",
+    "mask",
+    "paper",
+    "existing predictions"
+  ],
+  "no_training": true,
+  "no_tuning_on_eval": true
+}

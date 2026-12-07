@@ -1,0 +1,2478 @@
+{
+  "cohort_order": [
+    "train",
+    "validation",
+    "test",
+    "supplementary",
+    "excluded"
+  ],
+  "denominators": [
+    5416,
+    418,
+    251,
+    3503,
+    842
+  ],
+  "table_A15": [
+    [
+      "Characteristic",
+      "Training",
+      "Validation",
+      "Internal",
+      "Supplementary",
+      "Excluded"
+    ],
+    [
+      "Admissions, n",
+      "5,416",
+      "418",
+      "251",
+      "3,503",
+      "842"
+    ],
+    [
+      "Unique patients, n",
+      "4,891",
+      "416",
+      "249",
+      "3,295",
+      "833"
+    ],
+    [
+      "Deaths, n (%)",
+      "514\n(9.49%)",
+      "53\n(12.68%)",
+      "23\n(9.16%)",
+      "207\n(5.91%)",
+      "19\n(2.26%)"
+    ],
+    [
+      "Age, years",
+      "69\n[58, 80]",
+      "70\n[57, 81]",
+      "67\n[55, 80]",
+      "66\n[53, 79]",
+      "65\n[53, 77]"
+    ],
+    [
+      "Female, n (%)",
+      "2,365\n(43.7%)",
+      "183\n(43.8%)",
+      "93\n(37.1%)",
+      "1,621\n(46.3%)",
+      "417\n(49.5%)"
+    ],
+    [
+      "Male, n (%)",
+      "3,051\n(56.3%)",
+      "235\n(56.2%)",
+      "158\n(62.9%)",
+      "1,882\n(53.7%)",
+      "425\n(50.5%)"
+    ],
+    [
+      "Admission type, n (%)",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Ambulatory observation",
+      "14\n(0.3%)",
+      "1\n(0.2%)",
+      "0\n(0.0%)",
+      "—",
+      "—"
+    ],
+    [
+      "Direct emer.",
+      "312\n(5.8%)",
+      "22\n(5.3%)",
+      "11\n(4.4%)",
+      "—",
+      "—"
+    ],
+    [
+      "Direct observation",
+      "49\n(0.9%)",
+      "6\n(1.4%)",
+      "2\n(0.8%)",
+      "—",
+      "—"
+    ],
+    [
+      "Elective",
+      "212\n(3.9%)",
+      "14\n(3.3%)",
+      "10\n(4.0%)",
+      "—",
+      "—"
+    ],
+    [
+      "EU observation",
+      "71\n(1.3%)",
+      "4\n(1.0%)",
+      "2\n(0.8%)",
+      "—",
+      "—"
+    ],
+    [
+      "EW emer.",
+      "3,155\n(58.3%)",
+      "251\n(60.0%)",
+      "147\n(58.6%)",
+      "—",
+      "—"
+    ],
+    [
+      "Observation admit",
+      "529\n(9.8%)",
+      "49\n(11.7%)",
+      "31\n(12.4%)",
+      "—",
+      "—"
+    ],
+    [
+      "Surgical same-day admission",
+      "364\n(6.7%)",
+      "25\n(6.0%)",
+      "23\n(9.2%)",
+      "—",
+      "—"
+    ],
+    [
+      "Urgent",
+      "710\n(13.1%)",
+      "46\n(11.0%)",
+      "25\n(10.0%)",
+      "—",
+      "—"
+    ],
+    [
+      "Admission type unavailable, n",
+      "0",
+      "0",
+      "0",
+      "3,503",
+      "842"
+    ],
+    [
+      "CXR AP, n (%)",
+      "4,705\n(86.9%)",
+      "355\n(84.9%)",
+      "215\n(85.7%)",
+      "2,544\n(72.6%)",
+      "548\n(65.1%)"
+    ],
+    [
+      "CXR PA, n (%)",
+      "711\n(13.1%)",
+      "63\n(15.1%)",
+      "36\n(14.3%)",
+      "959\n(27.4%)",
+      "294\n(34.9%)"
+    ],
+    [
+      "Observed laboratory variables / 50",
+      "29\n[24, 35]",
+      "29\n[25, 35]",
+      "29\n[24, 35]",
+      "24\n[18, 29]",
+      "0\n[0, 0]"
+    ],
+    [
+      "Anchor after admission, h",
+      "38.72\n[31.18, 50.01]",
+      "38.01\n[31.14, 50.49]",
+      "36.89\n[29.70, 48.18]",
+      "14.95\n[10.22, 19.09]",
+      "10.69\n[5.46, 15.15]"
+    ]
+  ],
+  "A15_note": "Values are median [Q1, Q3] or n (% of all admissions in each column); patient counts are distinct individuals. Age follows MIMIC deidentification. AP and PA denote anteroposterior and posteroanterior CXR views. Admission type was not recorded in the supplementary extracts (—); all other reported characteristics have zero unavailable records. Laboratory counts use 50 fixed analytes before imputation. Excluded anchors denote eligibility screening, not prediction. Seventy-three patients contributed different admissions to both included and excluded groups.",
+  "table_A16": [
+    [
+      "Laboratory variable",
+      "Training\nN = 5,416",
+      "Validation\nN = 418",
+      "Internal\nN = 251",
+      "Supplementary\nN = 3,503",
+      "Excluded\nN = 842"
+    ],
+    [
+      "Base Excess",
+      "2,657 (49.1%)\n2,759 missing",
+      "200 (47.8%)\n218 missing",
+      "120 (47.8%)\n131 missing",
+      "833 (23.8%)\n2,670 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "Calculated Total CO2",
+      "2,656 (49.0%)\n2,760 missing",
+      "200 (47.8%)\n218 missing",
+      "120 (47.8%)\n131 missing",
+      "833 (23.8%)\n2,670 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "Lactate",
+      "2,853 (52.7%)\n2,563 missing",
+      "211 (50.5%)\n207 missing",
+      "129 (51.4%)\n122 missing",
+      "1,102 (31.5%)\n2,401 missing",
+      "0 (0.0%)\n842 missing"
+    ],
+    [
+      "pCO2",
+      "2,656 (49.0%)\n2,760 missing",
+      "200 (47.8%)\n218 missing",
+      "120 (47.8%)\n131 missing",
+      "833 (23.8%)\n2,670 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "pH",
+      "2,730 (50.4%)\n2,686 missing",
+      "206 (49.3%)\n212 missing",
+      "126 (50.2%)\n125 missing",
+      "879 (25.1%)\n2,624 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "pO2",
+      "2,656 (49.0%)\n2,760 missing",
+      "200 (47.8%)\n218 missing",
+      "120 (47.8%)\n131 missing",
+      "833 (23.8%)\n2,670 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "Alanine Aminotransferase (ALT)",
+      "2,514 (46.4%)\n2,902 missing",
+      "188 (45.0%)\n230 missing",
+      "105 (41.8%)\n146 missing",
+      "1,126 (32.1%)\n2,377 missing",
+      "0 (0.0%)\n842 missing"
+    ],
+    [
+      "Albumin",
+      "1,628 (30.1%)\n3,788 missing",
+      "129 (30.9%)\n289 missing",
+      "71 (28.3%)\n180 missing",
+      "688 (19.6%)\n2,815 missing",
+      "0 (0.0%)\n842 missing"
+    ],
+    [
+      "Alkaline Phosphatase",
+      "2,453 (45.3%)\n2,963 missing",
+      "183 (43.8%)\n235 missing",
+      "103 (41.0%)\n148 missing",
+      "1,106 (31.6%)\n2,397 missing",
+      "0 (0.0%)\n842 missing"
+    ],
+    [
+      "Anion Gap",
+      "5,295 (97.8%)\n121 missing",
+      "408 (97.6%)\n10 missing",
+      "247 (98.4%)\n4 missing",
+      "2,784 (79.5%)\n719 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "Aspartate Aminotransferase (AST)",
+      "2,510 (46.3%)\n2,906 missing",
+      "188 (45.0%)\n230 missing",
+      "105 (41.8%)\n146 missing",
+      "1,127 (32.2%)\n2,376 missing",
+      "0 (0.0%)\n842 missing"
+    ],
+    [
+      "Bicarbonate",
+      "5,297 (97.8%)\n119 missing",
+      "408 (97.6%)\n10 missing",
+      "247 (98.4%)\n4 missing",
+      "2,788 (79.6%)\n715 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "Bilirubin, Total",
+      "2,461 (45.4%)\n2,955 missing",
+      "186 (44.5%)\n232 missing",
+      "104 (41.4%)\n147 missing",
+      "1,097 (31.3%)\n2,406 missing",
+      "0 (0.0%)\n842 missing"
+    ],
+    [
+      "Calcium, Total",
+      "4,811 (88.8%)\n605 missing",
+      "367 (87.8%)\n51 missing",
+      "223 (88.8%)\n28 missing",
+      "2,457 (70.1%)\n1,046 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "Chloride",
+      "5,316 (98.2%)\n100 missing",
+      "411 (98.3%)\n7 missing",
+      "247 (98.4%)\n4 missing",
+      "2,845 (81.2%)\n658 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "Creatine Kinase (CK)",
+      "1,851 (34.2%)\n3,565 missing",
+      "155 (37.1%)\n263 missing",
+      "76 (30.3%)\n175 missing",
+      "837 (23.9%)\n2,666 missing",
+      "0 (0.0%)\n842 missing"
+    ],
+    [
+      "Creatinine",
+      "5,314 (98.1%)\n102 missing",
+      "410 (98.1%)\n8 missing",
+      "247 (98.4%)\n4 missing",
+      "2,820 (80.5%)\n683 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "Glucose",
+      "5,219 (96.4%)\n197 missing",
+      "407 (97.4%)\n11 missing",
+      "243 (96.8%)\n8 missing",
+      "2,759 (78.8%)\n744 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "H",
+      "507 (9.4%)\n4,909 missing",
+      "51 (12.2%)\n367 missing",
+      "37 (14.7%)\n214 missing",
+      "306 (8.7%)\n3,197 missing",
+      "0 (0.0%)\n842 missing"
+    ],
+    [
+      "I",
+      "507 (9.4%)\n4,909 missing",
+      "51 (12.2%)\n367 missing",
+      "37 (14.7%)\n214 missing",
+      "306 (8.7%)\n3,197 missing",
+      "0 (0.0%)\n842 missing"
+    ],
+    [
+      "Magnesium",
+      "4,981 (92.0%)\n435 missing",
+      "383 (91.6%)\n35 missing",
+      "231 (92.0%)\n20 missing",
+      "2,498 (71.3%)\n1,005 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "Phosphate",
+      "4,801 (88.6%)\n615 missing",
+      "368 (88.0%)\n50 missing",
+      "222 (88.4%)\n29 missing",
+      "2,446 (69.8%)\n1,057 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "Potassium",
+      "5,313 (98.1%)\n103 missing",
+      "412 (98.6%)\n6 missing",
+      "247 (98.4%)\n4 missing",
+      "2,849 (81.3%)\n654 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "Sodium",
+      "5,297 (97.8%)\n119 missing",
+      "412 (98.6%)\n6 missing",
+      "246 (98.0%)\n5 missing",
+      "2,852 (81.4%)\n651 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "Urea Nitrogen",
+      "5,310 (98.0%)\n106 missing",
+      "410 (98.1%)\n8 missing",
+      "247 (98.4%)\n4 missing",
+      "2,816 (80.4%)\n687 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "Absolute Lymphocyte Count",
+      "593 (10.9%)\n4,823 missing",
+      "55 (13.2%)\n363 missing",
+      "32 (12.7%)\n219 missing",
+      "282 (8.1%)\n3,221 missing",
+      "0 (0.0%)\n842 missing"
+    ],
+    [
+      "Basophils",
+      "1,869 (34.5%)\n3,547 missing",
+      "149 (35.6%)\n269 missing",
+      "86 (34.3%)\n165 missing",
+      "963 (27.5%)\n2,540 missing",
+      "1 (0.1%)\n841 missing"
+    ],
+    [
+      "Eosinophils",
+      "1,869 (34.5%)\n3,547 missing",
+      "149 (35.6%)\n269 missing",
+      "86 (34.3%)\n165 missing",
+      "963 (27.5%)\n2,540 missing",
+      "1 (0.1%)\n841 missing"
+    ],
+    [
+      "Hematocrit",
+      "5,265 (97.2%)\n151 missing",
+      "409 (97.8%)\n9 missing",
+      "240 (95.6%)\n11 missing",
+      "2,875 (82.1%)\n628 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "Hemoglobin",
+      "5,239 (96.7%)\n177 missing",
+      "407 (97.4%)\n11 missing",
+      "240 (95.6%)\n11 missing",
+      "2,814 (80.3%)\n689 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "INR(PT)",
+      "4,191 (77.4%)\n1,225 missing",
+      "317 (75.8%)\n101 missing",
+      "193 (76.9%)\n58 missing",
+      "1,922 (54.9%)\n1,581 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "Lymphocytes",
+      "1,869 (34.5%)\n3,547 missing",
+      "149 (35.6%)\n269 missing",
+      "86 (34.3%)\n165 missing",
+      "963 (27.5%)\n2,540 missing",
+      "1 (0.1%)\n841 missing"
+    ],
+    [
+      "MCH",
+      "5,236 (96.7%)\n180 missing",
+      "407 (97.4%)\n11 missing",
+      "240 (95.6%)\n11 missing",
+      "2,812 (80.3%)\n691 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "MCHC",
+      "5,236 (96.7%)\n180 missing",
+      "407 (97.4%)\n11 missing",
+      "240 (95.6%)\n11 missing",
+      "2,812 (80.3%)\n691 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "MCV",
+      "5,237 (96.7%)\n179 missing",
+      "407 (97.4%)\n11 missing",
+      "240 (95.6%)\n11 missing",
+      "2,813 (80.3%)\n690 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "Monocytes",
+      "1,869 (34.5%)\n3,547 missing",
+      "149 (35.6%)\n269 missing",
+      "86 (34.3%)\n165 missing",
+      "963 (27.5%)\n2,540 missing",
+      "1 (0.1%)\n841 missing"
+    ],
+    [
+      "Neutrophils",
+      "1,869 (34.5%)\n3,547 missing",
+      "149 (35.6%)\n269 missing",
+      "86 (34.3%)\n165 missing",
+      "963 (27.5%)\n2,540 missing",
+      "1 (0.1%)\n841 missing"
+    ],
+    [
+      "Platelet Count",
+      "5,243 (96.8%)\n173 missing",
+      "408 (97.6%)\n10 missing",
+      "241 (96.0%)\n10 missing",
+      "2,837 (81.0%)\n666 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "PT",
+      "4,191 (77.4%)\n1,225 missing",
+      "318 (76.1%)\n100 missing",
+      "193 (76.9%)\n58 missing",
+      "1,922 (54.9%)\n1,581 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "PTT",
+      "4,074 (75.2%)\n1,342 missing",
+      "315 (75.4%)\n103 missing",
+      "187 (74.5%)\n64 missing",
+      "1,884 (53.8%)\n1,619 missing",
+      "3 (0.4%)\n839 missing"
+    ],
+    [
+      "RDW",
+      "5,237 (96.7%)\n179 missing",
+      "407 (97.4%)\n11 missing",
+      "240 (95.6%)\n11 missing",
+      "2,813 (80.3%)\n690 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "Red Blood Cells",
+      "5,237 (96.7%)\n179 missing",
+      "407 (97.4%)\n11 missing",
+      "240 (95.6%)\n11 missing",
+      "2,813 (80.3%)\n690 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "White Blood Cells",
+      "5,238 (96.7%)\n178 missing",
+      "407 (97.4%)\n11 missing",
+      "240 (95.6%)\n11 missing",
+      "2,812 (80.3%)\n691 missing",
+      "2 (0.2%)\n840 missing"
+    ],
+    [
+      "L",
+      "507 (9.4%)\n4,909 missing",
+      "51 (12.2%)\n367 missing",
+      "37 (14.7%)\n214 missing",
+      "306 (8.7%)\n3,197 missing",
+      "0 (0.0%)\n842 missing"
+    ],
+    [
+      "Absolute Basophil Count",
+      "593 (10.9%)\n4,823 missing",
+      "55 (13.2%)\n363 missing",
+      "32 (12.7%)\n219 missing",
+      "282 (8.1%)\n3,221 missing",
+      "0 (0.0%)\n842 missing"
+    ],
+    [
+      "Absolute Eosinophil Count",
+      "593 (10.9%)\n4,823 missing",
+      "55 (13.2%)\n363 missing",
+      "32 (12.7%)\n219 missing",
+      "282 (8.1%)\n3,221 missing",
+      "0 (0.0%)\n842 missing"
+    ],
+    [
+      "Absolute Monocyte Count",
+      "593 (10.9%)\n4,823 missing",
+      "55 (13.2%)\n363 missing",
+      "32 (12.7%)\n219 missing",
+      "282 (8.1%)\n3,221 missing",
+      "0 (0.0%)\n842 missing"
+    ],
+    [
+      "Absolute Neutrophil Count",
+      "593 (10.9%)\n4,823 missing",
+      "55 (13.2%)\n363 missing",
+      "32 (12.7%)\n219 missing",
+      "282 (8.1%)\n3,221 missing",
+      "0 (0.0%)\n842 missing"
+    ],
+    [
+      "Immature Granulocytes",
+      "425 (7.8%)\n4,991 missing",
+      "36 (8.6%)\n382 missing",
+      "20 (8.0%)\n231 missing",
+      "224 (6.4%)\n3,279 missing",
+      "0 (0.0%)\n842 missing"
+    ],
+    [
+      "RDW-SD",
+      "1,624 (30.0%)\n3,792 missing",
+      "140 (33.5%)\n278 missing",
+      "82 (32.7%)\n169 missing",
+      "842 (24.0%)\n2,661 missing",
+      "1 (0.1%)\n841 missing"
+    ]
+  ],
+  "A16_note": "Each cell gives observed admissions n (% of column N), followed by missing admissions, for one of 50 fixed analytes before imputation. Availability follows the original time and unit rules. Missing denotes no eligible value at the admission’s anchor; it is distinct from unavailable cohort metadata in Table A15.",
+  "lab_details": [
+    {
+      "itemid": 50802,
+      "source_name": "Base Excess",
+      "display_name": "Base Excess",
+      "cells": {
+        "train": {
+          "observed_n": 2657,
+          "missing_n": 2759,
+          "N": 5416,
+          "pct": 49.058345642540615
+        },
+        "validation": {
+          "observed_n": 200,
+          "missing_n": 218,
+          "N": 418,
+          "pct": 47.84688995215311
+        },
+        "test": {
+          "observed_n": 120,
+          "missing_n": 131,
+          "N": 251,
+          "pct": 47.808764940239044
+        },
+        "supplementary": {
+          "observed_n": 833,
+          "missing_n": 2670,
+          "N": 3503,
+          "pct": 23.779617470739367
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 50804,
+      "source_name": "Calculated Total CO2",
+      "display_name": "Calculated Total CO2",
+      "cells": {
+        "train": {
+          "observed_n": 2656,
+          "missing_n": 2760,
+          "N": 5416,
+          "pct": 49.039881831610046
+        },
+        "validation": {
+          "observed_n": 200,
+          "missing_n": 218,
+          "N": 418,
+          "pct": 47.84688995215311
+        },
+        "test": {
+          "observed_n": 120,
+          "missing_n": 131,
+          "N": 251,
+          "pct": 47.808764940239044
+        },
+        "supplementary": {
+          "observed_n": 833,
+          "missing_n": 2670,
+          "N": 3503,
+          "pct": 23.779617470739367
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 50813,
+      "source_name": "Lactate",
+      "display_name": "Lactate",
+      "cells": {
+        "train": {
+          "observed_n": 2853,
+          "missing_n": 2563,
+          "N": 5416,
+          "pct": 52.677252584933534
+        },
+        "validation": {
+          "observed_n": 211,
+          "missing_n": 207,
+          "N": 418,
+          "pct": 50.47846889952153
+        },
+        "test": {
+          "observed_n": 129,
+          "missing_n": 122,
+          "N": 251,
+          "pct": 51.39442231075697
+        },
+        "supplementary": {
+          "observed_n": 1102,
+          "missing_n": 2401,
+          "N": 3503,
+          "pct": 31.458749643163003
+        },
+        "excluded": {
+          "observed_n": 0,
+          "missing_n": 842,
+          "N": 842,
+          "pct": 0.0
+        }
+      }
+    },
+    {
+      "itemid": 50818,
+      "source_name": "pCO2",
+      "display_name": "pCO2",
+      "cells": {
+        "train": {
+          "observed_n": 2656,
+          "missing_n": 2760,
+          "N": 5416,
+          "pct": 49.039881831610046
+        },
+        "validation": {
+          "observed_n": 200,
+          "missing_n": 218,
+          "N": 418,
+          "pct": 47.84688995215311
+        },
+        "test": {
+          "observed_n": 120,
+          "missing_n": 131,
+          "N": 251,
+          "pct": 47.808764940239044
+        },
+        "supplementary": {
+          "observed_n": 833,
+          "missing_n": 2670,
+          "N": 3503,
+          "pct": 23.779617470739367
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 50820,
+      "source_name": "pH",
+      "display_name": "pH",
+      "cells": {
+        "train": {
+          "observed_n": 2730,
+          "missing_n": 2686,
+          "N": 5416,
+          "pct": 50.40620384047267
+        },
+        "validation": {
+          "observed_n": 206,
+          "missing_n": 212,
+          "N": 418,
+          "pct": 49.282296650717704
+        },
+        "test": {
+          "observed_n": 126,
+          "missing_n": 125,
+          "N": 251,
+          "pct": 50.199203187250994
+        },
+        "supplementary": {
+          "observed_n": 879,
+          "missing_n": 2624,
+          "N": 3503,
+          "pct": 25.092777619183558
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 50821,
+      "source_name": "pO2",
+      "display_name": "pO2",
+      "cells": {
+        "train": {
+          "observed_n": 2656,
+          "missing_n": 2760,
+          "N": 5416,
+          "pct": 49.039881831610046
+        },
+        "validation": {
+          "observed_n": 200,
+          "missing_n": 218,
+          "N": 418,
+          "pct": 47.84688995215311
+        },
+        "test": {
+          "observed_n": 120,
+          "missing_n": 131,
+          "N": 251,
+          "pct": 47.808764940239044
+        },
+        "supplementary": {
+          "observed_n": 833,
+          "missing_n": 2670,
+          "N": 3503,
+          "pct": 23.779617470739367
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 50861,
+      "source_name": "Alanine Aminotransferase (ALT)",
+      "display_name": "Alanine Aminotransferase (ALT)",
+      "cells": {
+        "train": {
+          "observed_n": 2514,
+          "missing_n": 2902,
+          "N": 5416,
+          "pct": 46.41802067946824
+        },
+        "validation": {
+          "observed_n": 188,
+          "missing_n": 230,
+          "N": 418,
+          "pct": 44.97607655502392
+        },
+        "test": {
+          "observed_n": 105,
+          "missing_n": 146,
+          "N": 251,
+          "pct": 41.832669322709165
+        },
+        "supplementary": {
+          "observed_n": 1126,
+          "missing_n": 2377,
+          "N": 3503,
+          "pct": 32.14387667713389
+        },
+        "excluded": {
+          "observed_n": 0,
+          "missing_n": 842,
+          "N": 842,
+          "pct": 0.0
+        }
+      }
+    },
+    {
+      "itemid": 50862,
+      "source_name": "Albumin",
+      "display_name": "Albumin",
+      "cells": {
+        "train": {
+          "observed_n": 1628,
+          "missing_n": 3788,
+          "N": 5416,
+          "pct": 30.059084194977842
+        },
+        "validation": {
+          "observed_n": 129,
+          "missing_n": 289,
+          "N": 418,
+          "pct": 30.861244019138756
+        },
+        "test": {
+          "observed_n": 71,
+          "missing_n": 180,
+          "N": 251,
+          "pct": 28.286852589641438
+        },
+        "supplementary": {
+          "observed_n": 688,
+          "missing_n": 2815,
+          "N": 3503,
+          "pct": 19.640308307165284
+        },
+        "excluded": {
+          "observed_n": 0,
+          "missing_n": 842,
+          "N": 842,
+          "pct": 0.0
+        }
+      }
+    },
+    {
+      "itemid": 50863,
+      "source_name": "Alkaline Phosphatase",
+      "display_name": "Alkaline Phosphatase",
+      "cells": {
+        "train": {
+          "observed_n": 2453,
+          "missing_n": 2963,
+          "N": 5416,
+          "pct": 45.291728212703106
+        },
+        "validation": {
+          "observed_n": 183,
+          "missing_n": 235,
+          "N": 418,
+          "pct": 43.7799043062201
+        },
+        "test": {
+          "observed_n": 103,
+          "missing_n": 148,
+          "N": 251,
+          "pct": 41.03585657370518
+        },
+        "supplementary": {
+          "observed_n": 1106,
+          "missing_n": 2397,
+          "N": 3503,
+          "pct": 31.572937482158146
+        },
+        "excluded": {
+          "observed_n": 0,
+          "missing_n": 842,
+          "N": 842,
+          "pct": 0.0
+        }
+      }
+    },
+    {
+      "itemid": 50868,
+      "source_name": "Anion Gap",
+      "display_name": "Anion Gap",
+      "cells": {
+        "train": {
+          "observed_n": 5295,
+          "missing_n": 121,
+          "N": 5416,
+          "pct": 97.7658788774003
+        },
+        "validation": {
+          "observed_n": 408,
+          "missing_n": 10,
+          "N": 418,
+          "pct": 97.60765550239235
+        },
+        "test": {
+          "observed_n": 247,
+          "missing_n": 4,
+          "N": 251,
+          "pct": 98.40637450199203
+        },
+        "supplementary": {
+          "observed_n": 2784,
+          "missing_n": 719,
+          "N": 3503,
+          "pct": 79.47473594062232
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 50878,
+      "source_name": "Asparate Aminotransferase (AST)",
+      "display_name": "Aspartate Aminotransferase (AST)",
+      "cells": {
+        "train": {
+          "observed_n": 2510,
+          "missing_n": 2906,
+          "N": 5416,
+          "pct": 46.344165435745936
+        },
+        "validation": {
+          "observed_n": 188,
+          "missing_n": 230,
+          "N": 418,
+          "pct": 44.97607655502392
+        },
+        "test": {
+          "observed_n": 105,
+          "missing_n": 146,
+          "N": 251,
+          "pct": 41.832669322709165
+        },
+        "supplementary": {
+          "observed_n": 1127,
+          "missing_n": 2376,
+          "N": 3503,
+          "pct": 32.17242363688268
+        },
+        "excluded": {
+          "observed_n": 0,
+          "missing_n": 842,
+          "N": 842,
+          "pct": 0.0
+        }
+      }
+    },
+    {
+      "itemid": 50882,
+      "source_name": "Bicarbonate",
+      "display_name": "Bicarbonate",
+      "cells": {
+        "train": {
+          "observed_n": 5297,
+          "missing_n": 119,
+          "N": 5416,
+          "pct": 97.80280649926145
+        },
+        "validation": {
+          "observed_n": 408,
+          "missing_n": 10,
+          "N": 418,
+          "pct": 97.60765550239235
+        },
+        "test": {
+          "observed_n": 247,
+          "missing_n": 4,
+          "N": 251,
+          "pct": 98.40637450199203
+        },
+        "supplementary": {
+          "observed_n": 2788,
+          "missing_n": 715,
+          "N": 3503,
+          "pct": 79.58892377961747
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 50885,
+      "source_name": "Bilirubin, Total",
+      "display_name": "Bilirubin, Total",
+      "cells": {
+        "train": {
+          "observed_n": 2461,
+          "missing_n": 2955,
+          "N": 5416,
+          "pct": 45.43943870014771
+        },
+        "validation": {
+          "observed_n": 186,
+          "missing_n": 232,
+          "N": 418,
+          "pct": 44.49760765550239
+        },
+        "test": {
+          "observed_n": 104,
+          "missing_n": 147,
+          "N": 251,
+          "pct": 41.43426294820717
+        },
+        "supplementary": {
+          "observed_n": 1097,
+          "missing_n": 2406,
+          "N": 3503,
+          "pct": 31.316014844419072
+        },
+        "excluded": {
+          "observed_n": 0,
+          "missing_n": 842,
+          "N": 842,
+          "pct": 0.0
+        }
+      }
+    },
+    {
+      "itemid": 50893,
+      "source_name": "Calcium, Total",
+      "display_name": "Calcium, Total",
+      "cells": {
+        "train": {
+          "observed_n": 4811,
+          "missing_n": 605,
+          "N": 5416,
+          "pct": 88.82939438700149
+        },
+        "validation": {
+          "observed_n": 367,
+          "missing_n": 51,
+          "N": 418,
+          "pct": 87.79904306220095
+        },
+        "test": {
+          "observed_n": 223,
+          "missing_n": 28,
+          "N": 251,
+          "pct": 88.84462151394422
+        },
+        "supplementary": {
+          "observed_n": 2457,
+          "missing_n": 1046,
+          "N": 3503,
+          "pct": 70.13988010276906
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 50902,
+      "source_name": "Chloride",
+      "display_name": "Chloride",
+      "cells": {
+        "train": {
+          "observed_n": 5316,
+          "missing_n": 100,
+          "N": 5416,
+          "pct": 98.1536189069424
+        },
+        "validation": {
+          "observed_n": 411,
+          "missing_n": 7,
+          "N": 418,
+          "pct": 98.32535885167464
+        },
+        "test": {
+          "observed_n": 247,
+          "missing_n": 4,
+          "N": 251,
+          "pct": 98.40637450199203
+        },
+        "supplementary": {
+          "observed_n": 2845,
+          "missing_n": 658,
+          "N": 3503,
+          "pct": 81.21610048529831
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 50910,
+      "source_name": "Creatine Kinase (CK)",
+      "display_name": "Creatine Kinase (CK)",
+      "cells": {
+        "train": {
+          "observed_n": 1851,
+          "missing_n": 3565,
+          "N": 5416,
+          "pct": 34.17651403249631
+        },
+        "validation": {
+          "observed_n": 155,
+          "missing_n": 263,
+          "N": 418,
+          "pct": 37.08133971291866
+        },
+        "test": {
+          "observed_n": 76,
+          "missing_n": 175,
+          "N": 251,
+          "pct": 30.278884462151396
+        },
+        "supplementary": {
+          "observed_n": 837,
+          "missing_n": 2666,
+          "N": 3503,
+          "pct": 23.893805309734514
+        },
+        "excluded": {
+          "observed_n": 0,
+          "missing_n": 842,
+          "N": 842,
+          "pct": 0.0
+        }
+      }
+    },
+    {
+      "itemid": 50912,
+      "source_name": "Creatinine",
+      "display_name": "Creatinine",
+      "cells": {
+        "train": {
+          "observed_n": 5314,
+          "missing_n": 102,
+          "N": 5416,
+          "pct": 98.11669128508123
+        },
+        "validation": {
+          "observed_n": 410,
+          "missing_n": 8,
+          "N": 418,
+          "pct": 98.08612440191388
+        },
+        "test": {
+          "observed_n": 247,
+          "missing_n": 4,
+          "N": 251,
+          "pct": 98.40637450199203
+        },
+        "supplementary": {
+          "observed_n": 2820,
+          "missing_n": 683,
+          "N": 3503,
+          "pct": 80.50242649157865
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 50931,
+      "source_name": "Glucose",
+      "display_name": "Glucose",
+      "cells": {
+        "train": {
+          "observed_n": 5219,
+          "missing_n": 197,
+          "N": 5416,
+          "pct": 96.3626292466765
+        },
+        "validation": {
+          "observed_n": 407,
+          "missing_n": 11,
+          "N": 418,
+          "pct": 97.36842105263158
+        },
+        "test": {
+          "observed_n": 243,
+          "missing_n": 8,
+          "N": 251,
+          "pct": 96.81274900398407
+        },
+        "supplementary": {
+          "observed_n": 2759,
+          "missing_n": 744,
+          "N": 3503,
+          "pct": 78.76106194690266
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 50934,
+      "source_name": "H",
+      "display_name": "H",
+      "cells": {
+        "train": {
+          "observed_n": 507,
+          "missing_n": 4909,
+          "N": 5416,
+          "pct": 9.361152141802068
+        },
+        "validation": {
+          "observed_n": 51,
+          "missing_n": 367,
+          "N": 418,
+          "pct": 12.200956937799043
+        },
+        "test": {
+          "observed_n": 37,
+          "missing_n": 214,
+          "N": 251,
+          "pct": 14.741035856573706
+        },
+        "supplementary": {
+          "observed_n": 306,
+          "missing_n": 3197,
+          "N": 3503,
+          "pct": 8.735369683128747
+        },
+        "excluded": {
+          "observed_n": 0,
+          "missing_n": 842,
+          "N": 842,
+          "pct": 0.0
+        }
+      }
+    },
+    {
+      "itemid": 50947,
+      "source_name": "I",
+      "display_name": "I",
+      "cells": {
+        "train": {
+          "observed_n": 507,
+          "missing_n": 4909,
+          "N": 5416,
+          "pct": 9.361152141802068
+        },
+        "validation": {
+          "observed_n": 51,
+          "missing_n": 367,
+          "N": 418,
+          "pct": 12.200956937799043
+        },
+        "test": {
+          "observed_n": 37,
+          "missing_n": 214,
+          "N": 251,
+          "pct": 14.741035856573706
+        },
+        "supplementary": {
+          "observed_n": 306,
+          "missing_n": 3197,
+          "N": 3503,
+          "pct": 8.735369683128747
+        },
+        "excluded": {
+          "observed_n": 0,
+          "missing_n": 842,
+          "N": 842,
+          "pct": 0.0
+        }
+      }
+    },
+    {
+      "itemid": 50960,
+      "source_name": "Magnesium",
+      "display_name": "Magnesium",
+      "cells": {
+        "train": {
+          "observed_n": 4981,
+          "missing_n": 435,
+          "N": 5416,
+          "pct": 91.9682422451994
+        },
+        "validation": {
+          "observed_n": 383,
+          "missing_n": 35,
+          "N": 418,
+          "pct": 91.6267942583732
+        },
+        "test": {
+          "observed_n": 231,
+          "missing_n": 20,
+          "N": 251,
+          "pct": 92.03187250996015
+        },
+        "supplementary": {
+          "observed_n": 2498,
+          "missing_n": 1005,
+          "N": 3503,
+          "pct": 71.31030545246931
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 50970,
+      "source_name": "Phosphate",
+      "display_name": "Phosphate",
+      "cells": {
+        "train": {
+          "observed_n": 4801,
+          "missing_n": 615,
+          "N": 5416,
+          "pct": 88.64475627769572
+        },
+        "validation": {
+          "observed_n": 368,
+          "missing_n": 50,
+          "N": 418,
+          "pct": 88.03827751196172
+        },
+        "test": {
+          "observed_n": 222,
+          "missing_n": 29,
+          "N": 251,
+          "pct": 88.44621513944223
+        },
+        "supplementary": {
+          "observed_n": 2446,
+          "missing_n": 1057,
+          "N": 3503,
+          "pct": 69.8258635455324
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 50971,
+      "source_name": "Potassium",
+      "display_name": "Potassium",
+      "cells": {
+        "train": {
+          "observed_n": 5313,
+          "missing_n": 103,
+          "N": 5416,
+          "pct": 98.09822747415066
+        },
+        "validation": {
+          "observed_n": 412,
+          "missing_n": 6,
+          "N": 418,
+          "pct": 98.56459330143541
+        },
+        "test": {
+          "observed_n": 247,
+          "missing_n": 4,
+          "N": 251,
+          "pct": 98.40637450199203
+        },
+        "supplementary": {
+          "observed_n": 2849,
+          "missing_n": 654,
+          "N": 3503,
+          "pct": 81.33028832429346
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 50983,
+      "source_name": "Sodium",
+      "display_name": "Sodium",
+      "cells": {
+        "train": {
+          "observed_n": 5297,
+          "missing_n": 119,
+          "N": 5416,
+          "pct": 97.80280649926145
+        },
+        "validation": {
+          "observed_n": 412,
+          "missing_n": 6,
+          "N": 418,
+          "pct": 98.56459330143541
+        },
+        "test": {
+          "observed_n": 246,
+          "missing_n": 5,
+          "N": 251,
+          "pct": 98.00796812749005
+        },
+        "supplementary": {
+          "observed_n": 2852,
+          "missing_n": 651,
+          "N": 3503,
+          "pct": 81.41592920353983
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 51006,
+      "source_name": "Urea Nitrogen",
+      "display_name": "Urea Nitrogen",
+      "cells": {
+        "train": {
+          "observed_n": 5310,
+          "missing_n": 106,
+          "N": 5416,
+          "pct": 98.04283604135894
+        },
+        "validation": {
+          "observed_n": 410,
+          "missing_n": 8,
+          "N": 418,
+          "pct": 98.08612440191388
+        },
+        "test": {
+          "observed_n": 247,
+          "missing_n": 4,
+          "N": 251,
+          "pct": 98.40637450199203
+        },
+        "supplementary": {
+          "observed_n": 2816,
+          "missing_n": 687,
+          "N": 3503,
+          "pct": 80.3882386525835
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 51133,
+      "source_name": "Absolute Lymphocyte Count",
+      "display_name": "Absolute Lymphocyte Count",
+      "cells": {
+        "train": {
+          "observed_n": 593,
+          "missing_n": 4823,
+          "N": 5416,
+          "pct": 10.94903988183161
+        },
+        "validation": {
+          "observed_n": 55,
+          "missing_n": 363,
+          "N": 418,
+          "pct": 13.157894736842104
+        },
+        "test": {
+          "observed_n": 32,
+          "missing_n": 219,
+          "N": 251,
+          "pct": 12.749003984063744
+        },
+        "supplementary": {
+          "observed_n": 282,
+          "missing_n": 3221,
+          "N": 3503,
+          "pct": 8.050242649157864
+        },
+        "excluded": {
+          "observed_n": 0,
+          "missing_n": 842,
+          "N": 842,
+          "pct": 0.0
+        }
+      }
+    },
+    {
+      "itemid": 51146,
+      "source_name": "Basophils",
+      "display_name": "Basophils",
+      "cells": {
+        "train": {
+          "observed_n": 1869,
+          "missing_n": 3547,
+          "N": 5416,
+          "pct": 34.50886262924668
+        },
+        "validation": {
+          "observed_n": 149,
+          "missing_n": 269,
+          "N": 418,
+          "pct": 35.645933014354064
+        },
+        "test": {
+          "observed_n": 86,
+          "missing_n": 165,
+          "N": 251,
+          "pct": 34.26294820717131
+        },
+        "supplementary": {
+          "observed_n": 963,
+          "missing_n": 2540,
+          "N": 3503,
+          "pct": 27.490722238081645
+        },
+        "excluded": {
+          "observed_n": 1,
+          "missing_n": 841,
+          "N": 842,
+          "pct": 0.11876484560570072
+        }
+      }
+    },
+    {
+      "itemid": 51200,
+      "source_name": "Eosinophils",
+      "display_name": "Eosinophils",
+      "cells": {
+        "train": {
+          "observed_n": 1869,
+          "missing_n": 3547,
+          "N": 5416,
+          "pct": 34.50886262924668
+        },
+        "validation": {
+          "observed_n": 149,
+          "missing_n": 269,
+          "N": 418,
+          "pct": 35.645933014354064
+        },
+        "test": {
+          "observed_n": 86,
+          "missing_n": 165,
+          "N": 251,
+          "pct": 34.26294820717131
+        },
+        "supplementary": {
+          "observed_n": 963,
+          "missing_n": 2540,
+          "N": 3503,
+          "pct": 27.490722238081645
+        },
+        "excluded": {
+          "observed_n": 1,
+          "missing_n": 841,
+          "N": 842,
+          "pct": 0.11876484560570072
+        }
+      }
+    },
+    {
+      "itemid": 51221,
+      "source_name": "Hematocrit",
+      "display_name": "Hematocrit",
+      "cells": {
+        "train": {
+          "observed_n": 5265,
+          "missing_n": 151,
+          "N": 5416,
+          "pct": 97.21196454948301
+        },
+        "validation": {
+          "observed_n": 409,
+          "missing_n": 9,
+          "N": 418,
+          "pct": 97.84688995215312
+        },
+        "test": {
+          "observed_n": 240,
+          "missing_n": 11,
+          "N": 251,
+          "pct": 95.61752988047809
+        },
+        "supplementary": {
+          "observed_n": 2875,
+          "missing_n": 628,
+          "N": 3503,
+          "pct": 82.07250927776192
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 51222,
+      "source_name": "Hemoglobin",
+      "display_name": "Hemoglobin",
+      "cells": {
+        "train": {
+          "observed_n": 5239,
+          "missing_n": 177,
+          "N": 5416,
+          "pct": 96.73190546528804
+        },
+        "validation": {
+          "observed_n": 407,
+          "missing_n": 11,
+          "N": 418,
+          "pct": 97.36842105263158
+        },
+        "test": {
+          "observed_n": 240,
+          "missing_n": 11,
+          "N": 251,
+          "pct": 95.61752988047809
+        },
+        "supplementary": {
+          "observed_n": 2814,
+          "missing_n": 689,
+          "N": 3503,
+          "pct": 80.33114473308592
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 51237,
+      "source_name": "INR(PT)",
+      "display_name": "INR(PT)",
+      "cells": {
+        "train": {
+          "observed_n": 4191,
+          "missing_n": 1225,
+          "N": 5416,
+          "pct": 77.38183161004432
+        },
+        "validation": {
+          "observed_n": 317,
+          "missing_n": 101,
+          "N": 418,
+          "pct": 75.83732057416267
+        },
+        "test": {
+          "observed_n": 193,
+          "missing_n": 58,
+          "N": 251,
+          "pct": 76.89243027888446
+        },
+        "supplementary": {
+          "observed_n": 1922,
+          "missing_n": 1581,
+          "N": 3503,
+          "pct": 54.86725663716814
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 51244,
+      "source_name": "Lymphocytes",
+      "display_name": "Lymphocytes",
+      "cells": {
+        "train": {
+          "observed_n": 1869,
+          "missing_n": 3547,
+          "N": 5416,
+          "pct": 34.50886262924668
+        },
+        "validation": {
+          "observed_n": 149,
+          "missing_n": 269,
+          "N": 418,
+          "pct": 35.645933014354064
+        },
+        "test": {
+          "observed_n": 86,
+          "missing_n": 165,
+          "N": 251,
+          "pct": 34.26294820717131
+        },
+        "supplementary": {
+          "observed_n": 963,
+          "missing_n": 2540,
+          "N": 3503,
+          "pct": 27.490722238081645
+        },
+        "excluded": {
+          "observed_n": 1,
+          "missing_n": 841,
+          "N": 842,
+          "pct": 0.11876484560570072
+        }
+      }
+    },
+    {
+      "itemid": 51248,
+      "source_name": "MCH",
+      "display_name": "MCH",
+      "cells": {
+        "train": {
+          "observed_n": 5236,
+          "missing_n": 180,
+          "N": 5416,
+          "pct": 96.67651403249631
+        },
+        "validation": {
+          "observed_n": 407,
+          "missing_n": 11,
+          "N": 418,
+          "pct": 97.36842105263158
+        },
+        "test": {
+          "observed_n": 240,
+          "missing_n": 11,
+          "N": 251,
+          "pct": 95.61752988047809
+        },
+        "supplementary": {
+          "observed_n": 2812,
+          "missing_n": 691,
+          "N": 3503,
+          "pct": 80.27405081358835
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 51249,
+      "source_name": "MCHC",
+      "display_name": "MCHC",
+      "cells": {
+        "train": {
+          "observed_n": 5236,
+          "missing_n": 180,
+          "N": 5416,
+          "pct": 96.67651403249631
+        },
+        "validation": {
+          "observed_n": 407,
+          "missing_n": 11,
+          "N": 418,
+          "pct": 97.36842105263158
+        },
+        "test": {
+          "observed_n": 240,
+          "missing_n": 11,
+          "N": 251,
+          "pct": 95.61752988047809
+        },
+        "supplementary": {
+          "observed_n": 2812,
+          "missing_n": 691,
+          "N": 3503,
+          "pct": 80.27405081358835
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 51250,
+      "source_name": "MCV",
+      "display_name": "MCV",
+      "cells": {
+        "train": {
+          "observed_n": 5237,
+          "missing_n": 179,
+          "N": 5416,
+          "pct": 96.69497784342688
+        },
+        "validation": {
+          "observed_n": 407,
+          "missing_n": 11,
+          "N": 418,
+          "pct": 97.36842105263158
+        },
+        "test": {
+          "observed_n": 240,
+          "missing_n": 11,
+          "N": 251,
+          "pct": 95.61752988047809
+        },
+        "supplementary": {
+          "observed_n": 2813,
+          "missing_n": 690,
+          "N": 3503,
+          "pct": 80.30259777333714
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 51254,
+      "source_name": "Monocytes",
+      "display_name": "Monocytes",
+      "cells": {
+        "train": {
+          "observed_n": 1869,
+          "missing_n": 3547,
+          "N": 5416,
+          "pct": 34.50886262924668
+        },
+        "validation": {
+          "observed_n": 149,
+          "missing_n": 269,
+          "N": 418,
+          "pct": 35.645933014354064
+        },
+        "test": {
+          "observed_n": 86,
+          "missing_n": 165,
+          "N": 251,
+          "pct": 34.26294820717131
+        },
+        "supplementary": {
+          "observed_n": 963,
+          "missing_n": 2540,
+          "N": 3503,
+          "pct": 27.490722238081645
+        },
+        "excluded": {
+          "observed_n": 1,
+          "missing_n": 841,
+          "N": 842,
+          "pct": 0.11876484560570072
+        }
+      }
+    },
+    {
+      "itemid": 51256,
+      "source_name": "Neutrophils",
+      "display_name": "Neutrophils",
+      "cells": {
+        "train": {
+          "observed_n": 1869,
+          "missing_n": 3547,
+          "N": 5416,
+          "pct": 34.50886262924668
+        },
+        "validation": {
+          "observed_n": 149,
+          "missing_n": 269,
+          "N": 418,
+          "pct": 35.645933014354064
+        },
+        "test": {
+          "observed_n": 86,
+          "missing_n": 165,
+          "N": 251,
+          "pct": 34.26294820717131
+        },
+        "supplementary": {
+          "observed_n": 963,
+          "missing_n": 2540,
+          "N": 3503,
+          "pct": 27.490722238081645
+        },
+        "excluded": {
+          "observed_n": 1,
+          "missing_n": 841,
+          "N": 842,
+          "pct": 0.11876484560570072
+        }
+      }
+    },
+    {
+      "itemid": 51265,
+      "source_name": "Platelet Count",
+      "display_name": "Platelet Count",
+      "cells": {
+        "train": {
+          "observed_n": 5243,
+          "missing_n": 173,
+          "N": 5416,
+          "pct": 96.80576070901033
+        },
+        "validation": {
+          "observed_n": 408,
+          "missing_n": 10,
+          "N": 418,
+          "pct": 97.60765550239235
+        },
+        "test": {
+          "observed_n": 241,
+          "missing_n": 10,
+          "N": 251,
+          "pct": 96.01593625498009
+        },
+        "supplementary": {
+          "observed_n": 2837,
+          "missing_n": 666,
+          "N": 3503,
+          "pct": 80.98772480730803
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 51274,
+      "source_name": "PT",
+      "display_name": "PT",
+      "cells": {
+        "train": {
+          "observed_n": 4191,
+          "missing_n": 1225,
+          "N": 5416,
+          "pct": 77.38183161004432
+        },
+        "validation": {
+          "observed_n": 318,
+          "missing_n": 100,
+          "N": 418,
+          "pct": 76.07655502392345
+        },
+        "test": {
+          "observed_n": 193,
+          "missing_n": 58,
+          "N": 251,
+          "pct": 76.89243027888446
+        },
+        "supplementary": {
+          "observed_n": 1922,
+          "missing_n": 1581,
+          "N": 3503,
+          "pct": 54.86725663716814
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 51275,
+      "source_name": "PTT",
+      "display_name": "PTT",
+      "cells": {
+        "train": {
+          "observed_n": 4074,
+          "missing_n": 1342,
+          "N": 5416,
+          "pct": 75.22156573116692
+        },
+        "validation": {
+          "observed_n": 315,
+          "missing_n": 103,
+          "N": 418,
+          "pct": 75.35885167464114
+        },
+        "test": {
+          "observed_n": 187,
+          "missing_n": 64,
+          "N": 251,
+          "pct": 74.5019920318725
+        },
+        "supplementary": {
+          "observed_n": 1884,
+          "missing_n": 1619,
+          "N": 3503,
+          "pct": 53.78247216671424
+        },
+        "excluded": {
+          "observed_n": 3,
+          "missing_n": 839,
+          "N": 842,
+          "pct": 0.35629453681710216
+        }
+      }
+    },
+    {
+      "itemid": 51277,
+      "source_name": "RDW",
+      "display_name": "RDW",
+      "cells": {
+        "train": {
+          "observed_n": 5237,
+          "missing_n": 179,
+          "N": 5416,
+          "pct": 96.69497784342688
+        },
+        "validation": {
+          "observed_n": 407,
+          "missing_n": 11,
+          "N": 418,
+          "pct": 97.36842105263158
+        },
+        "test": {
+          "observed_n": 240,
+          "missing_n": 11,
+          "N": 251,
+          "pct": 95.61752988047809
+        },
+        "supplementary": {
+          "observed_n": 2813,
+          "missing_n": 690,
+          "N": 3503,
+          "pct": 80.30259777333714
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 51279,
+      "source_name": "Red Blood Cells",
+      "display_name": "Red Blood Cells",
+      "cells": {
+        "train": {
+          "observed_n": 5237,
+          "missing_n": 179,
+          "N": 5416,
+          "pct": 96.69497784342688
+        },
+        "validation": {
+          "observed_n": 407,
+          "missing_n": 11,
+          "N": 418,
+          "pct": 97.36842105263158
+        },
+        "test": {
+          "observed_n": 240,
+          "missing_n": 11,
+          "N": 251,
+          "pct": 95.61752988047809
+        },
+        "supplementary": {
+          "observed_n": 2813,
+          "missing_n": 690,
+          "N": 3503,
+          "pct": 80.30259777333714
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 51301,
+      "source_name": "White Blood Cells",
+      "display_name": "White Blood Cells",
+      "cells": {
+        "train": {
+          "observed_n": 5238,
+          "missing_n": 178,
+          "N": 5416,
+          "pct": 96.71344165435745
+        },
+        "validation": {
+          "observed_n": 407,
+          "missing_n": 11,
+          "N": 418,
+          "pct": 97.36842105263158
+        },
+        "test": {
+          "observed_n": 240,
+          "missing_n": 11,
+          "N": 251,
+          "pct": 95.61752988047809
+        },
+        "supplementary": {
+          "observed_n": 2812,
+          "missing_n": 691,
+          "N": 3503,
+          "pct": 80.27405081358835
+        },
+        "excluded": {
+          "observed_n": 2,
+          "missing_n": 840,
+          "N": 842,
+          "pct": 0.23752969121140144
+        }
+      }
+    },
+    {
+      "itemid": 51678,
+      "source_name": "L",
+      "display_name": "L",
+      "cells": {
+        "train": {
+          "observed_n": 507,
+          "missing_n": 4909,
+          "N": 5416,
+          "pct": 9.361152141802068
+        },
+        "validation": {
+          "observed_n": 51,
+          "missing_n": 367,
+          "N": 418,
+          "pct": 12.200956937799043
+        },
+        "test": {
+          "observed_n": 37,
+          "missing_n": 214,
+          "N": 251,
+          "pct": 14.741035856573706
+        },
+        "supplementary": {
+          "observed_n": 306,
+          "missing_n": 3197,
+          "N": 3503,
+          "pct": 8.735369683128747
+        },
+        "excluded": {
+          "observed_n": 0,
+          "missing_n": 842,
+          "N": 842,
+          "pct": 0.0
+        }
+      }
+    },
+    {
+      "itemid": 52069,
+      "source_name": "Absolute Basophil Count",
+      "display_name": "Absolute Basophil Count",
+      "cells": {
+        "train": {
+          "observed_n": 593,
+          "missing_n": 4823,
+          "N": 5416,
+          "pct": 10.94903988183161
+        },
+        "validation": {
+          "observed_n": 55,
+          "missing_n": 363,
+          "N": 418,
+          "pct": 13.157894736842104
+        },
+        "test": {
+          "observed_n": 32,
+          "missing_n": 219,
+          "N": 251,
+          "pct": 12.749003984063744
+        },
+        "supplementary": {
+          "observed_n": 282,
+          "missing_n": 3221,
+          "N": 3503,
+          "pct": 8.050242649157864
+        },
+        "excluded": {
+          "observed_n": 0,
+          "missing_n": 842,
+          "N": 842,
+          "pct": 0.0
+        }
+      }
+    },
+    {
+      "itemid": 52073,
+      "source_name": "Absolute Eosinophil Count",
+      "display_name": "Absolute Eosinophil Count",
+      "cells": {
+        "train": {
+          "observed_n": 593,
+          "missing_n": 4823,
+          "N": 5416,
+          "pct": 10.94903988183161
+        },
+        "validation": {
+          "observed_n": 55,
+          "missing_n": 363,
+          "N": 418,
+          "pct": 13.157894736842104
+        },
+        "test": {
+          "observed_n": 32,
+          "missing_n": 219,
+          "N": 251,
+          "pct": 12.749003984063744
+        },
+        "supplementary": {
+          "observed_n": 282,
+          "missing_n": 3221,
+          "N": 3503,
+          "pct": 8.050242649157864
+        },
+        "excluded": {
+          "observed_n": 0,
+          "missing_n": 842,
+          "N": 842,
+          "pct": 0.0
+        }
+      }
+    },
+    {
+      "itemid": 52074,
+      "source_name": "Absolute Monocyte Count",
+      "display_name": "Absolute Monocyte Count",
+      "cells": {
+        "train": {
+          "observed_n": 593,
+          "missing_n": 4823,
+          "N": 5416,
+          "pct": 10.94903988183161
+        },
+        "validation": {
+          "observed_n": 55,
+          "missing_n": 363,
+          "N": 418,
+          "pct": 13.157894736842104
+        },
+        "test": {
+          "observed_n": 32,
+          "missing_n": 219,
+          "N": 251,
+          "pct": 12.749003984063744
+        },
+        "supplementary": {
+          "observed_n": 282,
+          "missing_n": 3221,
+          "N": 3503,
+          "pct": 8.050242649157864
+        },
+        "excluded": {
+          "observed_n": 0,
+          "missing_n": 842,
+          "N": 842,
+          "pct": 0.0
+        }
+      }
+    },
+    {
+      "itemid": 52075,
+      "source_name": "Absolute Neutrophil Count",
+      "display_name": "Absolute Neutrophil Count",
+      "cells": {
+        "train": {
+          "observed_n": 593,
+          "missing_n": 4823,
+          "N": 5416,
+          "pct": 10.94903988183161
+        },
+        "validation": {
+          "observed_n": 55,
+          "missing_n": 363,
+          "N": 418,
+          "pct": 13.157894736842104
+        },
+        "test": {
+          "observed_n": 32,
+          "missing_n": 219,
+          "N": 251,
+          "pct": 12.749003984063744
+        },
+        "supplementary": {
+          "observed_n": 282,
+          "missing_n": 3221,
+          "N": 3503,
+          "pct": 8.050242649157864
+        },
+        "excluded": {
+          "observed_n": 0,
+          "missing_n": 842,
+          "N": 842,
+          "pct": 0.0
+        }
+      }
+    },
+    {
+      "itemid": 52135,
+      "source_name": "Immature Granulocytes",
+      "display_name": "Immature Granulocytes",
+      "cells": {
+        "train": {
+          "observed_n": 425,
+          "missing_n": 4991,
+          "N": 5416,
+          "pct": 7.847119645494831
+        },
+        "validation": {
+          "observed_n": 36,
+          "missing_n": 382,
+          "N": 418,
+          "pct": 8.61244019138756
+        },
+        "test": {
+          "observed_n": 20,
+          "missing_n": 231,
+          "N": 251,
+          "pct": 7.968127490039841
+        },
+        "supplementary": {
+          "observed_n": 224,
+          "missing_n": 3279,
+          "N": 3503,
+          "pct": 6.394518983728233
+        },
+        "excluded": {
+          "observed_n": 0,
+          "missing_n": 842,
+          "N": 842,
+          "pct": 0.0
+        }
+      }
+    },
+    {
+      "itemid": 52172,
+      "source_name": "RDW-SD",
+      "display_name": "RDW-SD",
+      "cells": {
+        "train": {
+          "observed_n": 1624,
+          "missing_n": 3792,
+          "N": 5416,
+          "pct": 29.98522895125554
+        },
+        "validation": {
+          "observed_n": 140,
+          "missing_n": 278,
+          "N": 418,
+          "pct": 33.49282296650718
+        },
+        "test": {
+          "observed_n": 82,
+          "missing_n": 169,
+          "N": 251,
+          "pct": 32.669322709163346
+        },
+        "supplementary": {
+          "observed_n": 842,
+          "missing_n": 2661,
+          "N": 3503,
+          "pct": 24.036540108478448
+        },
+        "excluded": {
+          "observed_n": 1,
+          "missing_n": 841,
+          "N": 842,
+          "pct": 0.11876484560570072
+        }
+      }
+    }
+  ],
+  "admission_type_labels": {
+    "AMBULATORY OBSERVATION": "Ambulatory observation",
+    "DIRECT EMER.": "Direct emer.",
+    "DIRECT OBSERVATION": "Direct observation",
+    "ELECTIVE": "Elective",
+    "EU OBSERVATION": "EU observation",
+    "EW EMER.": "EW emer.",
+    "OBSERVATION ADMIT": "Observation admit",
+    "SURGICAL SAME DAY ADMISSION": "Surgical same-day admission",
+    "URGENT": "Urgent"
+  },
+  "method": {
+    "continuous": "median [Q1,Q3], linear quantiles",
+    "categorical": "n (% total admissions)",
+    "patient_counts": "distinct subjects per group; supplementary and excluded overlap in 73 subjects",
+    "unavailable": "not estimated; admission_type supplementary/excluded absent from saved extracts",
+    "no_p_values": true,
+    "no_new_cohort": true,
+    "no_training": true
+  }
+}

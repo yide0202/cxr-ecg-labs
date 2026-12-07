@@ -1,0 +1,356 @@
+{
+  "schema_version": 1,
+  "purpose": "Distributable source-recipe metadata for manuscript Tables A6 and A11; no patient-level data or model weights",
+  "audit_date": "2026-11-04",
+  "derivation": "Executable fields extracted from the already-verified actual_config of all 15 checkpoints; code-resolved behavior explicitly separated.",
+  "cohort": {
+    "version": "g3_storetime",
+    "target": "hospital_expire_flag",
+    "train_admissions": 5416,
+    "train_patients": 4891,
+    "train_positive_admissions": 514,
+    "validation_admissions": 418,
+    "validation_patients": 416,
+    "validation_positive_admissions": 53
+  },
+  "common_checkpoint_rule": {
+    "metric": "validation average precision (non-interpolated AUPRC)",
+    "improvement": "score > best + min_delta; all actual_config min_delta values are 0",
+    "exact_tie": "retain the earlier best checkpoint",
+    "early_stopping": "stop once epoch >= min_epochs and consecutive nonimproving epochs >= patience",
+    "minimum_epoch_meaning": "min_epochs constrains stopping, not eligibility to be selected as best",
+    "scheduler_monitor": "unweighted validation BCE loss, not validation average precision",
+    "evidence": [
+      "src/training/trainer.py:115-136",
+      "src/training/unimodal_locked.py:62-70",
+      "src/evaluation/evaluator.py:10-38"
+    ]
+  },
+  "preprocessing_fit_scope": {
+    "CXR": "Fixed ImageNet constants; selected recipe uses no augmentation",
+    "ECG": "G3 train-only per-lead population mean/std; fit list matches 5416 training admissions; no filtering",
+    "Labs": "G3 train-only quantile clipping, median imputation, then mean/std of imputed values; fixed observed-value indicators",
+    "evidence": []
+  },
+  "recipes": [
+    {
+      "recipe_id": "C2",
+      "modality": "CXR",
+      "registry_json_pointer": "/sources/seed01/C2/actual_config",
+      "actual_config_fields": {
+        "model": "resnet50",
+        "weight_source": "torchvision.ResNet50_Weights.IMAGENET1K_V1",
+        "resolution": 224,
+        "augmentation": false,
+        "freeze_epochs": 2,
+        "freeze_strategy": "head_only",
+        "cxr_scope": "layer4",
+        "optimizer": "Adam",
+        "learning_rate": 0.00002951,
+        "betas": [
+          0.9,
+          0.9
+        ],
+        "weight_decay": 0.0,
+        "batch_size": 16,
+        "num_workers": 2,
+        "max_epochs": 50,
+        "patience": 15,
+        "min_epochs": 7,
+        "min_delta": 0.0,
+        "scheduler": "ReduceLROnPlateau",
+        "scheduler_factor": 0.5,
+        "scheduler_patience": 10,
+        "gradient_clip_norm": 1.0,
+        "amp": true,
+        "max_amp_skips_per_epoch": 5,
+        "pos_weight": 9.536964980544747,
+        "weighted_sampler": false,
+        "selection_metric": "validation_AUPRC",
+        "prediction_threshold": 0.5,
+        "evaluation_loss": "unweighted_BCEWithLogits",
+        "test_access": false,
+        "train_rows": 5416,
+        "train_positive": 514,
+        "data_revision": "g3_matched_v1"
+      },
+      "all_five_seed_executable_config_fields_equal": true,
+      "seed_labels": [
+        "seed01",
+        "seed02",
+        "seed03",
+        "seed04",
+        "seed05"
+      ],
+      "seeds": [
+        20260904,
+        20260905,
+        20260906,
+        20260907,
+        20260908
+      ],
+      "source_run_ids": [
+        "cxr_layer4_seed01",
+        "cxr_layer4_seed02",
+        "cxr_layer4_seed03",
+        "cxr_layer4_seed04",
+        "cxr_layer4_seed05"
+      ],
+      "code_resolved_behavior": {
+        "loss": "mean BCEWithLogitsLoss with actual_config.pos_weight",
+        "initialization": "ImageNet1K V1 backbone; new PyTorch Linear mortality head",
+        "trainable_scope": "Epochs 1-2: head only; epoch 3 onward: layer4 plus head; other parameters and BN buffers frozen",
+        "evidence": [
+          "src/training/trainer.py:35-36",
+          "src/models/cxr_baseline.py:12-24",
+          "src/training/u09_sensitivity.py:320-333"
+        ]
+      },
+      "entrypoints_relative_to_archive_root": {
+        "training": "src/training/u09_sensitivity.py",
+        "model": "src/models/cxr_baseline.py",
+        "loader": "src/data/u09_sensitivity_loader.py",
+        "preprocessing": "src/data/cxr_val_transform.py",
+        "plan": "05_configs/u09_sensitivity_v1/plan.json"
+      },
+      "selected_epochs": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "completed_epochs": [
+        18,
+        18,
+        18,
+        18,
+        18
+      ]
+    },
+    {
+      "recipe_id": "E0",
+      "modality": "ECG",
+      "registry_json_pointer": "/sources/seed01/E0/actual_config",
+      "actual_config_fields": {
+        "model": "cava_ribeiro_resnet1d",
+        "initialization": "official_PyTorch_random_initialization_no_pretrained_weights",
+        "input_shape": [
+          12,
+          5000
+        ],
+        "channels": [
+          64,
+          128,
+          196,
+          256,
+          320
+        ],
+        "sequence_lengths": [
+          5000,
+          1000,
+          200,
+          40,
+          8
+        ],
+        "kernel_size": 17,
+        "n_blocks": 5,
+        "dropout": 0.5,
+        "filter_mode": "none",
+        "pooling": "temporal_mean",
+        "optimizer": "AdamW",
+        "learning_rate": 0.001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0.01,
+        "batch_size": 32,
+        "num_workers": 2,
+        "max_epochs": 50,
+        "patience": 15,
+        "min_epochs": 5,
+        "min_delta": 0.0,
+        "scheduler": "ReduceLROnPlateau",
+        "scheduler_factor": 0.1,
+        "scheduler_patience": 10,
+        "scheduler_min_lr": 1E-8,
+        "gradient_clip_norm": 1.0,
+        "amp": false,
+        "max_amp_skips_per_epoch": 0,
+        "pos_weight": 9.536964980544747,
+        "weighted_sampler": false,
+        "selection_metric": "validation_AUPRC",
+        "prediction_threshold": 0.5,
+        "evaluation_loss": "unweighted_BCEWithLogits",
+        "test_access": false,
+        "train_rows": 5416,
+        "train_positive": 514,
+        "data_revision": "g3_matched_v1"
+      },
+      "all_five_seed_executable_config_fields_equal": true,
+      "seed_labels": [
+        "seed01",
+        "seed02",
+        "seed03",
+        "seed04",
+        "seed05"
+      ],
+      "seeds": [
+        20260904,
+        20260905,
+        20260906,
+        20260907,
+        20260908
+      ],
+      "source_run_ids": [
+        "ecg_seed01_g3",
+        "ecg_seed02_g3",
+        "ecg_seed03_g3",
+        "ecg_seed04_g3",
+        "ecg_seed05_g3"
+      ],
+      "code_resolved_behavior": {
+        "loss": "mean BCEWithLogitsLoss with actual_config.pos_weight",
+        "initialization": "PyTorch random initialization, no pretrained weights",
+        "trainable_scope": "All parameters",
+        "evidence": [
+          "src/training/trainer.py:35-36",
+          "src/models/ecg_baseline.py:8-27",
+          "src/training/run_g3_imaging.py"
+        ]
+      },
+      "entrypoints_relative_to_archive_root": {
+        "training": "src/training/run_g3_imaging.py",
+        "model": "src/models/ecg_baseline.py",
+        "loader": "src/data/dataloader_factory_g3.py",
+        "preprocessing": "src/data/rebuild_ecg_g3.py",
+        "plan": "05_configs/imaging_g3_seed_plan.json"
+      },
+      "selected_epochs": [
+        11,
+        14,
+        5,
+        11,
+        7
+      ],
+      "completed_epochs": [
+        26,
+        29,
+        20,
+        26,
+        22
+      ]
+    },
+    {
+      "recipe_id": "Labs",
+      "modality": "Labs",
+      "registry_json_pointer": "/sources/seed01/Labs/actual_config",
+      "actual_config_fields": {
+        "model": "official_rtdl_mlp",
+        "input_shape": [
+          100
+        ],
+        "dropout": 0.1,
+        "hidden_dim": 128,
+        "hidden_layers": 2,
+        "total_linear_layers": 3,
+        "optimizer": "AdamW",
+        "learning_rate": 0.001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0.01,
+        "batch_size": 128,
+        "num_workers": 0,
+        "max_epochs": 50,
+        "patience": 15,
+        "min_epochs": 5,
+        "min_delta": 0.0,
+        "scheduler": "ReduceLROnPlateau",
+        "scheduler_factor": 0.1,
+        "scheduler_patience": 10,
+        "scheduler_min_lr": 1E-8,
+        "gradient_clip_norm": 1.0,
+        "amp": false,
+        "max_amp_skips_per_epoch": 0,
+        "loss": "official_sigmoid_focal",
+        "pos_weight": 1.0,
+        "pos_weight_scheme": "alpha_instead_of_pos_weight",
+        "focal_alpha": 0.905096011816839,
+        "focal_gamma": 2.0,
+        "weighted_sampler": false,
+        "selection_metric": "validation_AUPRC",
+        "prediction_threshold": 0.5,
+        "evaluation_loss": "unweighted_BCEWithLogits",
+        "test_access": false,
+        "train_rows": 5416,
+        "train_positive": 514,
+        "data_revision": "v2_storetime"
+      },
+      "all_five_seed_executable_config_fields_equal": true,
+      "seed_labels": [
+        "seed01",
+        "seed02",
+        "seed03",
+        "seed04",
+        "seed05"
+      ],
+      "seeds": [
+        20260904,
+        20260905,
+        20260906,
+        20260907,
+        20260908
+      ],
+      "source_run_ids": [
+        "labs_seed01_g3_focal",
+        "labs_seed02_g3_focal",
+        "labs_seed03_g3_focal",
+        "labs_seed04_g3_focal",
+        "labs_seed05_g3_focal"
+      ],
+      "code_resolved_behavior": {
+        "loss": "torchvision sigmoid_focal_loss(alpha=focal_alpha,gamma=focal_gamma,reduction=mean); no separate BCE positive weighting",
+        "initialization": "PyTorch default random Linear initialization; no pretrained weights",
+        "trainable_scope": "All parameters",
+        "evidence": [
+          "src/models/labs_baseline.py:9-33",
+          "src/models/rtdl_official.py:40-78",
+          "src/training/run_g3_labs.py:109-114"
+        ]
+      },
+      "entrypoints_relative_to_archive_root": {
+        "training_seed01": "src/training/run_g3_labs.py",
+        "training_seeds02_05": "src/training/run_g3_labs_seeds.py",
+        "model": "src/models/labs_baseline.py",
+        "loader": "src/data/dataloader_factory.py",
+        "preprocessing_revision": "src/data/repair_g3_labs.py",
+        "preprocessing": "src/data/labs_preprocessing.py",
+        "plan": "05_configs/labs_g3_five_seed_plan.json"
+      },
+      "selected_epochs": [
+        3,
+        6,
+        8,
+        4,
+        4
+      ],
+      "completed_epochs": [
+        18,
+        21,
+        23,
+        19,
+        19
+      ]
+    }
+  ],
+  "interpretation_limits": [
+    "No training or inference was executed during this audit.",
+    "Archived recipe reconstruction does not claim numerical reproduction by a fresh run.",
+    "Historical test exposure and incomplete recovery of search/access history remain acknowledged.",
+    "test_access=false is a recorded configuration flag, not proof of zero test-label metadata I/O; E0/Labs load full cohort metadata before split filtering.",
+    "Inherited descriptive config prose is omitted because the C2 code hook, not obsolete full-finetuning prose, governs actual training."
+  ]
+}

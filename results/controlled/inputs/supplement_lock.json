@@ -1,0 +1,38 @@
+{
+  "status": "FROZEN_BEFORE_MODEL_INFERENCE",
+  "admissions": 3503,
+  "patients": 3295,
+  "deaths": 207,
+  "mortality_rate": 0.05909220667998858,
+  "initial_candidates": 4345,
+  "excluded_admissions": 842,
+  "exclusion_reasons": {
+    "no_usable_ecg": 8,
+    "cxr_decode_failed": 0,
+    "no_lab_available_at_fixed_anchor": 838,
+    "invalid_anchor": 0
+  },
+  "symile_overlap": {
+    "subject_id": 0,
+    "hadm_id": 0,
+    "cxr_dicom_id": 0,
+    "cxr_study_id": 0,
+    "ecg_study_id": 0,
+    "cxr_path": 0,
+    "ecg_path": 0
+  },
+  "cxr_time_hours": {
+    "0.0": 0.0002777777777777,
+    "0.5": 7.415555555555556,
+    "1.0": 23.977222222222224
+  },
+  "anchor_hours": {
+    "0.0": 0.24222222222222223,
+    "0.5": 14.95,
+    "1.0": 24.0
+  },
+  "fitting_on_new_data": false,
+  "mask_digests": {},
+  "source_files": {},
+  "data_files": {}
+}

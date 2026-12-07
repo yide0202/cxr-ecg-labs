@@ -1,0 +1,6 @@
+﻿flag,counting,admissions,patients,deaths,mortality
+death_at_or_before_t24,nonexclusive,57,57,57,1.0
+discharge_at_or_before_t24,nonexclusive,428,422,58,0.13551401869158877
+mask_changed,within_common_eligible,667,665,15,0.022488755622188907
+labs_raw_values_changed,within_common_eligible,2156,2072,102,0.04730983302411874
+labs_model_inputs_changed,within_common_eligible,2156,2072,102,0.04730983302411874

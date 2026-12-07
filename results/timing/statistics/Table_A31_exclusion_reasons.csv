@@ -1,0 +1,4 @@
+﻿reason,admissions,patients,deaths,mortality
+death_at_or_before_t24,57,57,57,1.0
+discharge_at_or_before_t24,371,367,1,0.0026954177897574125
+eligible,3917,3674,168,0.04288996681133521

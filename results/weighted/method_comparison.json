@@ -1,0 +1,43 @@
+{
+  "source": "before.json",
+  "rows": [
+    {
+      "study": "MedFuse [6] — original publication",
+      "task": "In-hospital mortality; 25-label phenotyping",
+      "modalities": "Clinical EHR time series + CXR",
+      "unified_handling": "EHR or EHR + CXR; EHR is always present",
+      "missing_training": "Yes: partially paired training data; variable proportion of EHR-only samples",
+      "probability_evaluation": "Brier/calibration: NR; reported AUROC/AUPRC",
+      "comparison_protocol": "Patient-based 70/10/20 split; paired/partially paired evaluations; validation-AUROC selection; CXR-removal test",
+      "mechanism": "LSTM over available embeddings; modality-specific pretraining followed by joint encoder/fusion fine-tuning",
+      "evidence": "PDF p7 §3.2 (EHR always present); pp7–8 §4.1 (tasks/metrics/splits); pp8–11 §4.2–4.4 (training/selection); pp10–12 Tables1–3; p23 A.4 (CXR removal).",
+      "not_reported_boundary": "The original paper does not evaluate CXR-only fusion. This is a study-scope statement, not an architectural impossibility claim."
+    },
+    {
+      "study": "DrFuse [9] — original publication",
+      "task": "25-label disease phenotyping using first 48 h",
+      "modalities": "EHR time series + CXR",
+      "unified_handling": "EHR or EHR + CXR; EHR available in both datasets",
+      "missing_training": "Yes: full dataset includes missing CXR; matched-data training randomly removes CXR for 30% of each minibatch",
+      "probability_evaluation": "Brier/calibration: NR; macro and disease-wise PRAUC reported",
+      "comparison_protocol": "Matched/full training × matched/full testing; 7:1:2 split; validation hyperparameter search",
+      "mechanism": "Shared/distinct encoders; JSD alignment, orthogonality, logit pooling; disease-aware masked attention and ranking loss",
+      "evidence": "PDF p3/16418 Problem formulation; pp3–5/16418–16420 method; p5/16420 Experiments; p6/16421 Table2; p7/16422 Tables3–4.",
+      "not_reported_boundary": "Mortality is discussed as motivation, not an evaluated endpoint in this paper. CXR-only appears as a separate unimodal comparator, not a DrFuse missing-EHR evaluation."
+    },
+    {
+      "study": "This study — current before.json",
+      "task": "In-hospital mortality at admission-specific anchor",
+      "modalities": "CXR + ECG + Labs",
+      "unified_handling": "One fusion checkpoint per seed across all seven non-empty combinations",
+      "missing_training": "Controlled whole-modality dropout after complete-input eligibility; complete view probability 0.5",
+      "probability_evaluation": "Brier, ECE, reliability and descriptive calibration diagnostics, alongside AUPRC/AUROC",
+      "comparison_protocol": "Same frozen source features; validation macro7 AUPRC selection; seven controlled combinations and five pressure levels; patient-disjoint same-source frozen transfer",
+      "mechanism": "Availability-gated tokens; attention-key masking; complete-to-partial probability consistency",
+      "evidence": "before.json paragraphs9–11,20,43–48,58,60,64–65; tables19,21.",
+      "adaptation_boundary": "Local MedFuse uses three frozen embeddings and packed available LSTM tokens. Local DrFuse uses three frozen embeddings, one mortality target and valid-pair auxiliary losses. Both use this study’s dropout, optimization and validation selection. Published cohorts/scores are not reproduced."
+    }
+  ],
+  "NR_definition": "Not reported in the inspected original publication; does not imply inability.",
+  "scope": "Two named original method papers plus one named TPAMI writing reference. No other literature review, model execution or manuscript edits."
+}

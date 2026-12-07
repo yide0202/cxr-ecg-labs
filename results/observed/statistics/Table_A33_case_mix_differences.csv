@@ -1,0 +1,89 @@
+﻿scope,variable,type,unit,direction,statistic,value,n111,n_non111,ci95_low,ci95_high,valid_draws,total_draws
+evaluation,mortality,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,65331,,,0,2000
+evaluation,mortality,binary,proportion,111_minus_non111_nonempty,SMD,,0,65331,,,0,2000
+evaluation,age,continuous,years,111_minus_non111_nonempty,mean_difference,,0,65331,,,0,2000
+evaluation,age,continuous,years,111_minus_non111_nonempty,SMD,,0,65331,,,0,2000
+evaluation,labs_count,continuous,count,111_minus_non111_nonempty,mean_difference,,0,65331,,,0,2000
+evaluation,labs_count,continuous,count,111_minus_non111_nonempty,SMD,,0,65331,,,0,2000
+evaluation,cxr_hours,continuous,hours_after_admission,111_minus_non111_nonempty,mean_difference,,0,4914,,,0,2000
+evaluation,cxr_hours,continuous,hours_after_admission,111_minus_non111_nonempty,SMD,,0,4914,,,0,2000
+evaluation,ecg_hours,continuous,hours_after_admission,111_minus_non111_nonempty,mean_difference,,0,17332,,,0,2000
+evaluation,ecg_hours,continuous,hours_after_admission,111_minus_non111_nonempty,SMD,,0,17332,,,0,2000
+evaluation,lab_first_chart_hours,continuous,hours_after_admission,111_minus_non111_nonempty,mean_difference,,0,63151,,,0,2000
+evaluation,lab_first_chart_hours,continuous,hours_after_admission,111_minus_non111_nonempty,SMD,,0,63151,,,0,2000
+evaluation,lab_last_chart_hours,continuous,hours_after_admission,111_minus_non111_nonempty,mean_difference,,0,63151,,,0,2000
+evaluation,lab_last_chart_hours,continuous,hours_after_admission,111_minus_non111_nonempty,SMD,,0,63151,,,0,2000
+evaluation,lab_first_store_hours,continuous,hours_after_admission,111_minus_non111_nonempty,mean_difference,,0,63151,,,0,2000
+evaluation,lab_first_store_hours,continuous,hours_after_admission,111_minus_non111_nonempty,SMD,,0,63151,,,0,2000
+evaluation,lab_last_store_hours,continuous,hours_after_admission,111_minus_non111_nonempty,mean_difference,,0,63151,,,0,2000
+evaluation,lab_last_store_hours,continuous,hours_after_admission,111_minus_non111_nonempty,SMD,,0,63151,,,0,2000
+evaluation,gender=F,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,65331,,,0,2000
+evaluation,gender=F,binary,proportion,111_minus_non111_nonempty,SMD,,0,65331,,,0,2000
+evaluation,gender=M,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,65331,,,0,2000
+evaluation,gender=M,binary,proportion,111_minus_non111_nonempty,SMD,,0,65331,,,0,2000
+evaluation,cxr_view=AP,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,4914,,,0,2000
+evaluation,cxr_view=AP,binary,proportion,111_minus_non111_nonempty,SMD,,0,4914,,,0,2000
+evaluation,cxr_view=PA,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,4914,,,0,2000
+evaluation,cxr_view=PA,binary,proportion,111_minus_non111_nonempty,SMD,,0,4914,,,0,2000
+evaluation,admission_type=AMBULATORY OBSERVATION,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,65331,,,0,2000
+evaluation,admission_type=AMBULATORY OBSERVATION,binary,proportion,111_minus_non111_nonempty,SMD,,0,65331,,,0,2000
+evaluation,admission_type=DIRECT EMER.,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,65331,,,0,2000
+evaluation,admission_type=DIRECT EMER.,binary,proportion,111_minus_non111_nonempty,SMD,,0,65331,,,0,2000
+evaluation,admission_type=DIRECT OBSERVATION,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,65331,,,0,2000
+evaluation,admission_type=DIRECT OBSERVATION,binary,proportion,111_minus_non111_nonempty,SMD,,0,65331,,,0,2000
+evaluation,admission_type=ELECTIVE,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,65331,,,0,2000
+evaluation,admission_type=ELECTIVE,binary,proportion,111_minus_non111_nonempty,SMD,,0,65331,,,0,2000
+evaluation,admission_type=EU OBSERVATION,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,65331,,,0,2000
+evaluation,admission_type=EU OBSERVATION,binary,proportion,111_minus_non111_nonempty,SMD,,0,65331,,,0,2000
+evaluation,admission_type=EW EMER.,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,65331,,,0,2000
+evaluation,admission_type=EW EMER.,binary,proportion,111_minus_non111_nonempty,SMD,,0,65331,,,0,2000
+evaluation,admission_type=OBSERVATION ADMIT,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,65331,,,0,2000
+evaluation,admission_type=OBSERVATION ADMIT,binary,proportion,111_minus_non111_nonempty,SMD,,0,65331,,,0,2000
+evaluation,admission_type=SURGICAL SAME DAY ADMISSION,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,65331,,,0,2000
+evaluation,admission_type=SURGICAL SAME DAY ADMISSION,binary,proportion,111_minus_non111_nonempty,SMD,,0,65331,,,0,2000
+evaluation,admission_type=URGENT,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,65331,,,0,2000
+evaluation,admission_type=URGENT,binary,proportion,111_minus_non111_nonempty,SMD,,0,65331,,,0,2000
+all_new_eligible,mortality,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,81779,,,0,2000
+all_new_eligible,mortality,binary,proportion,111_minus_non111_nonempty,SMD,,0,81779,,,0,2000
+all_new_eligible,age,continuous,years,111_minus_non111_nonempty,mean_difference,,0,81779,,,0,2000
+all_new_eligible,age,continuous,years,111_minus_non111_nonempty,SMD,,0,81779,,,0,2000
+all_new_eligible,labs_count,continuous,count,111_minus_non111_nonempty,mean_difference,,0,81779,,,0,2000
+all_new_eligible,labs_count,continuous,count,111_minus_non111_nonempty,SMD,,0,81779,,,0,2000
+all_new_eligible,cxr_hours,continuous,hours_after_admission,111_minus_non111_nonempty,mean_difference,,0,6105,,,0,2000
+all_new_eligible,cxr_hours,continuous,hours_after_admission,111_minus_non111_nonempty,SMD,,0,6105,,,0,2000
+all_new_eligible,ecg_hours,continuous,hours_after_admission,111_minus_non111_nonempty,mean_difference,,0,21549,,,0,2000
+all_new_eligible,ecg_hours,continuous,hours_after_admission,111_minus_non111_nonempty,SMD,,0,21549,,,0,2000
+all_new_eligible,lab_first_chart_hours,continuous,hours_after_admission,111_minus_non111_nonempty,mean_difference,,0,79066,,,0,2000
+all_new_eligible,lab_first_chart_hours,continuous,hours_after_admission,111_minus_non111_nonempty,SMD,,0,79066,,,0,2000
+all_new_eligible,lab_last_chart_hours,continuous,hours_after_admission,111_minus_non111_nonempty,mean_difference,,0,79066,,,0,2000
+all_new_eligible,lab_last_chart_hours,continuous,hours_after_admission,111_minus_non111_nonempty,SMD,,0,79066,,,0,2000
+all_new_eligible,lab_first_store_hours,continuous,hours_after_admission,111_minus_non111_nonempty,mean_difference,,0,79066,,,0,2000
+all_new_eligible,lab_first_store_hours,continuous,hours_after_admission,111_minus_non111_nonempty,SMD,,0,79066,,,0,2000
+all_new_eligible,lab_last_store_hours,continuous,hours_after_admission,111_minus_non111_nonempty,mean_difference,,0,79066,,,0,2000
+all_new_eligible,lab_last_store_hours,continuous,hours_after_admission,111_minus_non111_nonempty,SMD,,0,79066,,,0,2000
+all_new_eligible,gender=F,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,81779,,,0,2000
+all_new_eligible,gender=F,binary,proportion,111_minus_non111_nonempty,SMD,,0,81779,,,0,2000
+all_new_eligible,gender=M,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,81779,,,0,2000
+all_new_eligible,gender=M,binary,proportion,111_minus_non111_nonempty,SMD,,0,81779,,,0,2000
+all_new_eligible,cxr_view=AP,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,6105,,,0,2000
+all_new_eligible,cxr_view=AP,binary,proportion,111_minus_non111_nonempty,SMD,,0,6105,,,0,2000
+all_new_eligible,cxr_view=PA,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,6105,,,0,2000
+all_new_eligible,cxr_view=PA,binary,proportion,111_minus_non111_nonempty,SMD,,0,6105,,,0,2000
+all_new_eligible,admission_type=AMBULATORY OBSERVATION,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,81779,,,0,2000
+all_new_eligible,admission_type=AMBULATORY OBSERVATION,binary,proportion,111_minus_non111_nonempty,SMD,,0,81779,,,0,2000
+all_new_eligible,admission_type=DIRECT EMER.,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,81779,,,0,2000
+all_new_eligible,admission_type=DIRECT EMER.,binary,proportion,111_minus_non111_nonempty,SMD,,0,81779,,,0,2000
+all_new_eligible,admission_type=DIRECT OBSERVATION,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,81779,,,0,2000
+all_new_eligible,admission_type=DIRECT OBSERVATION,binary,proportion,111_minus_non111_nonempty,SMD,,0,81779,,,0,2000
+all_new_eligible,admission_type=ELECTIVE,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,81779,,,0,2000
+all_new_eligible,admission_type=ELECTIVE,binary,proportion,111_minus_non111_nonempty,SMD,,0,81779,,,0,2000
+all_new_eligible,admission_type=EU OBSERVATION,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,81779,,,0,2000
+all_new_eligible,admission_type=EU OBSERVATION,binary,proportion,111_minus_non111_nonempty,SMD,,0,81779,,,0,2000
+all_new_eligible,admission_type=EW EMER.,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,81779,,,0,2000
+all_new_eligible,admission_type=EW EMER.,binary,proportion,111_minus_non111_nonempty,SMD,,0,81779,,,0,2000
+all_new_eligible,admission_type=OBSERVATION ADMIT,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,81779,,,0,2000
+all_new_eligible,admission_type=OBSERVATION ADMIT,binary,proportion,111_minus_non111_nonempty,SMD,,0,81779,,,0,2000
+all_new_eligible,admission_type=SURGICAL SAME DAY ADMISSION,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,81779,,,0,2000
+all_new_eligible,admission_type=SURGICAL SAME DAY ADMISSION,binary,proportion,111_minus_non111_nonempty,SMD,,0,81779,,,0,2000
+all_new_eligible,admission_type=URGENT,binary,proportion,111_minus_non111_nonempty,mean_difference,,0,81779,,,0,2000
+all_new_eligible,admission_type=URGENT,binary,proportion,111_minus_non111_nonempty,SMD,,0,81779,,,0,2000

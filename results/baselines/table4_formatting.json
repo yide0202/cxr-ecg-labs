@@ -1,0 +1,138 @@
+{
+  "audit_id": "F01-TABLE4-4DP",
+  "scope": "Formatting-only check for the current Table 4 SimMLM, CMF-SMD, and restored Flex-MoE macro-six rows; no manuscript mutation.",
+  "rounding_rule": "Round each independently stored point estimate and confidence-limit endpoint to four digits after the decimal point; preserve the comparator-minus-Our-model direction and an explicit plus sign for positive differences.",
+  "sources": {},
+  "rows": [
+    {
+      "method": "SimMLM (adapted)",
+      "version": "simmlm",
+      "condition": "macro6_missing",
+      "cells": {
+        "AUPRC_mean_ci": {
+          "raw": [
+            0.27178226438358116,
+            0.23494259779122442,
+            0.31626202787442315
+          ],
+          "current": "0.2718 [0.2349, 0.3163]",
+          "replacement_4dp": "0.2718 [0.2349, 0.3163]"
+        },
+        "AUPRC_difference_ci": {
+          "raw": [
+            -0.03924704566421687,
+            -0.049748856809674794,
+            -0.02961215156622338
+          ],
+          "current": "−0.03925 [−0.04975, −0.02961]",
+          "replacement_4dp": "−0.0392 [−0.0497, −0.0296]"
+        },
+        "Brier_mean_ci": {
+          "raw": [
+            0.05249159549791377,
+            0.0469553156414856,
+            0.058321580579656855
+          ],
+          "current": "0.0525 [0.0470, 0.0583]",
+          "replacement_4dp": "0.0525 [0.0470, 0.0583]"
+        },
+        "Brier_difference_ci": {
+          "raw": [
+            0.0016611632957758958,
+            0.0009484039853139562,
+            0.0023688639324978907
+          ],
+          "current": "+0.00166 [+0.00095, +0.00237]",
+          "replacement_4dp": "+0.0017 [+0.0009, +0.0024]"
+        }
+      }
+    },
+    {
+      "method": "CMF-SMD (adapted)",
+      "version": "cmf_smd",
+      "condition": "macro6_missing",
+      "cells": {
+        "AUPRC_mean_ci": {
+          "raw": [
+            0.27010979109490774,
+            0.23313057590881006,
+            0.3146451795783467
+          ],
+          "current": "0.2701 [0.2331, 0.3146]",
+          "replacement_4dp": "0.2701 [0.2331, 0.3146]"
+        },
+        "AUPRC_difference_ci": {
+          "raw": [
+            -0.040919518952890324,
+            -0.05581197449640685,
+            -0.025293977828888682
+          ],
+          "current": "−0.04092 [−0.05581, −0.02529]",
+          "replacement_4dp": "−0.0409 [−0.0558, −0.0253]"
+        },
+        "Brier_mean_ci": {
+          "raw": [
+            0.05222246451375232,
+            0.04588115373958977,
+            0.05903767903773876
+          ],
+          "current": "0.0522 [0.0459, 0.0590]",
+          "replacement_4dp": "0.0522 [0.0459, 0.0590]"
+        },
+        "Brier_difference_ci": {
+          "raw": [
+            0.0013920323116144537,
+            0.0005433779054924263,
+            0.0023177231575186867
+          ],
+          "current": "+0.00139 [+0.00054, +0.00232]",
+          "replacement_4dp": "+0.0014 [+0.0005, +0.0023]"
+        }
+      }
+    },
+    {
+      "method": "Flex-MoE (adapted)",
+      "version": "flex_restored",
+      "condition": "macro6_missing",
+      "cells": {
+        "AUPRC_mean_ci": {
+          "raw": [
+            0.30037893692014106,
+            0.2619821403057801,
+            0.34815223169252274
+          ],
+          "current": "0.3004 [0.2620, 0.3482]",
+          "replacement_4dp": "0.3004 [0.2620, 0.3482]"
+        },
+        "AUPRC_difference_ci": {
+          "raw": [
+            -0.010650373127656987,
+            -0.019170001442447394,
+            -0.0013035683076216273
+          ],
+          "current": "−0.01065 [−0.01917, −0.00130]",
+          "replacement_4dp": "−0.0107 [−0.0192, −0.0013]"
+        },
+        "Brier_mean_ci": {
+          "raw": [
+            0.052681863734082304,
+            0.04654272658899329,
+            0.05938740349704787
+          ],
+          "current": "0.0527 [0.0465, 0.0594]",
+          "replacement_4dp": "0.0527 [0.0465, 0.0594]"
+        },
+        "Brier_difference_ci": {
+          "raw": [
+            0.0018514315319444294,
+            0.0010879282202008354,
+            0.002628471841099816
+          ],
+          "current": "+0.00185 [+0.00109, +0.00263]",
+          "replacement_4dp": "+0.0019 [+0.0011, +0.0026]"
+        }
+      }
+    }
+  ],
+  "status": "verified"
+}

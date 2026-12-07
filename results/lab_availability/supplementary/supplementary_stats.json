@@ -1,0 +1,324 @@
+{
+  "status": "PASS",
+  "unit": "Admission except explicitly labelled unique-patient counts",
+  "summary_method": "Continuous median [Q1,Q3], pandas linear quantiles; categorical n and percent of all admissions; explicit missing counts",
+  "sources": {
+    "final_cohort": {
+      "size": 1320599
+    },
+    "candidate_list": {
+      "size": 2010010
+    },
+    "demographics": {
+      "size": 1426143
+    },
+    "demographics_script": {
+      "size": 12459
+    },
+    "exclusions": {
+      "size": 45580
+    },
+    "ecg_selected": {
+      "size": 436915
+    },
+    "labs_window": {
+      "size": 2796348
+    },
+    "labs_selected": {
+      "size": 1383853
+    },
+    "labs_raw": {
+      "size": 1401328
+    },
+    "labs_model": {
+      "size": 1401328
+    },
+    "labs_feature_summary": {
+      "size": 1706
+    },
+    "lab_dictionary": {
+      "size": 19653
+    },
+    "lab_clipping": {
+      "size": 71939
+    },
+    "prepare_script": {
+      "size": 16700
+    },
+    "availability_script": {
+      "size": 18741
+    },
+    "data_lock": {
+      "size": 4821
+    }
+  },
+  "sources_unchanged_after": true,
+  "summary": {
+    "candidate": {
+      "admissions": 4345,
+      "patients": 4055,
+      "deaths": 226,
+      "mortality_percent": 5.201380897583429,
+      "age_deidentified_years": {
+        "n_total": 4345,
+        "n_observed": 4345,
+        "missing": 0,
+        "q1": 53.0,
+        "median": 66.0,
+        "q3": 78.0,
+        "min": 18.0,
+        "max": 98.0
+      },
+      "gender": {
+        "n_total": 4345,
+        "missing": 0,
+        "categories": {
+          "F": {
+            "n": 2038,
+            "percent_total_admissions": 46.90448791714614
+          },
+          "M": {
+            "n": 2307,
+            "percent_total_admissions": 53.09551208285386
+          }
+        }
+      },
+      "admission_type": {
+        "n_total": 4345,
+        "missing": 4345,
+        "status": "not present in available supplementary manifests"
+      },
+      "cxr_view": {
+        "n_total": 4345,
+        "missing": 0,
+        "categories": {
+          "AP": {
+            "n": 3092,
+            "percent_total_admissions": 71.16225546605294
+          },
+          "PA": {
+            "n": 1253,
+            "percent_total_admissions": 28.837744533947063
+          }
+        }
+      },
+      "observed_labs_count_of_50": {
+        "n_total": 4345,
+        "n_observed": 4345,
+        "missing": 0,
+        "q1": 3.0,
+        "median": 22.0,
+        "q3": 28.0,
+        "min": 0.0,
+        "max": 50.0
+      },
+      "eligibility_anchor_hours": {
+        "n_total": 4345,
+        "n_observed": 4345,
+        "missing": 0,
+        "q1": 9.233333333333333,
+        "median": 14.1,
+        "q3": 18.633333333333333,
+        "min": 0.24222222222222223,
+        "max": 24.0
+      },
+      "cxr_hours": {
+        "n_total": 4345,
+        "n_observed": 4345,
+        "missing": 0,
+        "q1": 1.898055555555556,
+        "median": 5.8375,
+        "q3": 13.51,
+        "min": 0.0002777777777777,
+        "max": 23.977222222222224
+      }
+    },
+    "supplementary": {
+      "admissions": 3503,
+      "patients": 3295,
+      "deaths": 207,
+      "mortality_percent": 5.909220667998858,
+      "age_deidentified_years": {
+        "n_total": 3503,
+        "n_observed": 3503,
+        "missing": 0,
+        "q1": 53.0,
+        "median": 66.0,
+        "q3": 79.0,
+        "min": 18.0,
+        "max": 98.0
+      },
+      "gender": {
+        "n_total": 3503,
+        "missing": 0,
+        "categories": {
+          "F": {
+            "n": 1621,
+            "percent_total_admissions": 46.27462175278333
+          },
+          "M": {
+            "n": 1882,
+            "percent_total_admissions": 53.72537824721667
+          }
+        }
+      },
+      "admission_type": {
+        "n_total": 3503,
+        "missing": 3503,
+        "status": "not present in available supplementary manifests"
+      },
+      "cxr_view": {
+        "n_total": 3503,
+        "missing": 0,
+        "categories": {
+          "AP": {
+            "n": 2544,
+            "percent_total_admissions": 72.6234656009135
+          },
+          "PA": {
+            "n": 959,
+            "percent_total_admissions": 27.3765343990865
+          }
+        }
+      },
+      "observed_labs_count_of_50": {
+        "n_total": 3503,
+        "n_observed": 3503,
+        "missing": 0,
+        "q1": 18.0,
+        "median": 24.0,
+        "q3": 29.0,
+        "min": 1.0,
+        "max": 50.0
+      },
+      "eligibility_anchor_hours": {
+        "n_total": 3503,
+        "n_observed": 3503,
+        "missing": 0,
+        "q1": 10.219583333333333,
+        "median": 14.95,
+        "q3": 19.085694444444442,
+        "min": 0.24222222222222223,
+        "max": 24.0
+      },
+      "cxr_hours": {
+        "n_total": 3503,
+        "n_observed": 3503,
+        "missing": 0,
+        "q1": 2.4061111111111115,
+        "median": 7.415555555555556,
+        "q3": 14.79347222222222,
+        "min": 0.0002777777777777,
+        "max": 23.977222222222224
+      }
+    },
+    "excluded": {
+      "admissions": 842,
+      "patients": 833,
+      "deaths": 19,
+      "mortality_percent": 2.2565320665083135,
+      "age_deidentified_years": {
+        "n_total": 842,
+        "n_observed": 842,
+        "missing": 0,
+        "q1": 53.0,
+        "median": 65.0,
+        "q3": 77.0,
+        "min": 18.0,
+        "max": 95.0
+      },
+      "gender": {
+        "n_total": 842,
+        "missing": 0,
+        "categories": {
+          "F": {
+            "n": 417,
+            "percent_total_admissions": 49.524940617577194
+          },
+          "M": {
+            "n": 425,
+            "percent_total_admissions": 50.475059382422806
+          }
+        }
+      },
+      "admission_type": {
+        "n_total": 842,
+        "missing": 842,
+        "status": "not present in available supplementary manifests"
+      },
+      "cxr_view": {
+        "n_total": 842,
+        "missing": 0,
+        "categories": {
+          "AP": {
+            "n": 548,
+            "percent_total_admissions": 65.08313539192399
+          },
+          "PA": {
+            "n": 294,
+            "percent_total_admissions": 34.91686460807601
+          }
+        }
+      },
+      "observed_labs_count_of_50": {
+        "n_total": 842,
+        "n_observed": 842,
+        "missing": 0,
+        "q1": 0.0,
+        "median": 0.0,
+        "q3": 0.0,
+        "min": 0.0,
+        "max": 26.0
+      },
+      "eligibility_anchor_hours": {
+        "n_total": 842,
+        "n_observed": 842,
+        "missing": 0,
+        "q1": 5.460277777777778,
+        "median": 10.691666666666666,
+        "q3": 15.152916666666666,
+        "min": 0.3333333333333333,
+        "max": 23.95
+      },
+      "cxr_hours": {
+        "n_total": 842,
+        "n_observed": 842,
+        "missing": 0,
+        "q1": 0.7961805555555556,
+        "median": 2.674027777777778,
+        "q3": 5.840277777777779,
+        "min": 0.0005555555555555,
+        "max": 22.801111111111112
+      }
+    }
+  },
+  "exclusion_reasons_may_overlap": {
+    "no_lab_available_at_fixed_anchor": 838,
+    "no_usable_ecg": 8
+  },
+  "reason_overlap_admissions": 4,
+  "included_excluded_shared_patients": 73,
+  "checks": {
+    "fixed_candidate_minus_final_equals_original_exclusion_ids": true,
+    "demographic_join_both_hadm_subject_and_admittime": true,
+    "final_3503_derived_anchor_exact": true,
+    "final_3503_lab_count_matches_raw_indicators_and_selected": true,
+    "all_50_final_analyte_counts_match_existing_summary": true,
+    "zero_labs_matches_838_saved_exclusions": true,
+    "no_ecg_matches_8_saved_exclusions": true,
+    "no_new_cohort_or_predictions": true
+  },
+  "definitions": {
+    "age": "anchor_age + admission calendar year - anchor_year; deidentified MIMIC age, same formula checked in development source",
+    "labs": "Count of 50 fixed analytes with finite harmonized value, charttime 0–24h and charttime/storetime <= original screening anchor; zero is observed lack of eligible labs, not missing count field",
+    "anchor": "For included, exact original frozen prediction anchor; for excluded, reconstructed original screening eligibility anchor from saved selected ECG, CXR and per-analyte first-charttime completion; no prediction made for excluded",
+    "sex": "gender field in original demographic extract; F/M recorded values",
+    "admission_type": "Not saved for supplementary/excluded; all unavailable, not estimated"
+  },
+  "limitations": [
+    "Excluded and included share 73 patients across different admissions; groups are not patient-independent.",
+    "Excluded eligibility anchor is a screening timestamp, not a generated model prediction.",
+    "No admission_type recorded in authorized supplementary manifests.",
+    "Deidentified MIMIC age reflects original age deidentification, not exact age above 89."
+  ]
+}

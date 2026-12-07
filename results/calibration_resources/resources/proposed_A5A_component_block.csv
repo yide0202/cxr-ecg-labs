@@ -1,0 +1,10 @@
+﻿scope,parameters,retained_model_tensor_bytes,full_checkpoint_files_mib,kind
+Frozen CXR encoder,23508032,94245032,204.2230–204.2231,component
+Frozen ECG encoder,6919584,27694360,79.2819–79.2846,component
+Frozen Labs encoder,29440,117760,0.3634–0.3650,component
+Our fusion,585729,2342916,6.7552,component
+Seven-specific fusion bank,1477895,5911580,17.0331,component
+Teacher fusion (training only),370692,1482768,4.2692,component
+Unified + shared encoders,31042785,124400068,290.6244–290.6272,shared_inventory
+Seven-specific + shared encoders,31934951,127968732,300.9024–300.9051,shared_inventory
+Independent required-modality packages,123306119,494140188,—,hypothetical_packaging

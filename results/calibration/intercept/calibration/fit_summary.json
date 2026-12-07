@@ -1,0 +1,9 @@
+{
+  "warnings_and_invalid": [],
+  "single_class_draws_rejected": 0,
+  "accepted_draws": 2000,
+  "point_fit_calls": 35,
+  "bootstrap_fit_calls": 70000,
+  "bootstrap_invalid": 0,
+  "fallback_used": false
+}

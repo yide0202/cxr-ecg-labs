@@ -1,0 +1,2140 @@
+{
+  "status": "PASS_REUSE_WITH_DISCLOSURES",
+  "created": "2026-11-02T15:40:48.944534+08:00",
+  "scope": "Read-only formal lambda=0 fairness audit; no test or supplementary labels/predictions/metrics read",
+  "can_reuse_existing_five_checkpoints": true,
+  "requires_retraining_reference": false,
+  "cohort": {
+    "train": {
+      "rows": 5416,
+      "patients": 4891,
+      "deaths": 514
+    },
+    "validation": {
+      "rows": 418,
+      "patients": 416,
+      "deaths": 53
+    }
+  },
+  "patient_intersection": 0,
+  "formal_recipe_same_across_five": true,
+  "runs": [
+    {
+      "seed": 20260904,
+      "config": {
+        "d": 128,
+        "layers": 2,
+        "heads": 4,
+        "dropout": 0.1,
+        "ff_multiplier": 2,
+        "norm_first": true,
+        "family": "transformer",
+        "strategy": "frozen",
+        "initialization": "random",
+        "proposed": true,
+        "cxr": "C2",
+        "batch_size": 16,
+        "precision": "float32",
+        "augmentation": false,
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0.0,
+        "encoder_lrs": {
+          "cxr": 0.000002951,
+          "ecg": 0.0001,
+          "labs": 0.0001
+        },
+        "loss": "BCEWithLogitsLoss",
+        "pos_weight": 1.0,
+        "max_epochs": 50,
+        "min_epochs": 5,
+        "patience": 15,
+        "min_delta": 0.0,
+        "freeze_epochs": 2,
+        "gradient_clip": 1.0,
+        "scheduler": "ReduceLROnPlateau",
+        "scheduler_mode": "max",
+        "scheduler_factor": 0.5,
+        "scheduler_patience": 10,
+        "threshold": 0.5,
+        "sample_distribution": "full50",
+        "consistency": "mse",
+        "lambda_cons": 0.0,
+        "missing_mode": "hard",
+        "selection": "validation_macro7_AUPRC",
+        "num_workers": 0,
+        "test_access": false,
+        "stage": 12,
+        "candidate_id": "proposed_no_consistency",
+        "run_id": "proposed_no_consistency_seed01",
+        "seed": 20260904,
+        "seed_label": "seed01",
+        "teacher_run_id": "weighted_fusion_seed01",
+        "teacher_source": "formal_weighted_full_reference"
+      },
+      "epochs": 16,
+      "best_epoch": 1,
+      "trainable_parameters": 585729,
+      "initialization_exact_replay": true,
+      "projection_initialization_independently_identical": true,
+      "lambda0_history_all_consistency_zero": true,
+      "teacher_loaded_in_original": true,
+      "teacher_affects_loss_or_gradients": false,
+      "all_epoch_mask_and_batch_order_exact": true,
+      "existing_shared_mask_epochs": 19,
+      "source_encoders": {
+        "cxr": {
+          "seed": 20260904,
+          "actual_config": {
+            "run_id": "cxr_layer4_seed01",
+            "step": 73,
+            "model": "resnet50",
+            "weight_source": "torchvision.ResNet50_Weights.IMAGENET1K_V1",
+            "seed": 20260904,
+            "seed_label": "seed01",
+            "resolution": 224,
+            "augmentation": false,
+            "freeze_epochs": 2,
+            "freeze_strategy": "head_only",
+            "optimizer": "Adam",
+            "learning_rate": 0.00002951,
+            "betas": [
+              0.9,
+              0.9
+            ],
+            "weight_decay": 0.0,
+            "batch_size": 16,
+            "num_workers": 2,
+            "max_epochs": 50,
+            "patience": 15,
+            "min_epochs": 7,
+            "min_delta": 0.0,
+            "scheduler": "ReduceLROnPlateau",
+            "scheduler_factor": 0.5,
+            "scheduler_patience": 10,
+            "gradient_clip_norm": 1.0,
+            "amp": true,
+            "max_amp_skips_per_epoch": 5,
+            "pos_weight": 9.536964980544747,
+            "weighted_sampler": false,
+            "selection_metric": "validation_AUPRC",
+            "prediction_threshold": 0.5,
+            "evaluation_loss": "unweighted_BCEWithLogits",
+            "test_access": false,
+            "recipe_basis": {
+              "official_reuse": "torchvision ResNet50; torch Adam, BCEWithLogitsLoss, AMP, clipping, ReduceLROnPlateau; sklearn metrics",
+              "MedFuse_parameters": "learning_rate 2.951e-5, Adam betas (0.9,0.9), batch 16, maximum 50 epochs, patience 15, plateau factor 0.5/patience 10",
+              "Topic_overrides": "ResNet50 not ResNet34; ImageNet initialization; freeze then full fine-tune; AUPRC not AUROC selects best checkpoint",
+              "local_gap_choices": "first 2 epochs head only; minimum 5 full-finetuning epochs; gradient norm 1; AMP fp16; U05 mild augmentation; U08 training-only class weight",
+              "limitation": "Adapted mortality baseline, not a reproduction of the MedFuse cohort or published scores",
+              "comparison_override": {
+                "augmentation": false
+              }
+            },
+            "comparison_factor": "augmentation",
+            "selection_plan": "05_configs/cxr_model_selection_plan.json",
+            "train_rows": 5416,
+            "train_positive": 514,
+            "data_revision": "g3_matched_v1",
+            "scope": "Locked-recipe retraining; train/validation only; no search.",
+            "cxr_scope": "layer4"
+          },
+          "feature_interface": "pre_fc_2048"
+        },
+        "ecg": {
+          "seed": 20260904,
+          "actual_config": {
+            "run_id": "ecg_seed01_g3",
+            "step": 73,
+            "model": "cava_ribeiro_resnet1d",
+            "seed": 20260904,
+            "seed_label": "seed01",
+            "input_shape": [
+              12,
+              5000
+            ],
+            "channels": [
+              64,
+              128,
+              196,
+              256,
+              320
+            ],
+            "sequence_lengths": [
+              5000,
+              1000,
+              200,
+              40,
+              8
+            ],
+            "kernel_size": 17,
+            "n_blocks": 5,
+            "dropout": 0.5,
+            "filter_mode": "none",
+            "pooling": "temporal_mean",
+            "initialization": "official_PyTorch_random_initialization_no_pretrained_weights",
+            "optimizer": "AdamW",
+            "learning_rate": 0.001,
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "weight_decay": 0.01,
+            "scheduler": "ReduceLROnPlateau",
+            "scheduler_factor": 0.1,
+            "scheduler_patience": 10,
+            "scheduler_min_lr": 1E-8,
+            "batch_size": 32,
+            "num_workers": 2,
+            "max_epochs": 50,
+            "patience": 15,
+            "min_epochs": 5,
+            "min_delta": 0.0,
+            "amp": false,
+            "max_amp_skips_per_epoch": 0,
+            "gradient_clip_norm": 1.0,
+            "pos_weight": 9.536964980544747,
+            "weighted_sampler": false,
+            "selection_metric": "validation_AUPRC",
+            "prediction_threshold": 0.5,
+            "evaluation_loss": "unweighted_BCEWithLogits",
+            "test_access": false,
+            "recipe_basis": {
+              "source": "CAVA GenericModel.py actual AdamW lr=1e-3, wd=.01, plateau patience10/factor.1; Ribeiro_Classifier.py kernels17, dropout.8, channels.",
+              "local_choices": "Batch32 and FP32 for local memory/numeric budget; max50/early15 follow common U09 budget; U08 train class weight; GAP follows Topic_01_02.",
+              "scope": "Adapted admission mortality baseline; not a reproduction of CAVA survival cohorts, labels, preprocessing or published scores."
+            },
+            "train_rows": 5416,
+            "train_positive": 514,
+            "data_revision": "g3_matched_v1",
+            "scope": "Locked-recipe retraining; train/validation only; no search."
+          },
+          "feature_interface": "temporal_mean_320"
+        },
+        "labs": {
+          "seed": 20260904,
+          "actual_config": {
+            "run_id": "labs_seed01_g3_focal",
+            "step": 72,
+            "model": "official_rtdl_mlp",
+            "seed": 20260904,
+            "seed_label": "seed01",
+            "input_shape": [
+              100
+            ],
+            "hidden_dim": 128,
+            "hidden_layers": 2,
+            "total_linear_layers": 3,
+            "dropout": 0.1,
+            "optimizer": "AdamW",
+            "learning_rate": 0.001,
+            "weight_decay": 0.01,
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "scheduler": "ReduceLROnPlateau",
+            "scheduler_factor": 0.1,
+            "scheduler_patience": 10,
+            "scheduler_min_lr": 1E-8,
+            "batch_size": 128,
+            "num_workers": 0,
+            "max_epochs": 50,
+            "patience": 15,
+            "min_epochs": 5,
+            "min_delta": 0.0,
+            "amp": false,
+            "max_amp_skips_per_epoch": 0,
+            "gradient_clip_norm": 1.0,
+            "loss": "official_sigmoid_focal",
+            "pos_weight": 1.0,
+            "pos_weight_scheme": "alpha_instead_of_pos_weight",
+            "focal_alpha": 0.905096011816839,
+            "focal_gamma": 2.0,
+            "weighted_sampler": false,
+            "selection_metric": "validation_AUPRC",
+            "prediction_threshold": 0.5,
+            "evaluation_loss": "unweighted_BCEWithLogits",
+            "test_access": false,
+            "recipe_basis": {
+              "model": "Direct SHA-pinned official RTDL MLP, 100 inputs, two width128 hidden blocks and output, dropout0.1.",
+              "training": "Official torchvision sigmoid_focal_loss alpha=train negative fraction, gamma2; AdamW lr.001 wd.01; original 50 epochs/patience15 and validation AP best checkpoint.",
+              "changes": "G3 filtered Labs, three approved train exclusions, new train-only preprocessing; alpha recomputed by unchanged train-label rule. No hyperparameter search or probability calibration."
+            },
+            "data_revision": "v2_storetime",
+            "train_rows": 5416,
+            "train_positive": 514,
+            "scope": "Single original seed20260904; Labs only; no test evaluation; not five-seed replacement.",
+            "base_config": "05_configs/labs_seed01_focal.yaml"
+          },
+          "feature_interface": "pre_output_128"
+        }
+      }
+    },
+    {
+      "seed": 20260905,
+      "config": {
+        "d": 128,
+        "layers": 2,
+        "heads": 4,
+        "dropout": 0.1,
+        "ff_multiplier": 2,
+        "norm_first": true,
+        "family": "transformer",
+        "strategy": "frozen",
+        "initialization": "random",
+        "proposed": true,
+        "cxr": "C2",
+        "batch_size": 16,
+        "precision": "float32",
+        "augmentation": false,
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0.0,
+        "encoder_lrs": {
+          "cxr": 0.000002951,
+          "ecg": 0.0001,
+          "labs": 0.0001
+        },
+        "loss": "BCEWithLogitsLoss",
+        "pos_weight": 1.0,
+        "max_epochs": 50,
+        "min_epochs": 5,
+        "patience": 15,
+        "min_delta": 0.0,
+        "freeze_epochs": 2,
+        "gradient_clip": 1.0,
+        "scheduler": "ReduceLROnPlateau",
+        "scheduler_mode": "max",
+        "scheduler_factor": 0.5,
+        "scheduler_patience": 10,
+        "threshold": 0.5,
+        "sample_distribution": "full50",
+        "consistency": "mse",
+        "lambda_cons": 0.0,
+        "missing_mode": "hard",
+        "selection": "validation_macro7_AUPRC",
+        "num_workers": 0,
+        "test_access": false,
+        "stage": 12,
+        "candidate_id": "proposed_no_consistency",
+        "run_id": "proposed_no_consistency_seed02",
+        "seed": 20260905,
+        "seed_label": "seed02",
+        "teacher_run_id": "weighted_fusion_seed02",
+        "teacher_source": "formal_weighted_full_reference"
+      },
+      "epochs": 16,
+      "best_epoch": 1,
+      "trainable_parameters": 585729,
+      "initialization_exact_replay": true,
+      "projection_initialization_independently_identical": true,
+      "lambda0_history_all_consistency_zero": true,
+      "teacher_loaded_in_original": true,
+      "teacher_affects_loss_or_gradients": false,
+      "all_epoch_mask_and_batch_order_exact": true,
+      "existing_shared_mask_epochs": 19,
+      "source_encoders": {
+        "cxr": {
+          "seed": 20260905,
+          "actual_config": {
+            "run_id": "cxr_layer4_seed02",
+            "step": 73,
+            "model": "resnet50",
+            "weight_source": "torchvision.ResNet50_Weights.IMAGENET1K_V1",
+            "seed": 20260905,
+            "seed_label": "seed02",
+            "resolution": 224,
+            "augmentation": false,
+            "freeze_epochs": 2,
+            "freeze_strategy": "head_only",
+            "optimizer": "Adam",
+            "learning_rate": 0.00002951,
+            "betas": [
+              0.9,
+              0.9
+            ],
+            "weight_decay": 0.0,
+            "batch_size": 16,
+            "num_workers": 2,
+            "max_epochs": 50,
+            "patience": 15,
+            "min_epochs": 7,
+            "min_delta": 0.0,
+            "scheduler": "ReduceLROnPlateau",
+            "scheduler_factor": 0.5,
+            "scheduler_patience": 10,
+            "gradient_clip_norm": 1.0,
+            "amp": true,
+            "max_amp_skips_per_epoch": 5,
+            "pos_weight": 9.536964980544747,
+            "weighted_sampler": false,
+            "selection_metric": "validation_AUPRC",
+            "prediction_threshold": 0.5,
+            "evaluation_loss": "unweighted_BCEWithLogits",
+            "test_access": false,
+            "recipe_basis": {
+              "official_reuse": "torchvision ResNet50; torch Adam, BCEWithLogitsLoss, AMP, clipping, ReduceLROnPlateau; sklearn metrics",
+              "MedFuse_parameters": "learning_rate 2.951e-5, Adam betas (0.9,0.9), batch 16, maximum 50 epochs, patience 15, plateau factor 0.5/patience 10",
+              "Topic_overrides": "ResNet50 not ResNet34; ImageNet initialization; freeze then full fine-tune; AUPRC not AUROC selects best checkpoint",
+              "local_gap_choices": "first 2 epochs head only; minimum 5 full-finetuning epochs; gradient norm 1; AMP fp16; U05 mild augmentation; U08 training-only class weight",
+              "limitation": "Adapted mortality baseline, not a reproduction of the MedFuse cohort or published scores",
+              "comparison_override": {
+                "augmentation": false
+              }
+            },
+            "comparison_factor": "augmentation",
+            "selection_plan": "05_configs/cxr_model_selection_plan.json",
+            "train_rows": 5416,
+            "train_positive": 514,
+            "data_revision": "g3_matched_v1",
+            "scope": "Locked-recipe retraining; train/validation only; no search.",
+            "cxr_scope": "layer4"
+          },
+          "feature_interface": "pre_fc_2048"
+        },
+        "ecg": {
+          "seed": 20260905,
+          "actual_config": {
+            "run_id": "ecg_seed02_g3",
+            "step": 73,
+            "model": "cava_ribeiro_resnet1d",
+            "seed": 20260905,
+            "seed_label": "seed02",
+            "input_shape": [
+              12,
+              5000
+            ],
+            "channels": [
+              64,
+              128,
+              196,
+              256,
+              320
+            ],
+            "sequence_lengths": [
+              5000,
+              1000,
+              200,
+              40,
+              8
+            ],
+            "kernel_size": 17,
+            "n_blocks": 5,
+            "dropout": 0.5,
+            "filter_mode": "none",
+            "pooling": "temporal_mean",
+            "initialization": "official_PyTorch_random_initialization_no_pretrained_weights",
+            "optimizer": "AdamW",
+            "learning_rate": 0.001,
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "weight_decay": 0.01,
+            "scheduler": "ReduceLROnPlateau",
+            "scheduler_factor": 0.1,
+            "scheduler_patience": 10,
+            "scheduler_min_lr": 1E-8,
+            "batch_size": 32,
+            "num_workers": 2,
+            "max_epochs": 50,
+            "patience": 15,
+            "min_epochs": 5,
+            "min_delta": 0.0,
+            "amp": false,
+            "max_amp_skips_per_epoch": 0,
+            "gradient_clip_norm": 1.0,
+            "pos_weight": 9.536964980544747,
+            "weighted_sampler": false,
+            "selection_metric": "validation_AUPRC",
+            "prediction_threshold": 0.5,
+            "evaluation_loss": "unweighted_BCEWithLogits",
+            "test_access": false,
+            "recipe_basis": {
+              "source": "CAVA GenericModel.py actual AdamW lr=1e-3, wd=.01, plateau patience10/factor.1; Ribeiro_Classifier.py kernels17, dropout.8, channels.",
+              "local_choices": "Batch32 and FP32 for local memory/numeric budget; max50/early15 follow common U09 budget; U08 train class weight; GAP follows Topic_01_02.",
+              "scope": "Adapted admission mortality baseline; not a reproduction of CAVA survival cohorts, labels, preprocessing or published scores."
+            },
+            "train_rows": 5416,
+            "train_positive": 514,
+            "data_revision": "g3_matched_v1",
+            "scope": "Locked-recipe retraining; train/validation only; no search."
+          },
+          "feature_interface": "temporal_mean_320"
+        },
+        "labs": {
+          "seed": 20260905,
+          "actual_config": {
+            "run_id": "labs_seed02_g3_focal",
+            "step": 73,
+            "model": "official_rtdl_mlp",
+            "seed": 20260905,
+            "seed_label": "seed02",
+            "input_shape": [
+              100
+            ],
+            "hidden_dim": 128,
+            "hidden_layers": 2,
+            "total_linear_layers": 3,
+            "dropout": 0.1,
+            "optimizer": "AdamW",
+            "learning_rate": 0.001,
+            "weight_decay": 0.01,
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "scheduler": "ReduceLROnPlateau",
+            "scheduler_factor": 0.1,
+            "scheduler_patience": 10,
+            "scheduler_min_lr": 1E-8,
+            "batch_size": 128,
+            "num_workers": 0,
+            "max_epochs": 50,
+            "patience": 15,
+            "min_epochs": 5,
+            "min_delta": 0.0,
+            "amp": false,
+            "max_amp_skips_per_epoch": 0,
+            "gradient_clip_norm": 1.0,
+            "loss": "official_sigmoid_focal",
+            "pos_weight": 1.0,
+            "pos_weight_scheme": "alpha_instead_of_pos_weight",
+            "focal_alpha": 0.905096011816839,
+            "focal_gamma": 2.0,
+            "weighted_sampler": false,
+            "selection_metric": "validation_AUPRC",
+            "prediction_threshold": 0.5,
+            "evaluation_loss": "unweighted_BCEWithLogits",
+            "test_access": false,
+            "recipe_basis": {
+              "model": "Direct SHA-pinned official RTDL MLP, 100 inputs, two width128 hidden blocks and output, dropout0.1.",
+              "training": "Official torchvision sigmoid_focal_loss alpha=train negative fraction, gamma2; AdamW lr.001 wd.01; original 50 epochs/patience15 and validation AP best checkpoint.",
+              "changes": "G3 filtered Labs, three approved train exclusions, new train-only preprocessing; alpha recomputed by unchanged train-label rule. No hyperparameter search or probability calibration."
+            },
+            "data_revision": "v2_storetime",
+            "train_rows": 5416,
+            "train_positive": 514,
+            "scope": "Fixed-recipe G3 Labs five-seed completion; train/validation only; no search or test access.",
+            "base_config": "05_configs/labs_seed01_focal.yaml"
+          },
+          "feature_interface": "pre_output_128"
+        }
+      }
+    },
+    {
+      "seed": 20260906,
+      "config": {
+        "d": 128,
+        "layers": 2,
+        "heads": 4,
+        "dropout": 0.1,
+        "ff_multiplier": 2,
+        "norm_first": true,
+        "family": "transformer",
+        "strategy": "frozen",
+        "initialization": "random",
+        "proposed": true,
+        "cxr": "C2",
+        "batch_size": 16,
+        "precision": "float32",
+        "augmentation": false,
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0.0,
+        "encoder_lrs": {
+          "cxr": 0.000002951,
+          "ecg": 0.0001,
+          "labs": 0.0001
+        },
+        "loss": "BCEWithLogitsLoss",
+        "pos_weight": 1.0,
+        "max_epochs": 50,
+        "min_epochs": 5,
+        "patience": 15,
+        "min_delta": 0.0,
+        "freeze_epochs": 2,
+        "gradient_clip": 1.0,
+        "scheduler": "ReduceLROnPlateau",
+        "scheduler_mode": "max",
+        "scheduler_factor": 0.5,
+        "scheduler_patience": 10,
+        "threshold": 0.5,
+        "sample_distribution": "full50",
+        "consistency": "mse",
+        "lambda_cons": 0.0,
+        "missing_mode": "hard",
+        "selection": "validation_macro7_AUPRC",
+        "num_workers": 0,
+        "test_access": false,
+        "stage": 12,
+        "candidate_id": "proposed_no_consistency",
+        "run_id": "proposed_no_consistency_seed03",
+        "seed": 20260906,
+        "seed_label": "seed03",
+        "teacher_run_id": "weighted_fusion_seed03",
+        "teacher_source": "formal_weighted_full_reference"
+      },
+      "epochs": 16,
+      "best_epoch": 1,
+      "trainable_parameters": 585729,
+      "initialization_exact_replay": true,
+      "projection_initialization_independently_identical": true,
+      "lambda0_history_all_consistency_zero": true,
+      "teacher_loaded_in_original": true,
+      "teacher_affects_loss_or_gradients": false,
+      "all_epoch_mask_and_batch_order_exact": true,
+      "existing_shared_mask_epochs": 18,
+      "source_encoders": {
+        "cxr": {
+          "seed": 20260906,
+          "actual_config": {
+            "run_id": "cxr_layer4_seed03",
+            "step": 73,
+            "model": "resnet50",
+            "weight_source": "torchvision.ResNet50_Weights.IMAGENET1K_V1",
+            "seed": 20260906,
+            "seed_label": "seed03",
+            "resolution": 224,
+            "augmentation": false,
+            "freeze_epochs": 2,
+            "freeze_strategy": "head_only",
+            "optimizer": "Adam",
+            "learning_rate": 0.00002951,
+            "betas": [
+              0.9,
+              0.9
+            ],
+            "weight_decay": 0.0,
+            "batch_size": 16,
+            "num_workers": 2,
+            "max_epochs": 50,
+            "patience": 15,
+            "min_epochs": 7,
+            "min_delta": 0.0,
+            "scheduler": "ReduceLROnPlateau",
+            "scheduler_factor": 0.5,
+            "scheduler_patience": 10,
+            "gradient_clip_norm": 1.0,
+            "amp": true,
+            "max_amp_skips_per_epoch": 5,
+            "pos_weight": 9.536964980544747,
+            "weighted_sampler": false,
+            "selection_metric": "validation_AUPRC",
+            "prediction_threshold": 0.5,
+            "evaluation_loss": "unweighted_BCEWithLogits",
+            "test_access": false,
+            "recipe_basis": {
+              "official_reuse": "torchvision ResNet50; torch Adam, BCEWithLogitsLoss, AMP, clipping, ReduceLROnPlateau; sklearn metrics",
+              "MedFuse_parameters": "learning_rate 2.951e-5, Adam betas (0.9,0.9), batch 16, maximum 50 epochs, patience 15, plateau factor 0.5/patience 10",
+              "Topic_overrides": "ResNet50 not ResNet34; ImageNet initialization; freeze then full fine-tune; AUPRC not AUROC selects best checkpoint",
+              "local_gap_choices": "first 2 epochs head only; minimum 5 full-finetuning epochs; gradient norm 1; AMP fp16; U05 mild augmentation; U08 training-only class weight",
+              "limitation": "Adapted mortality baseline, not a reproduction of the MedFuse cohort or published scores",
+              "comparison_override": {
+                "augmentation": false
+              }
+            },
+            "comparison_factor": "augmentation",
+            "selection_plan": "05_configs/cxr_model_selection_plan.json",
+            "train_rows": 5416,
+            "train_positive": 514,
+            "data_revision": "g3_matched_v1",
+            "scope": "Locked-recipe retraining; train/validation only; no search.",
+            "cxr_scope": "layer4"
+          },
+          "feature_interface": "pre_fc_2048"
+        },
+        "ecg": {
+          "seed": 20260906,
+          "actual_config": {
+            "run_id": "ecg_seed03_g3",
+            "step": 73,
+            "model": "cava_ribeiro_resnet1d",
+            "seed": 20260906,
+            "seed_label": "seed03",
+            "input_shape": [
+              12,
+              5000
+            ],
+            "channels": [
+              64,
+              128,
+              196,
+              256,
+              320
+            ],
+            "sequence_lengths": [
+              5000,
+              1000,
+              200,
+              40,
+              8
+            ],
+            "kernel_size": 17,
+            "n_blocks": 5,
+            "dropout": 0.5,
+            "filter_mode": "none",
+            "pooling": "temporal_mean",
+            "initialization": "official_PyTorch_random_initialization_no_pretrained_weights",
+            "optimizer": "AdamW",
+            "learning_rate": 0.001,
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "weight_decay": 0.01,
+            "scheduler": "ReduceLROnPlateau",
+            "scheduler_factor": 0.1,
+            "scheduler_patience": 10,
+            "scheduler_min_lr": 1E-8,
+            "batch_size": 32,
+            "num_workers": 2,
+            "max_epochs": 50,
+            "patience": 15,
+            "min_epochs": 5,
+            "min_delta": 0.0,
+            "amp": false,
+            "max_amp_skips_per_epoch": 0,
+            "gradient_clip_norm": 1.0,
+            "pos_weight": 9.536964980544747,
+            "weighted_sampler": false,
+            "selection_metric": "validation_AUPRC",
+            "prediction_threshold": 0.5,
+            "evaluation_loss": "unweighted_BCEWithLogits",
+            "test_access": false,
+            "recipe_basis": {
+              "source": "CAVA GenericModel.py actual AdamW lr=1e-3, wd=.01, plateau patience10/factor.1; Ribeiro_Classifier.py kernels17, dropout.8, channels.",
+              "local_choices": "Batch32 and FP32 for local memory/numeric budget; max50/early15 follow common U09 budget; U08 train class weight; GAP follows Topic_01_02.",
+              "scope": "Adapted admission mortality baseline; not a reproduction of CAVA survival cohorts, labels, preprocessing or published scores."
+            },
+            "train_rows": 5416,
+            "train_positive": 514,
+            "data_revision": "g3_matched_v1",
+            "scope": "Locked-recipe retraining; train/validation only; no search."
+          },
+          "feature_interface": "temporal_mean_320"
+        },
+        "labs": {
+          "seed": 20260906,
+          "actual_config": {
+            "run_id": "labs_seed03_g3_focal",
+            "step": 73,
+            "model": "official_rtdl_mlp",
+            "seed": 20260906,
+            "seed_label": "seed03",
+            "input_shape": [
+              100
+            ],
+            "hidden_dim": 128,
+            "hidden_layers": 2,
+            "total_linear_layers": 3,
+            "dropout": 0.1,
+            "optimizer": "AdamW",
+            "learning_rate": 0.001,
+            "weight_decay": 0.01,
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "scheduler": "ReduceLROnPlateau",
+            "scheduler_factor": 0.1,
+            "scheduler_patience": 10,
+            "scheduler_min_lr": 1E-8,
+            "batch_size": 128,
+            "num_workers": 0,
+            "max_epochs": 50,
+            "patience": 15,
+            "min_epochs": 5,
+            "min_delta": 0.0,
+            "amp": false,
+            "max_amp_skips_per_epoch": 0,
+            "gradient_clip_norm": 1.0,
+            "loss": "official_sigmoid_focal",
+            "pos_weight": 1.0,
+            "pos_weight_scheme": "alpha_instead_of_pos_weight",
+            "focal_alpha": 0.905096011816839,
+            "focal_gamma": 2.0,
+            "weighted_sampler": false,
+            "selection_metric": "validation_AUPRC",
+            "prediction_threshold": 0.5,
+            "evaluation_loss": "unweighted_BCEWithLogits",
+            "test_access": false,
+            "recipe_basis": {
+              "model": "Direct SHA-pinned official RTDL MLP, 100 inputs, two width128 hidden blocks and output, dropout0.1.",
+              "training": "Official torchvision sigmoid_focal_loss alpha=train negative fraction, gamma2; AdamW lr.001 wd.01; original 50 epochs/patience15 and validation AP best checkpoint.",
+              "changes": "G3 filtered Labs, three approved train exclusions, new train-only preprocessing; alpha recomputed by unchanged train-label rule. No hyperparameter search or probability calibration."
+            },
+            "data_revision": "v2_storetime",
+            "train_rows": 5416,
+            "train_positive": 514,
+            "scope": "Fixed-recipe G3 Labs five-seed completion; train/validation only; no search or test access.",
+            "base_config": "05_configs/labs_seed01_focal.yaml"
+          },
+          "feature_interface": "pre_output_128"
+        }
+      }
+    },
+    {
+      "seed": 20260907,
+      "config": {
+        "d": 128,
+        "layers": 2,
+        "heads": 4,
+        "dropout": 0.1,
+        "ff_multiplier": 2,
+        "norm_first": true,
+        "family": "transformer",
+        "strategy": "frozen",
+        "initialization": "random",
+        "proposed": true,
+        "cxr": "C2",
+        "batch_size": 16,
+        "precision": "float32",
+        "augmentation": false,
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0.0,
+        "encoder_lrs": {
+          "cxr": 0.000002951,
+          "ecg": 0.0001,
+          "labs": 0.0001
+        },
+        "loss": "BCEWithLogitsLoss",
+        "pos_weight": 1.0,
+        "max_epochs": 50,
+        "min_epochs": 5,
+        "patience": 15,
+        "min_delta": 0.0,
+        "freeze_epochs": 2,
+        "gradient_clip": 1.0,
+        "scheduler": "ReduceLROnPlateau",
+        "scheduler_mode": "max",
+        "scheduler_factor": 0.5,
+        "scheduler_patience": 10,
+        "threshold": 0.5,
+        "sample_distribution": "full50",
+        "consistency": "mse",
+        "lambda_cons": 0.0,
+        "missing_mode": "hard",
+        "selection": "validation_macro7_AUPRC",
+        "num_workers": 0,
+        "test_access": false,
+        "stage": 12,
+        "candidate_id": "proposed_no_consistency",
+        "run_id": "proposed_no_consistency_seed04",
+        "seed": 20260907,
+        "seed_label": "seed04",
+        "teacher_run_id": "weighted_fusion_seed04",
+        "teacher_source": "formal_weighted_full_reference"
+      },
+      "epochs": 16,
+      "best_epoch": 1,
+      "trainable_parameters": 585729,
+      "initialization_exact_replay": true,
+      "projection_initialization_independently_identical": true,
+      "lambda0_history_all_consistency_zero": true,
+      "teacher_loaded_in_original": true,
+      "teacher_affects_loss_or_gradients": false,
+      "all_epoch_mask_and_batch_order_exact": true,
+      "existing_shared_mask_epochs": 18,
+      "source_encoders": {
+        "cxr": {
+          "seed": 20260907,
+          "actual_config": {
+            "run_id": "cxr_layer4_seed04",
+            "step": 73,
+            "model": "resnet50",
+            "weight_source": "torchvision.ResNet50_Weights.IMAGENET1K_V1",
+            "seed": 20260907,
+            "seed_label": "seed04",
+            "resolution": 224,
+            "augmentation": false,
+            "freeze_epochs": 2,
+            "freeze_strategy": "head_only",
+            "optimizer": "Adam",
+            "learning_rate": 0.00002951,
+            "betas": [
+              0.9,
+              0.9
+            ],
+            "weight_decay": 0.0,
+            "batch_size": 16,
+            "num_workers": 2,
+            "max_epochs": 50,
+            "patience": 15,
+            "min_epochs": 7,
+            "min_delta": 0.0,
+            "scheduler": "ReduceLROnPlateau",
+            "scheduler_factor": 0.5,
+            "scheduler_patience": 10,
+            "gradient_clip_norm": 1.0,
+            "amp": true,
+            "max_amp_skips_per_epoch": 5,
+            "pos_weight": 9.536964980544747,
+            "weighted_sampler": false,
+            "selection_metric": "validation_AUPRC",
+            "prediction_threshold": 0.5,
+            "evaluation_loss": "unweighted_BCEWithLogits",
+            "test_access": false,
+            "recipe_basis": {
+              "official_reuse": "torchvision ResNet50; torch Adam, BCEWithLogitsLoss, AMP, clipping, ReduceLROnPlateau; sklearn metrics",
+              "MedFuse_parameters": "learning_rate 2.951e-5, Adam betas (0.9,0.9), batch 16, maximum 50 epochs, patience 15, plateau factor 0.5/patience 10",
+              "Topic_overrides": "ResNet50 not ResNet34; ImageNet initialization; freeze then full fine-tune; AUPRC not AUROC selects best checkpoint",
+              "local_gap_choices": "first 2 epochs head only; minimum 5 full-finetuning epochs; gradient norm 1; AMP fp16; U05 mild augmentation; U08 training-only class weight",
+              "limitation": "Adapted mortality baseline, not a reproduction of the MedFuse cohort or published scores",
+              "comparison_override": {
+                "augmentation": false
+              }
+            },
+            "comparison_factor": "augmentation",
+            "selection_plan": "05_configs/cxr_model_selection_plan.json",
+            "train_rows": 5416,
+            "train_positive": 514,
+            "data_revision": "g3_matched_v1",
+            "scope": "Locked-recipe retraining; train/validation only; no search.",
+            "cxr_scope": "layer4"
+          },
+          "feature_interface": "pre_fc_2048"
+        },
+        "ecg": {
+          "seed": 20260907,
+          "actual_config": {
+            "run_id": "ecg_seed04_g3",
+            "step": 73,
+            "model": "cava_ribeiro_resnet1d",
+            "seed": 20260907,
+            "seed_label": "seed04",
+            "input_shape": [
+              12,
+              5000
+            ],
+            "channels": [
+              64,
+              128,
+              196,
+              256,
+              320
+            ],
+            "sequence_lengths": [
+              5000,
+              1000,
+              200,
+              40,
+              8
+            ],
+            "kernel_size": 17,
+            "n_blocks": 5,
+            "dropout": 0.5,
+            "filter_mode": "none",
+            "pooling": "temporal_mean",
+            "initialization": "official_PyTorch_random_initialization_no_pretrained_weights",
+            "optimizer": "AdamW",
+            "learning_rate": 0.001,
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "weight_decay": 0.01,
+            "scheduler": "ReduceLROnPlateau",
+            "scheduler_factor": 0.1,
+            "scheduler_patience": 10,
+            "scheduler_min_lr": 1E-8,
+            "batch_size": 32,
+            "num_workers": 2,
+            "max_epochs": 50,
+            "patience": 15,
+            "min_epochs": 5,
+            "min_delta": 0.0,
+            "amp": false,
+            "max_amp_skips_per_epoch": 0,
+            "gradient_clip_norm": 1.0,
+            "pos_weight": 9.536964980544747,
+            "weighted_sampler": false,
+            "selection_metric": "validation_AUPRC",
+            "prediction_threshold": 0.5,
+            "evaluation_loss": "unweighted_BCEWithLogits",
+            "test_access": false,
+            "recipe_basis": {
+              "source": "CAVA GenericModel.py actual AdamW lr=1e-3, wd=.01, plateau patience10/factor.1; Ribeiro_Classifier.py kernels17, dropout.8, channels.",
+              "local_choices": "Batch32 and FP32 for local memory/numeric budget; max50/early15 follow common U09 budget; U08 train class weight; GAP follows Topic_01_02.",
+              "scope": "Adapted admission mortality baseline; not a reproduction of CAVA survival cohorts, labels, preprocessing or published scores."
+            },
+            "train_rows": 5416,
+            "train_positive": 514,
+            "data_revision": "g3_matched_v1",
+            "scope": "Locked-recipe retraining; train/validation only; no search."
+          },
+          "feature_interface": "temporal_mean_320"
+        },
+        "labs": {
+          "seed": 20260907,
+          "actual_config": {
+            "run_id": "labs_seed04_g3_focal",
+            "step": 73,
+            "model": "official_rtdl_mlp",
+            "seed": 20260907,
+            "seed_label": "seed04",
+            "input_shape": [
+              100
+            ],
+            "hidden_dim": 128,
+            "hidden_layers": 2,
+            "total_linear_layers": 3,
+            "dropout": 0.1,
+            "optimizer": "AdamW",
+            "learning_rate": 0.001,
+            "weight_decay": 0.01,
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "scheduler": "ReduceLROnPlateau",
+            "scheduler_factor": 0.1,
+            "scheduler_patience": 10,
+            "scheduler_min_lr": 1E-8,
+            "batch_size": 128,
+            "num_workers": 0,
+            "max_epochs": 50,
+            "patience": 15,
+            "min_epochs": 5,
+            "min_delta": 0.0,
+            "amp": false,
+            "max_amp_skips_per_epoch": 0,
+            "gradient_clip_norm": 1.0,
+            "loss": "official_sigmoid_focal",
+            "pos_weight": 1.0,
+            "pos_weight_scheme": "alpha_instead_of_pos_weight",
+            "focal_alpha": 0.905096011816839,
+            "focal_gamma": 2.0,
+            "weighted_sampler": false,
+            "selection_metric": "validation_AUPRC",
+            "prediction_threshold": 0.5,
+            "evaluation_loss": "unweighted_BCEWithLogits",
+            "test_access": false,
+            "recipe_basis": {
+              "model": "Direct SHA-pinned official RTDL MLP, 100 inputs, two width128 hidden blocks and output, dropout0.1.",
+              "training": "Official torchvision sigmoid_focal_loss alpha=train negative fraction, gamma2; AdamW lr.001 wd.01; original 50 epochs/patience15 and validation AP best checkpoint.",
+              "changes": "G3 filtered Labs, three approved train exclusions, new train-only preprocessing; alpha recomputed by unchanged train-label rule. No hyperparameter search or probability calibration."
+            },
+            "data_revision": "v2_storetime",
+            "train_rows": 5416,
+            "train_positive": 514,
+            "scope": "Fixed-recipe G3 Labs five-seed completion; train/validation only; no search or test access.",
+            "base_config": "05_configs/labs_seed01_focal.yaml"
+          },
+          "feature_interface": "pre_output_128"
+        }
+      }
+    },
+    {
+      "seed": 20260908,
+      "config": {
+        "d": 128,
+        "layers": 2,
+        "heads": 4,
+        "dropout": 0.1,
+        "ff_multiplier": 2,
+        "norm_first": true,
+        "family": "transformer",
+        "strategy": "frozen",
+        "initialization": "random",
+        "proposed": true,
+        "cxr": "C2",
+        "batch_size": 16,
+        "precision": "float32",
+        "augmentation": false,
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0.0,
+        "encoder_lrs": {
+          "cxr": 0.000002951,
+          "ecg": 0.0001,
+          "labs": 0.0001
+        },
+        "loss": "BCEWithLogitsLoss",
+        "pos_weight": 1.0,
+        "max_epochs": 50,
+        "min_epochs": 5,
+        "patience": 15,
+        "min_delta": 0.0,
+        "freeze_epochs": 2,
+        "gradient_clip": 1.0,
+        "scheduler": "ReduceLROnPlateau",
+        "scheduler_mode": "max",
+        "scheduler_factor": 0.5,
+        "scheduler_patience": 10,
+        "threshold": 0.5,
+        "sample_distribution": "full50",
+        "consistency": "mse",
+        "lambda_cons": 0.0,
+        "missing_mode": "hard",
+        "selection": "validation_macro7_AUPRC",
+        "num_workers": 0,
+        "test_access": false,
+        "stage": 12,
+        "candidate_id": "proposed_no_consistency",
+        "run_id": "proposed_no_consistency_seed05",
+        "seed": 20260908,
+        "seed_label": "seed05",
+        "teacher_run_id": "weighted_fusion_seed05",
+        "teacher_source": "formal_weighted_full_reference"
+      },
+      "epochs": 17,
+      "best_epoch": 2,
+      "trainable_parameters": 585729,
+      "initialization_exact_replay": true,
+      "projection_initialization_independently_identical": true,
+      "lambda0_history_all_consistency_zero": true,
+      "teacher_loaded_in_original": true,
+      "teacher_affects_loss_or_gradients": false,
+      "all_epoch_mask_and_batch_order_exact": true,
+      "existing_shared_mask_epochs": 21,
+      "source_encoders": {
+        "cxr": {
+          "seed": 20260908,
+          "actual_config": {
+            "run_id": "cxr_layer4_seed05",
+            "step": 73,
+            "model": "resnet50",
+            "weight_source": "torchvision.ResNet50_Weights.IMAGENET1K_V1",
+            "seed": 20260908,
+            "seed_label": "seed05",
+            "resolution": 224,
+            "augmentation": false,
+            "freeze_epochs": 2,
+            "freeze_strategy": "head_only",
+            "optimizer": "Adam",
+            "learning_rate": 0.00002951,
+            "betas": [
+              0.9,
+              0.9
+            ],
+            "weight_decay": 0.0,
+            "batch_size": 16,
+            "num_workers": 2,
+            "max_epochs": 50,
+            "patience": 15,
+            "min_epochs": 7,
+            "min_delta": 0.0,
+            "scheduler": "ReduceLROnPlateau",
+            "scheduler_factor": 0.5,
+            "scheduler_patience": 10,
+            "gradient_clip_norm": 1.0,
+            "amp": true,
+            "max_amp_skips_per_epoch": 5,
+            "pos_weight": 9.536964980544747,
+            "weighted_sampler": false,
+            "selection_metric": "validation_AUPRC",
+            "prediction_threshold": 0.5,
+            "evaluation_loss": "unweighted_BCEWithLogits",
+            "test_access": false,
+            "recipe_basis": {
+              "official_reuse": "torchvision ResNet50; torch Adam, BCEWithLogitsLoss, AMP, clipping, ReduceLROnPlateau; sklearn metrics",
+              "MedFuse_parameters": "learning_rate 2.951e-5, Adam betas (0.9,0.9), batch 16, maximum 50 epochs, patience 15, plateau factor 0.5/patience 10",
+              "Topic_overrides": "ResNet50 not ResNet34; ImageNet initialization; freeze then full fine-tune; AUPRC not AUROC selects best checkpoint",
+              "local_gap_choices": "first 2 epochs head only; minimum 5 full-finetuning epochs; gradient norm 1; AMP fp16; U05 mild augmentation; U08 training-only class weight",
+              "limitation": "Adapted mortality baseline, not a reproduction of the MedFuse cohort or published scores",
+              "comparison_override": {
+                "augmentation": false
+              }
+            },
+            "comparison_factor": "augmentation",
+            "selection_plan": "05_configs/cxr_model_selection_plan.json",
+            "train_rows": 5416,
+            "train_positive": 514,
+            "data_revision": "g3_matched_v1",
+            "scope": "Locked-recipe retraining; train/validation only; no search.",
+            "cxr_scope": "layer4"
+          },
+          "feature_interface": "pre_fc_2048"
+        },
+        "ecg": {
+          "seed": 20260908,
+          "actual_config": {
+            "run_id": "ecg_seed05_g3",
+            "step": 73,
+            "model": "cava_ribeiro_resnet1d",
+            "seed": 20260908,
+            "seed_label": "seed05",
+            "input_shape": [
+              12,
+              5000
+            ],
+            "channels": [
+              64,
+              128,
+              196,
+              256,
+              320
+            ],
+            "sequence_lengths": [
+              5000,
+              1000,
+              200,
+              40,
+              8
+            ],
+            "kernel_size": 17,
+            "n_blocks": 5,
+            "dropout": 0.5,
+            "filter_mode": "none",
+            "pooling": "temporal_mean",
+            "initialization": "official_PyTorch_random_initialization_no_pretrained_weights",
+            "optimizer": "AdamW",
+            "learning_rate": 0.001,
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "weight_decay": 0.01,
+            "scheduler": "ReduceLROnPlateau",
+            "scheduler_factor": 0.1,
+            "scheduler_patience": 10,
+            "scheduler_min_lr": 1E-8,
+            "batch_size": 32,
+            "num_workers": 2,
+            "max_epochs": 50,
+            "patience": 15,
+            "min_epochs": 5,
+            "min_delta": 0.0,
+            "amp": false,
+            "max_amp_skips_per_epoch": 0,
+            "gradient_clip_norm": 1.0,
+            "pos_weight": 9.536964980544747,
+            "weighted_sampler": false,
+            "selection_metric": "validation_AUPRC",
+            "prediction_threshold": 0.5,
+            "evaluation_loss": "unweighted_BCEWithLogits",
+            "test_access": false,
+            "recipe_basis": {
+              "source": "CAVA GenericModel.py actual AdamW lr=1e-3, wd=.01, plateau patience10/factor.1; Ribeiro_Classifier.py kernels17, dropout.8, channels.",
+              "local_choices": "Batch32 and FP32 for local memory/numeric budget; max50/early15 follow common U09 budget; U08 train class weight; GAP follows Topic_01_02.",
+              "scope": "Adapted admission mortality baseline; not a reproduction of CAVA survival cohorts, labels, preprocessing or published scores."
+            },
+            "train_rows": 5416,
+            "train_positive": 514,
+            "data_revision": "g3_matched_v1",
+            "scope": "Locked-recipe retraining; train/validation only; no search."
+          },
+          "feature_interface": "temporal_mean_320"
+        },
+        "labs": {
+          "seed": 20260908,
+          "actual_config": {
+            "run_id": "labs_seed05_g3_focal",
+            "step": 73,
+            "model": "official_rtdl_mlp",
+            "seed": 20260908,
+            "seed_label": "seed05",
+            "input_shape": [
+              100
+            ],
+            "hidden_dim": 128,
+            "hidden_layers": 2,
+            "total_linear_layers": 3,
+            "dropout": 0.1,
+            "optimizer": "AdamW",
+            "learning_rate": 0.001,
+            "weight_decay": 0.01,
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "scheduler": "ReduceLROnPlateau",
+            "scheduler_factor": 0.1,
+            "scheduler_patience": 10,
+            "scheduler_min_lr": 1E-8,
+            "batch_size": 128,
+            "num_workers": 0,
+            "max_epochs": 50,
+            "patience": 15,
+            "min_epochs": 5,
+            "min_delta": 0.0,
+            "amp": false,
+            "max_amp_skips_per_epoch": 0,
+            "gradient_clip_norm": 1.0,
+            "loss": "official_sigmoid_focal",
+            "pos_weight": 1.0,
+            "pos_weight_scheme": "alpha_instead_of_pos_weight",
+            "focal_alpha": 0.905096011816839,
+            "focal_gamma": 2.0,
+            "weighted_sampler": false,
+            "selection_metric": "validation_AUPRC",
+            "prediction_threshold": 0.5,
+            "evaluation_loss": "unweighted_BCEWithLogits",
+            "test_access": false,
+            "recipe_basis": {
+              "model": "Direct SHA-pinned official RTDL MLP, 100 inputs, two width128 hidden blocks and output, dropout0.1.",
+              "training": "Official torchvision sigmoid_focal_loss alpha=train negative fraction, gamma2; AdamW lr.001 wd.01; original 50 epochs/patience15 and validation AP best checkpoint.",
+              "changes": "G3 filtered Labs, three approved train exclusions, new train-only preprocessing; alpha recomputed by unchanged train-label rule. No hyperparameter search or probability calibration."
+            },
+            "data_revision": "v2_storetime",
+            "train_rows": 5416,
+            "train_positive": 514,
+            "scope": "Fixed-recipe G3 Labs five-seed completion; train/validation only; no search or test access.",
+            "base_config": "05_configs/labs_seed01_focal.yaml"
+          },
+          "feature_interface": "pre_output_128"
+        }
+      }
+    }
+  ],
+  "features": [
+    {
+      "seed": 20260904,
+      "modality": "cxr",
+      "split": "train",
+      "shape": [
+        5416,
+        2048
+      ]
+    },
+    {
+      "seed": 20260904,
+      "modality": "cxr",
+      "split": "validation",
+      "shape": [
+        418,
+        2048
+      ]
+    },
+    {
+      "seed": 20260904,
+      "modality": "ecg",
+      "split": "train",
+      "shape": [
+        5416,
+        320
+      ]
+    },
+    {
+      "seed": 20260904,
+      "modality": "ecg",
+      "split": "validation",
+      "shape": [
+        418,
+        320
+      ]
+    },
+    {
+      "seed": 20260904,
+      "modality": "labs",
+      "split": "train",
+      "shape": [
+        5416,
+        128
+      ]
+    },
+    {
+      "seed": 20260904,
+      "modality": "labs",
+      "split": "validation",
+      "shape": [
+        418,
+        128
+      ]
+    },
+    {
+      "seed": 20260905,
+      "modality": "cxr",
+      "split": "train",
+      "shape": [
+        5416,
+        2048
+      ]
+    },
+    {
+      "seed": 20260905,
+      "modality": "cxr",
+      "split": "validation",
+      "shape": [
+        418,
+        2048
+      ]
+    },
+    {
+      "seed": 20260905,
+      "modality": "ecg",
+      "split": "train",
+      "shape": [
+        5416,
+        320
+      ]
+    },
+    {
+      "seed": 20260905,
+      "modality": "ecg",
+      "split": "validation",
+      "shape": [
+        418,
+        320
+      ]
+    },
+    {
+      "seed": 20260905,
+      "modality": "labs",
+      "split": "train",
+      "shape": [
+        5416,
+        128
+      ]
+    },
+    {
+      "seed": 20260905,
+      "modality": "labs",
+      "split": "validation",
+      "shape": [
+        418,
+        128
+      ]
+    },
+    {
+      "seed": 20260906,
+      "modality": "cxr",
+      "split": "train",
+      "shape": [
+        5416,
+        2048
+      ]
+    },
+    {
+      "seed": 20260906,
+      "modality": "cxr",
+      "split": "validation",
+      "shape": [
+        418,
+        2048
+      ]
+    },
+    {
+      "seed": 20260906,
+      "modality": "ecg",
+      "split": "train",
+      "shape": [
+        5416,
+        320
+      ]
+    },
+    {
+      "seed": 20260906,
+      "modality": "ecg",
+      "split": "validation",
+      "shape": [
+        418,
+        320
+      ]
+    },
+    {
+      "seed": 20260906,
+      "modality": "labs",
+      "split": "train",
+      "shape": [
+        5416,
+        128
+      ]
+    },
+    {
+      "seed": 20260906,
+      "modality": "labs",
+      "split": "validation",
+      "shape": [
+        418,
+        128
+      ]
+    },
+    {
+      "seed": 20260907,
+      "modality": "cxr",
+      "split": "train",
+      "shape": [
+        5416,
+        2048
+      ]
+    },
+    {
+      "seed": 20260907,
+      "modality": "cxr",
+      "split": "validation",
+      "shape": [
+        418,
+        2048
+      ]
+    },
+    {
+      "seed": 20260907,
+      "modality": "ecg",
+      "split": "train",
+      "shape": [
+        5416,
+        320
+      ]
+    },
+    {
+      "seed": 20260907,
+      "modality": "ecg",
+      "split": "validation",
+      "shape": [
+        418,
+        320
+      ]
+    },
+    {
+      "seed": 20260907,
+      "modality": "labs",
+      "split": "train",
+      "shape": [
+        5416,
+        128
+      ]
+    },
+    {
+      "seed": 20260907,
+      "modality": "labs",
+      "split": "validation",
+      "shape": [
+        418,
+        128
+      ]
+    },
+    {
+      "seed": 20260908,
+      "modality": "cxr",
+      "split": "train",
+      "shape": [
+        5416,
+        2048
+      ]
+    },
+    {
+      "seed": 20260908,
+      "modality": "cxr",
+      "split": "validation",
+      "shape": [
+        418,
+        2048
+      ]
+    },
+    {
+      "seed": 20260908,
+      "modality": "ecg",
+      "split": "train",
+      "shape": [
+        5416,
+        320
+      ]
+    },
+    {
+      "seed": 20260908,
+      "modality": "ecg",
+      "split": "validation",
+      "shape": [
+        418,
+        320
+      ]
+    },
+    {
+      "seed": 20260908,
+      "modality": "labs",
+      "split": "train",
+      "shape": [
+        5416,
+        128
+      ]
+    },
+    {
+      "seed": 20260908,
+      "modality": "labs",
+      "split": "validation",
+      "shape": [
+        418,
+        128
+      ]
+    }
+  ],
+  "existing_masks": [
+    {
+      "seed": 20260904,
+      "epoch": 1,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260904,
+      "epoch": 2,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260904,
+      "epoch": 3,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260904,
+      "epoch": 4,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260904,
+      "epoch": 5,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260904,
+      "epoch": 6,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260904,
+      "epoch": 7,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260904,
+      "epoch": 8,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260904,
+      "epoch": 9,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260904,
+      "epoch": 10,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260904,
+      "epoch": 11,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260904,
+      "epoch": 12,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260904,
+      "epoch": 13,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260904,
+      "epoch": 14,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260904,
+      "epoch": 15,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260904,
+      "epoch": 16,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260904,
+      "epoch": 17,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260904,
+      "epoch": 18,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260904,
+      "epoch": 19,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260905,
+      "epoch": 1,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260905,
+      "epoch": 2,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260905,
+      "epoch": 3,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260905,
+      "epoch": 4,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260905,
+      "epoch": 5,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260905,
+      "epoch": 6,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260905,
+      "epoch": 7,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260905,
+      "epoch": 8,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260905,
+      "epoch": 9,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260905,
+      "epoch": 10,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260905,
+      "epoch": 11,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260905,
+      "epoch": 12,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260905,
+      "epoch": 13,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260905,
+      "epoch": 14,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260905,
+      "epoch": 15,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260905,
+      "epoch": 16,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260905,
+      "epoch": 17,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260905,
+      "epoch": 18,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260905,
+      "epoch": 19,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260906,
+      "epoch": 1,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260906,
+      "epoch": 2,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260906,
+      "epoch": 3,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260906,
+      "epoch": 4,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260906,
+      "epoch": 5,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260906,
+      "epoch": 6,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260906,
+      "epoch": 7,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260906,
+      "epoch": 8,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260906,
+      "epoch": 9,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260906,
+      "epoch": 10,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260906,
+      "epoch": 11,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260906,
+      "epoch": 12,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260906,
+      "epoch": 13,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260906,
+      "epoch": 14,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260906,
+      "epoch": 15,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260906,
+      "epoch": 16,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260906,
+      "epoch": 17,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260906,
+      "epoch": 18,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260907,
+      "epoch": 1,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260907,
+      "epoch": 2,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260907,
+      "epoch": 3,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260907,
+      "epoch": 4,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260907,
+      "epoch": 5,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260907,
+      "epoch": 6,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260907,
+      "epoch": 7,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260907,
+      "epoch": 8,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260907,
+      "epoch": 9,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260907,
+      "epoch": 10,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260907,
+      "epoch": 11,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260907,
+      "epoch": 12,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260907,
+      "epoch": 13,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260907,
+      "epoch": 14,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260907,
+      "epoch": 15,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260907,
+      "epoch": 16,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260907,
+      "epoch": 17,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260907,
+      "epoch": 18,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260908,
+      "epoch": 1,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260908,
+      "epoch": 2,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260908,
+      "epoch": 3,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260908,
+      "epoch": 4,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260908,
+      "epoch": 5,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260908,
+      "epoch": 6,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260908,
+      "epoch": 7,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260908,
+      "epoch": 8,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260908,
+      "epoch": 9,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260908,
+      "epoch": 10,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260908,
+      "epoch": 11,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260908,
+      "epoch": 12,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260908,
+      "epoch": 13,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260908,
+      "epoch": 14,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260908,
+      "epoch": 15,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260908,
+      "epoch": 16,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260908,
+      "epoch": 17,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260908,
+      "epoch": 18,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260908,
+      "epoch": 19,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260908,
+      "epoch": 20,
+      "exact_reproduction": true
+    },
+    {
+      "seed": 20260908,
+      "epoch": 21,
+      "exact_reproduction": true
+    }
+  ],
+  "code_locations": {
+    "seed_all": {
+      "line": 90,
+      "end_line": 98
+    },
+    "ProjectionHeads": {
+      "line": 6,
+      "end_line": 9
+    },
+    "ModalityEmbedding": {
+      "line": 4,
+      "end_line": 6
+    },
+    "validate_mask": {
+      "line": 4,
+      "end_line": 6
+    },
+    "content_free": {
+      "line": 8,
+      "end_line": 9
+    },
+    "token_inputs": {
+      "line": 11,
+      "end_line": 21
+    },
+    "Fusion": {
+      "line": 12,
+      "end_line": 75
+    },
+    "CompleteModel": {
+      "line": 77,
+      "end_line": 89
+    },
+    "epoch_masks": {
+      "line": 6,
+      "end_line": 20
+    },
+    "state_digest": {
+      "line": 102,
+      "end_line": 110
+    },
+    "make_model": {
+      "line": 31,
+      "end_line": 35
+    },
+    "datasets": {
+      "line": 38,
+      "end_line": 41
+    },
+    "evaluate": {
+      "line": 44,
+      "end_line": 66
+    },
+    "fit": {
+      "line": 132,
+      "end_line": 291
+    },
+    "LocalDataset": {
+      "line": 98,
+      "end_line": 118
+    },
+    "build_features": {
+      "line": 13,
+      "end_line": 50
+    }
+  },
+  "disclosures": [
+    {
+      "topic": "teacher",
+      "finding": "Historical lambda=0 fit binds and loads same-seed formal Weighted teacher cache; consistency_loss is not called because lambda_cons is zero; train_loss exactly equals train_bce across all historical epochs. Teacher does not enter objective/gradient. New MLP can omit this inactive cache without changing training mathematics."
+    },
+    {
+      "topic": "projection",
+      "finding": "Reuse U10 ProjectionHeads implementation/shape; initialize fresh per same model seed as U12. Loading trained U10 projection weights would introduce unmatched pretrained information and is not the fair control. Exact initial U12 projection replay passed for all five seeds."
+    },
+    {
+      "topic": "epoch_masks",
+      "finding": "Formal full50 shared files exist for 19/19/18/18/21 epochs. For MLP epochs beyond those files, use original locked epoch_masks rule deterministically; write only independent masks and identify these as rule extensions, not epochs the original U12 actually trained."
+    },
+    {
+      "topic": "training duration",
+      "finding": "Same max50/min5/patience15 stopping rule does not imply identical realized epochs or optimizer LR trajectory. Report actual epochs/cost; do not truncate or retune to force equal outcomes."
+    }
+  ],
+  "source_code_unchanged": true,
+  "no_new_training": true,
+  "no_test_access": true,
+  "no_supplementary_performance_access": true
+}

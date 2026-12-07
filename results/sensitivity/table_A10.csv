@@ -1,0 +1,73 @@
+Complete input (%),Teacher,Evaluation scope,AUPRC,Brier,Validation loss
+"50%
+(registered)","Weighted
+fusion","Complete
+input","0.5366
+± 0.0194","0.0882
+± 0.0053","0.3211
+± 0.0265"
+"50%
+(registered)","Weighted
+fusion","Six incomplete
+(mean)","0.4418
+± 0.0133","0.1000
+± 0.0038","0.3627
+± 0.0188"
+"50%
+(registered)","Weighted
+fusion","All seven
+(mean)","0.4554
+± 0.0140","0.0983
+± 0.0039","0.3567
+± 0.0189"
+25%,"Weighted
+fusion","Complete
+input","0.5253
+± 0.0193","0.0876
+± 0.0087","0.3311
+± 0.0519"
+25%,"Weighted
+fusion","Six incomplete
+(mean)","0.4371
+± 0.0137","0.0984
+± 0.0042","0.3603
+± 0.0337"
+25%,"Weighted
+fusion","All seven
+(mean)","0.4497
+± 0.0129","0.0968
+± 0.0047","0.3561
+± 0.0356"
+75%,"Weighted
+fusion","Complete
+input","0.5357
+± 0.0236","0.0859
+± 0.0052","0.3162
+± 0.0255"
+75%,"Weighted
+fusion","Six incomplete
+(mean)","0.4380
+± 0.0146","0.1013
+± 0.0035","0.3786
+± 0.0255"
+75%,"Weighted
+fusion","All seven
+(mean)","0.4520
+± 0.0148","0.0991
+± 0.0038","0.3697
+± 0.0244"
+50%,Concatenation,"Complete
+input","0.5368
+± 0.0228","0.0883
+± 0.0052","0.3192
+± 0.0262"
+50%,Concatenation,"Six incomplete
+(mean)","0.4432
+± 0.0146","0.1001
+± 0.0035","0.3619
+± 0.0160"
+50%,Concatenation,"All seven
+(mean)","0.4565
+± 0.0155","0.0984
+± 0.0036","0.3558
+± 0.0158"

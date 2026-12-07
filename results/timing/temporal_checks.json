@@ -1,0 +1,1166 @@
+{
+  "audit_date": "2026-10-26",
+  "scope": "read-only verification; no training, inference, resampling, or source writes",
+  "admissions": 9588,
+  "selected_observed_lab_values": 262719,
+  "view_rows": 45048,
+  "groups": [
+    {
+      "cohort": "mainline",
+      "split": "test",
+      "admissions": 251,
+      "patients": 249,
+      "death_labels": 23,
+      "labs_values": 7483,
+      "cxr_recorded_after_anchor": 0,
+      "ecg_recorded_after_anchor": 0,
+      "labs_charttime_after_anchor_values": 0,
+      "labs_storetime_after_anchor_values": 0,
+      "labs_missing_storetime_values": 0,
+      "labs_storetime_before_charttime_values": 0,
+      "labs_outside_first24h_values": 0,
+      "labs_nonfinite_values": 0,
+      "discharge_at_or_before_anchor": 0,
+      "recorded_death_at_or_before_anchor": 0,
+      "death_time_missing_for_death_label": 0,
+      "outcome_order_verified": 251,
+      "cxr_clinical_availability_unobserved": 251,
+      "ecg_clinical_availability_unobserved": 251,
+      "anchor_changed_by_artificial_mask": 0,
+      "comparison_anchor_mismatches": 0,
+      "anchor_hours_min": 24.009166666666665,
+      "anchor_hours_max": 71.21277777777777,
+      "anchor_hours_median": 36.89111111111111,
+      "cxr_hours_min": 24.009166666666665,
+      "cxr_hours_max": 71.21277777777777,
+      "candidate_labs_completion_differs_from_final_selected": 0,
+      "selected_charttime_max_before_fixed_anchor": 0,
+      "raw_cxr_subsecond_after_saved_anchor": 217,
+      "raw_cxr_subsecond_max_after_anchor_seconds": 0.984,
+      "recorded_outcome_not_after_raw_cxr": 0
+    },
+    {
+      "cohort": "mainline",
+      "split": "train",
+      "admissions": 5416,
+      "patients": 4891,
+      "death_labels": 514,
+      "labs_values": 162083,
+      "cxr_recorded_after_anchor": 0,
+      "ecg_recorded_after_anchor": 0,
+      "labs_charttime_after_anchor_values": 0,
+      "labs_storetime_after_anchor_values": 0,
+      "labs_missing_storetime_values": 0,
+      "labs_storetime_before_charttime_values": 0,
+      "labs_outside_first24h_values": 0,
+      "labs_nonfinite_values": 0,
+      "discharge_at_or_before_anchor": 0,
+      "recorded_death_at_or_before_anchor": 0,
+      "death_time_missing_for_death_label": 1,
+      "outcome_order_verified": 5415,
+      "cxr_clinical_availability_unobserved": 5416,
+      "ecg_clinical_availability_unobserved": 5416,
+      "anchor_changed_by_artificial_mask": null,
+      "comparison_anchor_mismatches": 0,
+      "anchor_hours_min": 24.0025,
+      "anchor_hours_max": 71.99416666666667,
+      "anchor_hours_median": 38.72027777777778,
+      "cxr_hours_min": 24.0025,
+      "cxr_hours_max": 71.99416666666667,
+      "candidate_labs_completion_differs_from_final_selected": 0,
+      "selected_charttime_max_before_fixed_anchor": 0,
+      "raw_cxr_subsecond_after_saved_anchor": 4637,
+      "raw_cxr_subsecond_max_after_anchor_seconds": 0.984,
+      "recorded_outcome_not_after_raw_cxr": 0
+    },
+    {
+      "cohort": "mainline",
+      "split": "validation",
+      "admissions": 418,
+      "patients": 416,
+      "death_labels": 53,
+      "labs_values": 12607,
+      "cxr_recorded_after_anchor": 0,
+      "ecg_recorded_after_anchor": 0,
+      "labs_charttime_after_anchor_values": 0,
+      "labs_storetime_after_anchor_values": 0,
+      "labs_missing_storetime_values": 0,
+      "labs_storetime_before_charttime_values": 0,
+      "labs_outside_first24h_values": 0,
+      "labs_nonfinite_values": 0,
+      "discharge_at_or_before_anchor": 0,
+      "recorded_death_at_or_before_anchor": 0,
+      "death_time_missing_for_death_label": 0,
+      "outcome_order_verified": 418,
+      "cxr_clinical_availability_unobserved": 418,
+      "ecg_clinical_availability_unobserved": 418,
+      "anchor_changed_by_artificial_mask": null,
+      "comparison_anchor_mismatches": 0,
+      "anchor_hours_min": 24.059444444444445,
+      "anchor_hours_max": 71.46444444444444,
+      "anchor_hours_median": 38.01138888888889,
+      "cxr_hours_min": 24.059444444444445,
+      "cxr_hours_max": 71.46444444444444,
+      "candidate_labs_completion_differs_from_final_selected": 0,
+      "selected_charttime_max_before_fixed_anchor": 0,
+      "raw_cxr_subsecond_after_saved_anchor": 355,
+      "raw_cxr_subsecond_max_after_anchor_seconds": 0.984,
+      "recorded_outcome_not_after_raw_cxr": 0
+    },
+    {
+      "cohort": "supplementary",
+      "split": "supplementary_validation",
+      "admissions": 3503,
+      "patients": 3295,
+      "death_labels": 207,
+      "labs_values": 80546,
+      "cxr_recorded_after_anchor": 0,
+      "ecg_recorded_after_anchor": 0,
+      "labs_charttime_after_anchor_values": 0,
+      "labs_storetime_after_anchor_values": 0,
+      "labs_missing_storetime_values": 0,
+      "labs_storetime_before_charttime_values": 0,
+      "labs_outside_first24h_values": 0,
+      "labs_nonfinite_values": 0,
+      "discharge_at_or_before_anchor": 0,
+      "recorded_death_at_or_before_anchor": 0,
+      "death_time_missing_for_death_label": 0,
+      "outcome_order_verified": 3503,
+      "cxr_clinical_availability_unobserved": 3503,
+      "ecg_clinical_availability_unobserved": 3503,
+      "anchor_changed_by_artificial_mask": 0,
+      "comparison_anchor_mismatches": 0,
+      "anchor_hours_min": 0.24222222222222223,
+      "anchor_hours_max": 24.0,
+      "anchor_hours_median": 14.95,
+      "cxr_hours_min": 0.0002777777777777778,
+      "cxr_hours_max": 23.977222222222224,
+      "candidate_labs_completion_differs_from_final_selected": 1352,
+      "selected_charttime_max_before_fixed_anchor": 1214,
+      "raw_cxr_subsecond_after_saved_anchor": 881,
+      "raw_cxr_subsecond_max_after_anchor_seconds": 0.984,
+      "recorded_outcome_not_after_raw_cxr": 0
+    }
+  ],
+  "known_recorded_time_violations": 0,
+  "raw_cxr_subsecond_after_saved_anchor": 6090,
+  "timestamp_resolution_note": "Zero main violations refer only to stored whole-second timestamps; 6090 raw CXR metadata timestamps exceed the saved anchor by less than one second due to preprocessing truncation; original-precision ordering is not fully satisfied.",
+  "true_cxr_ecg_availability_fully_verified": false,
+  "missing_death_time_positive_labels": 1,
+  "cache_bindings": [
+    {
+      "split": "train",
+      "rows": 5416,
+      "cohort_fields_equal": [
+        "hadm_id",
+        "subject_id",
+        "hospital_expire_flag",
+        "analysis_anchor",
+        "cxr_time",
+        "ecg_time",
+        "labs_available_time",
+        "admittime",
+        "dischtime",
+        "sample_id_hash"
+      ],
+      "labs_tensor_equals_frozen_features": true
+    },
+    {
+      "split": "validation",
+      "rows": 418,
+      "cohort_fields_equal": [
+        "hadm_id",
+        "subject_id",
+        "hospital_expire_flag",
+        "analysis_anchor",
+        "cxr_time",
+        "ecg_time",
+        "labs_available_time",
+        "admittime",
+        "dischtime",
+        "sample_id_hash"
+      ],
+      "labs_tensor_equals_frozen_features": true
+    },
+    {
+      "split": "test",
+      "rows": 251,
+      "cohort_fields_equal": [
+        "hadm_id",
+        "subject_id",
+        "hospital_expire_flag",
+        "analysis_anchor",
+        "cxr_time",
+        "ecg_time",
+        "labs_available_time",
+        "admittime",
+        "dischtime",
+        "sample_id_hash"
+      ],
+      "labs_tensor_equals_frozen_features": true
+    }
+  ],
+  "prediction_checks": {
+    "mainline_files": 70,
+    "mainline_rows": 128010,
+    "mainline_pressure_logits_exact_comparisons": 50200,
+    "supplementary_files": 70,
+    "supplementary_pressure_logits_exact_comparisons": 700600,
+    "prediction_mask_or_row_mismatches": 0
+  },
+  "mask_conditions": [
+    {
+      "cohort": "mainline",
+      "condition": "combination_001",
+      "admissions": 251,
+      "affected_admissions": 251,
+      "unchanged_anchor": 251
+    },
+    {
+      "cohort": "mainline",
+      "condition": "combination_010",
+      "admissions": 251,
+      "affected_admissions": 251,
+      "unchanged_anchor": 251
+    },
+    {
+      "cohort": "mainline",
+      "condition": "combination_100",
+      "admissions": 251,
+      "affected_admissions": 251,
+      "unchanged_anchor": 251
+    },
+    {
+      "cohort": "mainline",
+      "condition": "combination_011",
+      "admissions": 251,
+      "affected_admissions": 251,
+      "unchanged_anchor": 251
+    },
+    {
+      "cohort": "mainline",
+      "condition": "combination_101",
+      "admissions": 251,
+      "affected_admissions": 251,
+      "unchanged_anchor": 251
+    },
+    {
+      "cohort": "mainline",
+      "condition": "combination_110",
+      "admissions": 251,
+      "affected_admissions": 251,
+      "unchanged_anchor": 251
+    },
+    {
+      "cohort": "mainline",
+      "condition": "combination_111",
+      "admissions": 251,
+      "affected_admissions": 0,
+      "unchanged_anchor": 251
+    },
+    {
+      "cohort": "mainline",
+      "condition": "rate_0.1",
+      "admissions": 251,
+      "affected_admissions": 25,
+      "unchanged_anchor": 251
+    },
+    {
+      "cohort": "mainline",
+      "condition": "rate_0.3",
+      "admissions": 251,
+      "affected_admissions": 75,
+      "unchanged_anchor": 251
+    },
+    {
+      "cohort": "mainline",
+      "condition": "rate_0.5",
+      "admissions": 251,
+      "affected_admissions": 126,
+      "unchanged_anchor": 251
+    },
+    {
+      "cohort": "mainline",
+      "condition": "rate_0.7",
+      "admissions": 251,
+      "affected_admissions": 176,
+      "unchanged_anchor": 251
+    },
+    {
+      "cohort": "mainline",
+      "condition": "rate_0.9",
+      "admissions": 251,
+      "affected_admissions": 226,
+      "unchanged_anchor": 251
+    },
+    {
+      "cohort": "supplementary",
+      "condition": "combination_001",
+      "admissions": 3503,
+      "affected_admissions": 3503,
+      "unchanged_anchor": 3503
+    },
+    {
+      "cohort": "supplementary",
+      "condition": "combination_010",
+      "admissions": 3503,
+      "affected_admissions": 3503,
+      "unchanged_anchor": 3503
+    },
+    {
+      "cohort": "supplementary",
+      "condition": "combination_100",
+      "admissions": 3503,
+      "affected_admissions": 3503,
+      "unchanged_anchor": 3503
+    },
+    {
+      "cohort": "supplementary",
+      "condition": "combination_011",
+      "admissions": 3503,
+      "affected_admissions": 3503,
+      "unchanged_anchor": 3503
+    },
+    {
+      "cohort": "supplementary",
+      "condition": "combination_101",
+      "admissions": 3503,
+      "affected_admissions": 3503,
+      "unchanged_anchor": 3503
+    },
+    {
+      "cohort": "supplementary",
+      "condition": "combination_110",
+      "admissions": 3503,
+      "affected_admissions": 3503,
+      "unchanged_anchor": 3503
+    },
+    {
+      "cohort": "supplementary",
+      "condition": "combination_111",
+      "admissions": 3503,
+      "affected_admissions": 0,
+      "unchanged_anchor": 3503
+    },
+    {
+      "cohort": "supplementary",
+      "condition": "rate_0.1",
+      "admissions": 3503,
+      "affected_admissions": 350,
+      "unchanged_anchor": 3503
+    },
+    {
+      "cohort": "supplementary",
+      "condition": "rate_0.3",
+      "admissions": 3503,
+      "affected_admissions": 1051,
+      "unchanged_anchor": 3503
+    },
+    {
+      "cohort": "supplementary",
+      "condition": "rate_0.5",
+      "admissions": 3503,
+      "affected_admissions": 1752,
+      "unchanged_anchor": 3503
+    },
+    {
+      "cohort": "supplementary",
+      "condition": "rate_0.7",
+      "admissions": 3503,
+      "affected_admissions": 2452,
+      "unchanged_anchor": 3503
+    },
+    {
+      "cohort": "supplementary",
+      "condition": "rate_0.9",
+      "admissions": 3503,
+      "affected_admissions": 3153,
+      "unchanged_anchor": 3503
+    }
+  ],
+  "inference_code_bindings": [
+    {
+      "file": "supplementary_validation_cxr_early_v1\\infer.py"
+    },
+    {
+      "file": "mainline_retrain_v2\\src\\encoders.py"
+    },
+    {
+      "file": "mainline_retrain_v2\\src\\final_test_evaluation.py"
+    },
+    {
+      "file": "mainline_retrain_v2\\src\\trainer.py"
+    },
+    {
+      "file": "mainline_retrain_v2\\src\\u13_trainer.py"
+    },
+    {
+      "file": "mainline_retrain_v2\\src\\masked_transformer.py"
+    },
+    {
+      "file": "mainline_retrain_v2\\src\\u13_models.py"
+    },
+    {
+      "file": "mainline_retrain_v2\\src\\u14\\statistics.py"
+    },
+    {
+      "file": "mainline_retrain_v2\\src\\evaluator.py"
+    }
+  ],
+  "raw_cxr_recorded_timestamp_matches": 9588,
+  "inputs": {
+    "02_cohort\\g3_storetime\\cohort_index_v1.parquet": {
+      "bytes": 1758055
+    },
+    "supplementary_validation_cxr_early_v1\\data\\cohort.parquet": {
+      "bytes": 1320599
+    },
+    "00_raw_readonly\\symile-mimic-a-multimodal-clinical-dataset-of-chest-x-rays-electrocardiograms-and-blood-labs-from-mimic-iv-1.0.0\\symile_mimic_data.csv": {
+      "bytes": 7737657
+    },
+    "02_cohort\\g3_storetime\\labs_time_index.parquet": {
+      "bytes": 3786196
+    },
+    "supplementary_validation_cxr_early_v1\\data\\labs_selected.parquet": {
+      "bytes": 1383853
+    },
+    "03_processed\\labs\\v2_storetime\\labs_clipping.json": {
+      "bytes": 71939
+    },
+    "03_processed\\labs\\v2_storetime\\labs_features_v1.parquet": {
+      "bytes": 509804
+    },
+    "mainline_retrain_v2\\03_processed\\train\\cohort.parquet": {
+      "bytes": 1499476
+    },
+    "mainline_retrain_v2\\03_processed\\train\\labs.npy": {
+      "bytes": 2166528
+    },
+    "mainline_retrain_v2\\03_processed\\validation\\cohort.parquet": {
+      "bytes": 127005
+    },
+    "mainline_retrain_v2\\03_processed\\validation\\labs.npy": {
+      "bytes": 167328
+    },
+    "mainline_retrain_v2\\03_processed\\test\\cohort.parquet": {
+      "bytes": 81104
+    },
+    "mainline_retrain_v2\\03_processed\\test\\labs.npy": {
+      "bytes": 100528
+    },
+    "supplementary_validation_cxr_early_v1\\data\\labs_raw.npy": {
+      "bytes": 1401328
+    },
+    "supplementary_validation_cxr_early_v1\\data\\labs.npy": {
+      "bytes": 1401328
+    },
+    "supplementary_validation_cxr_early_v1\\DATA_LOCK.json": {
+      "bytes": 4821
+    },
+    "04_masks\\test_masks_7comb.npz": {
+      "bytes": 505303
+    },
+    "04_masks\\missing_rate_masks\\missing_rate_10.npz": {
+      "bytes": 73081
+    },
+    "04_masks\\missing_rate_masks\\missing_rate_30.npz": {
+      "bytes": 73081
+    },
+    "04_masks\\missing_rate_masks\\missing_rate_50.npz": {
+      "bytes": 73081
+    },
+    "04_masks\\missing_rate_masks\\missing_rate_70.npz": {
+      "bytes": 73081
+    },
+    "04_masks\\missing_rate_masks\\missing_rate_90.npz": {
+      "bytes": 73081
+    },
+    "supplementary_validation_cxr_early_v1\\data\\masks.npz": {
+      "bytes": 950835
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\C2\\seed01\\predictions.parquet": {
+      "bytes": 38254
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\C2\\seed02\\predictions.parquet": {
+      "bytes": 38258
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\C2\\seed03\\predictions.parquet": {
+      "bytes": 38266
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\C2\\seed04\\predictions.parquet": {
+      "bytes": 38259
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\C2\\seed05\\predictions.parquet": {
+      "bytes": 38246
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\combination_specific\\seed01\\predictions.parquet": {
+      "bytes": 70322
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\combination_specific\\seed02\\predictions.parquet": {
+      "bytes": 70290
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\combination_specific\\seed03\\predictions.parquet": {
+      "bytes": 70288
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\combination_specific\\seed04\\predictions.parquet": {
+      "bytes": 70323
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\combination_specific\\seed05\\predictions.parquet": {
+      "bytes": 70327
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\complete_concat\\seed01\\predictions.parquet": {
+      "bytes": 38322
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\complete_concat\\seed02\\predictions.parquet": {
+      "bytes": 38331
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\complete_concat\\seed03\\predictions.parquet": {
+      "bytes": 38326
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\complete_concat\\seed04\\predictions.parquet": {
+      "bytes": 38330
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\complete_concat\\seed05\\predictions.parquet": {
+      "bytes": 38331
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\complete_transformer\\seed01\\predictions.parquet": {
+      "bytes": 38340
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\complete_transformer\\seed02\\predictions.parquet": {
+      "bytes": 38310
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\complete_transformer\\seed03\\predictions.parquet": {
+      "bytes": 38335
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\complete_transformer\\seed04\\predictions.parquet": {
+      "bytes": 38323
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\complete_transformer\\seed05\\predictions.parquet": {
+      "bytes": 38330
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\drfuse_style\\seed01\\predictions.parquet": {
+      "bytes": 69361
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\drfuse_style\\seed02\\predictions.parquet": {
+      "bytes": 69385
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\drfuse_style\\seed03\\predictions.parquet": {
+      "bytes": 69407
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\drfuse_style\\seed04\\predictions.parquet": {
+      "bytes": 69351
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\drfuse_style\\seed05\\predictions.parquet": {
+      "bytes": 69329
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\E0\\seed01\\predictions.parquet": {
+      "bytes": 38255
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\E0\\seed02\\predictions.parquet": {
+      "bytes": 38260
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\E0\\seed03\\predictions.parquet": {
+      "bytes": 38264
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\E0\\seed04\\predictions.parquet": {
+      "bytes": 38248
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\E0\\seed05\\predictions.parquet": {
+      "bytes": 38273
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\Labs\\seed01\\predictions.parquet": {
+      "bytes": 38272
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\Labs\\seed02\\predictions.parquet": {
+      "bytes": 38282
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\Labs\\seed03\\predictions.parquet": {
+      "bytes": 38286
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\Labs\\seed04\\predictions.parquet": {
+      "bytes": 38269
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\Labs\\seed05\\predictions.parquet": {
+      "bytes": 38268
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\medfuse_style\\seed01\\predictions.parquet": {
+      "bytes": 69234
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\medfuse_style\\seed02\\predictions.parquet": {
+      "bytes": 69278
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\medfuse_style\\seed03\\predictions.parquet": {
+      "bytes": 69281
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\medfuse_style\\seed04\\predictions.parquet": {
+      "bytes": 69230
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\medfuse_style\\seed05\\predictions.parquet": {
+      "bytes": 69233
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\proposed\\seed01\\predictions.parquet": {
+      "bytes": 69194
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\proposed\\seed02\\predictions.parquet": {
+      "bytes": 69072
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\proposed\\seed03\\predictions.parquet": {
+      "bytes": 68990
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\proposed\\seed04\\predictions.parquet": {
+      "bytes": 69058
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\proposed\\seed05\\predictions.parquet": {
+      "bytes": 69122
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\proposed_no_consistency\\seed01\\predictions.parquet": {
+      "bytes": 69369
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\proposed_no_consistency\\seed02\\predictions.parquet": {
+      "bytes": 69209
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\proposed_no_consistency\\seed03\\predictions.parquet": {
+      "bytes": 69183
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\proposed_no_consistency\\seed04\\predictions.parquet": {
+      "bytes": 69269
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\proposed_no_consistency\\seed05\\predictions.parquet": {
+      "bytes": 69266
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\weighted_fusion\\seed01\\predictions.parquet": {
+      "bytes": 38344
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\weighted_fusion\\seed02\\predictions.parquet": {
+      "bytes": 38317
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\weighted_fusion\\seed03\\predictions.parquet": {
+      "bytes": 38330
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\weighted_fusion\\seed04\\predictions.parquet": {
+      "bytes": 38343
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\weighted_fusion\\seed05\\predictions.parquet": {
+      "bytes": 38342
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\zerofill_concat\\seed01\\predictions.parquet": {
+      "bytes": 69534
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\zerofill_concat\\seed02\\predictions.parquet": {
+      "bytes": 69402
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\zerofill_concat\\seed03\\predictions.parquet": {
+      "bytes": 69503
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\zerofill_concat\\seed04\\predictions.parquet": {
+      "bytes": 69468
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\zerofill_concat\\seed05\\predictions.parquet": {
+      "bytes": 69547
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\zerofill_transformer\\seed01\\predictions.parquet": {
+      "bytes": 69347
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\zerofill_transformer\\seed02\\predictions.parquet": {
+      "bytes": 69108
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\zerofill_transformer\\seed03\\predictions.parquet": {
+      "bytes": 69242
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\zerofill_transformer\\seed04\\predictions.parquet": {
+      "bytes": 69125
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\zerofill_transformer\\seed05\\predictions.parquet": {
+      "bytes": 69217
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\zerofill_weighted\\seed01\\predictions.parquet": {
+      "bytes": 69592
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\zerofill_weighted\\seed02\\predictions.parquet": {
+      "bytes": 69512
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\zerofill_weighted\\seed03\\predictions.parquet": {
+      "bytes": 69522
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\zerofill_weighted\\seed04\\predictions.parquet": {
+      "bytes": 69587
+    },
+    "mainline_retrain_v2\\07_analysis\\final_test\\zerofill_weighted\\seed05\\predictions.parquet": {
+      "bytes": 69589
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\C2\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\C2\\manifest.json": {
+      "bytes": 391
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\combination_specific\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\combination_specific\\manifest.json": {
+      "bytes": 1118
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\complete_concat\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\complete_concat\\manifest.json": {
+      "bytes": 404
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\complete_transformer\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\complete_transformer\\manifest.json": {
+      "bytes": 409
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\drfuse_style\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\drfuse_style\\manifest.json": {
+      "bytes": 1110
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\E0\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\E0\\manifest.json": {
+      "bytes": 391
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\Labs\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\Labs\\manifest.json": {
+      "bytes": 393
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\medfuse_style\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\medfuse_style\\manifest.json": {
+      "bytes": 1111
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\proposed\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\proposed\\manifest.json": {
+      "bytes": 1106
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\proposed_no_consistency\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\proposed_no_consistency\\manifest.json": {
+      "bytes": 1121
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\weighted_fusion\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\weighted_fusion\\manifest.json": {
+      "bytes": 404
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\zerofill_concat\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\zerofill_concat\\manifest.json": {
+      "bytes": 1113
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\zerofill_transformer\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\zerofill_transformer\\manifest.json": {
+      "bytes": 1118
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\zerofill_weighted\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260904\\zerofill_weighted\\manifest.json": {
+      "bytes": 1115
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\C2\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\C2\\manifest.json": {
+      "bytes": 391
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\combination_specific\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\combination_specific\\manifest.json": {
+      "bytes": 1118
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\complete_concat\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\complete_concat\\manifest.json": {
+      "bytes": 404
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\complete_transformer\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\complete_transformer\\manifest.json": {
+      "bytes": 409
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\drfuse_style\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\drfuse_style\\manifest.json": {
+      "bytes": 1110
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\E0\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\E0\\manifest.json": {
+      "bytes": 391
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\Labs\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\Labs\\manifest.json": {
+      "bytes": 393
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\medfuse_style\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\medfuse_style\\manifest.json": {
+      "bytes": 1111
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\proposed\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\proposed\\manifest.json": {
+      "bytes": 1106
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\proposed_no_consistency\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\proposed_no_consistency\\manifest.json": {
+      "bytes": 1121
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\weighted_fusion\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\weighted_fusion\\manifest.json": {
+      "bytes": 404
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\zerofill_concat\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\zerofill_concat\\manifest.json": {
+      "bytes": 1113
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\zerofill_transformer\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\zerofill_transformer\\manifest.json": {
+      "bytes": 1118
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\zerofill_weighted\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260905\\zerofill_weighted\\manifest.json": {
+      "bytes": 1115
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\C2\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\C2\\manifest.json": {
+      "bytes": 391
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\combination_specific\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\combination_specific\\manifest.json": {
+      "bytes": 1118
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\complete_concat\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\complete_concat\\manifest.json": {
+      "bytes": 404
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\complete_transformer\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\complete_transformer\\manifest.json": {
+      "bytes": 409
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\drfuse_style\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\drfuse_style\\manifest.json": {
+      "bytes": 1110
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\E0\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\E0\\manifest.json": {
+      "bytes": 391
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\Labs\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\Labs\\manifest.json": {
+      "bytes": 393
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\medfuse_style\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\medfuse_style\\manifest.json": {
+      "bytes": 1111
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\proposed\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\proposed\\manifest.json": {
+      "bytes": 1106
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\proposed_no_consistency\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\proposed_no_consistency\\manifest.json": {
+      "bytes": 1121
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\weighted_fusion\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\weighted_fusion\\manifest.json": {
+      "bytes": 404
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\zerofill_concat\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\zerofill_concat\\manifest.json": {
+      "bytes": 1113
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\zerofill_transformer\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\zerofill_transformer\\manifest.json": {
+      "bytes": 1118
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\zerofill_weighted\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260906\\zerofill_weighted\\manifest.json": {
+      "bytes": 1115
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\C2\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\C2\\manifest.json": {
+      "bytes": 391
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\combination_specific\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\combination_specific\\manifest.json": {
+      "bytes": 1118
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\complete_concat\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\complete_concat\\manifest.json": {
+      "bytes": 404
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\complete_transformer\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\complete_transformer\\manifest.json": {
+      "bytes": 409
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\drfuse_style\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\drfuse_style\\manifest.json": {
+      "bytes": 1110
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\E0\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\E0\\manifest.json": {
+      "bytes": 391
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\Labs\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\Labs\\manifest.json": {
+      "bytes": 393
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\medfuse_style\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\medfuse_style\\manifest.json": {
+      "bytes": 1111
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\proposed\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\proposed\\manifest.json": {
+      "bytes": 1106
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\proposed_no_consistency\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\proposed_no_consistency\\manifest.json": {
+      "bytes": 1121
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\weighted_fusion\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\weighted_fusion\\manifest.json": {
+      "bytes": 404
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\zerofill_concat\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\zerofill_concat\\manifest.json": {
+      "bytes": 1113
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\zerofill_transformer\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\zerofill_transformer\\manifest.json": {
+      "bytes": 1118
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\zerofill_weighted\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260907\\zerofill_weighted\\manifest.json": {
+      "bytes": 1115
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\C2\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\C2\\manifest.json": {
+      "bytes": 391
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\combination_specific\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\combination_specific\\manifest.json": {
+      "bytes": 1118
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\complete_concat\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\complete_concat\\manifest.json": {
+      "bytes": 404
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\complete_transformer\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\complete_transformer\\manifest.json": {
+      "bytes": 409
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\drfuse_style\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\drfuse_style\\manifest.json": {
+      "bytes": 1110
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\E0\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\E0\\manifest.json": {
+      "bytes": 391
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\Labs\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\Labs\\manifest.json": {
+      "bytes": 393
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\medfuse_style\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\medfuse_style\\manifest.json": {
+      "bytes": 1111
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\proposed\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\proposed\\manifest.json": {
+      "bytes": 1106
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\proposed_no_consistency\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\proposed_no_consistency\\manifest.json": {
+      "bytes": 1121
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\weighted_fusion\\logits.npz": {
+      "bytes": 14296
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\weighted_fusion\\manifest.json": {
+      "bytes": 404
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\zerofill_concat\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\zerofill_concat\\manifest.json": {
+      "bytes": 1113
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\zerofill_transformer\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\zerofill_transformer\\manifest.json": {
+      "bytes": 1118
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\zerofill_weighted\\logits.npz": {
+      "bytes": 171240
+    },
+    "supplementary_validation_cxr_early_v1\\predictions\\20260908\\zerofill_weighted\\manifest.json": {
+      "bytes": 1115
+    },
+    "supplementary_validation_cxr_early_v1\\MODEL_LOCK.json": {
+      "bytes": 185979
+    },
+    "supplementary_validation_cxr_early_v1\\infer.py": {
+      "bytes": 10036
+    },
+    "mainline_retrain_v2\\src\\encoders.py": {
+      "bytes": 3708
+    },
+    "mainline_retrain_v2\\src\\final_test_evaluation.py": {
+      "bytes": 28061
+    },
+    "mainline_retrain_v2\\src\\trainer.py": {
+      "bytes": 16496
+    },
+    "mainline_retrain_v2\\src\\u13_trainer.py": {
+      "bytes": 21839
+    },
+    "mainline_retrain_v2\\src\\masked_transformer.py": {
+      "bytes": 5408
+    },
+    "mainline_retrain_v2\\src\\u13_models.py": {
+      "bytes": 15104
+    },
+    "mainline_retrain_v2\\src\\u14\\statistics.py": {
+      "bytes": 27581
+    },
+    "mainline_retrain_v2\\src\\evaluator.py": {
+      "bytes": 1251
+    },
+    "src\\data\\build_selection_log.py": {
+      "bytes": 11106
+    },
+    "src\\data\\build_temporal_cohort.py": {
+      "bytes": 31017
+    },
+    "src\\data\\ecg_reader.py": {
+      "bytes": 18186
+    },
+    "src\\data\\repair_g3_labs.py": {
+      "bytes": 18741
+    },
+    "src\\data\\mask_generator.py": {
+      "bytes": 4698
+    },
+    "mainline_retrain_v2\\src\\final_test_data.py": {
+      "bytes": 23846
+    },
+    "supplementary_validation_cxr_early_v1\\prepare.py": {
+      "bytes": 16700
+    },
+    "00_raw_readonly\\mimic-cxr-2.0.0-metadata.csv.gz": {
+      "bytes": 16546905
+    }
+  }
+}

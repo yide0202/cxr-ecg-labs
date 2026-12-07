@@ -1,0 +1,591 @@
+{
+  "scope": "Schemas only, no individual values; read from actual retained files",
+  "versions": {
+    "schema_version": "1.0",
+    "recorded_on": "2026-09-04",
+    "dataset": {
+      "name": "Symile-MIMIC",
+      "release_version": "1.0.0"
+    },
+    "associated_mimic_releases": [
+      {
+        "name": "MIMIC-IV",
+        "version": "2.2",
+        "version_evidence": "Symile-MIMIC code/README.md"
+      },
+      {
+        "name": "MIMIC-IV-ECG",
+        "version": "1.0",
+        "version_evidence": "Symile-MIMIC code/README.md and local archive filename"
+      },
+      {
+        "name": "MIMIC-CXR-JPG",
+        "version": "2.0.0",
+        "version_evidence": "Symile-MIMIC code/README.md",
+        "direct_source_archive_present": false,
+        "available_representation": "CXR arrays embedded in the Symile-MIMIC 1.0.0 data_npy release"
+      }
+    ],
+    "data_dictionary": {
+      "status": "local release documentation present",
+      "split_and_field_sources": []
+    },
+    "license": {
+      "name": "The PhysioNet Credentialed Health Data License",
+      "version": "1.5.0",
+      "status": "restricted credentialed research use; local license text present",
+      "authorization_note": "The files establish the governing license but do not independently prove the current user's credential status."
+    }
+  },
+  "inputs": [
+    {
+      "format": "parquet",
+      "rows": 6085,
+      "schema": [
+        {
+          "name": "sample_id",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "subject_id",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "hadm_id",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "source_row_index",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "split",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "admittime",
+          "type": "timestamp[ns]",
+          "nullable": true
+        },
+        {
+          "name": "dischtime",
+          "type": "timestamp[ns]",
+          "nullable": true
+        },
+        {
+          "name": "hospital_expire_flag",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "labs_path",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "labs_key",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "index_version",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "cxr_dicom_id",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "cxr_study_id",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "cxr_path",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "cxr_time",
+          "type": "timestamp[ns]",
+          "nullable": true
+        },
+        {
+          "name": "cxr_hours_from_admit",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "view_position",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "selection_changed_from_raw_earliest",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "ecg_study_id",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "ecg_path",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "ecg_time",
+          "type": "timestamp[ns]",
+          "nullable": true
+        },
+        {
+          "name": "ecg_hours_from_admit",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "hea_exists",
+          "type": "bool",
+          "nullable": true
+        },
+        {
+          "name": "dat_exists",
+          "type": "bool",
+          "nullable": true
+        },
+        {
+          "name": "labs_feature_count",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "labs_first_time",
+          "type": "timestamp[ns]",
+          "nullable": true
+        },
+        {
+          "name": "labs_completion_time",
+          "type": "timestamp[ns]",
+          "nullable": true
+        },
+        {
+          "name": "labs_unit_non_null_count",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "analysis_anchor",
+          "type": "timestamp[ns]",
+          "nullable": true
+        },
+        {
+          "name": "anchor_source_modality",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "comparison_anchor",
+          "type": "timestamp[ns]",
+          "nullable": true
+        },
+        {
+          "name": "labs_index_path",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "cxr_quality_pass",
+          "type": "bool",
+          "nullable": true
+        },
+        {
+          "name": "ecg_file_pair_pass",
+          "type": "bool",
+          "nullable": true
+        },
+        {
+          "name": "labs_quality_pass",
+          "type": "bool",
+          "nullable": true
+        },
+        {
+          "name": "temporal_quality_pass",
+          "type": "bool",
+          "nullable": true
+        },
+        {
+          "name": "cohort_version",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "ecg_quality_pass",
+          "type": "bool",
+          "nullable": true
+        },
+        {
+          "name": "labs_available_time",
+          "type": "timestamp[ns]",
+          "nullable": true
+        },
+        {
+          "name": "labs_feature_revision",
+          "type": "string",
+          "nullable": true
+        }
+      ],
+      "distribution": "not included; authorized source access required"
+    },
+    {
+      "format": "parquet",
+      "rows": 3503,
+      "schema": [
+        {
+          "name": "subject_id",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "hadm_id",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "admittime",
+          "type": "timestamp[ns]",
+          "nullable": true
+        },
+        {
+          "name": "dischtime",
+          "type": "timestamp[ns]",
+          "nullable": true
+        },
+        {
+          "name": "deathtime",
+          "type": "timestamp[ns]",
+          "nullable": true
+        },
+        {
+          "name": "hospital_expire_flag",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "observation_end",
+          "type": "timestamp[ns]",
+          "nullable": true
+        },
+        {
+          "name": "cxr_study_id",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "cxr_dicom_id",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "cxr_view",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "cxr_time",
+          "type": "timestamp[ns]",
+          "nullable": true
+        },
+        {
+          "name": "cxr_path",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "cxr_time_hours",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "cxr_member_present",
+          "type": "bool",
+          "nullable": true
+        },
+        {
+          "name": "ecg_study_id",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "ecg_path",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "ecg_time",
+          "type": "timestamp[ns]",
+          "nullable": true
+        },
+        {
+          "name": "ecg_time_hours",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "collection_window_hours",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "first_lab_charttime",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "first_lab_available_time",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "has_explicit_hadm_lab",
+          "type": "bool",
+          "nullable": true
+        },
+        {
+          "name": "has_null_hadm_temporal_lab",
+          "type": "bool",
+          "nullable": true
+        },
+        {
+          "name": "minimum_three_modal_anchor",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "anchor_hours",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "first_lab_chart_hours",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "first_lab_available_hours",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "candidate_row",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "labs_completion_time",
+          "type": "timestamp[ns]",
+          "nullable": true
+        },
+        {
+          "name": "analysis_anchor",
+          "type": "timestamp[ns]",
+          "nullable": true
+        },
+        {
+          "name": "sample_id",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "sample_id_hash",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "split",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "comparison_anchor",
+          "type": "timestamp[ns]",
+          "nullable": true
+        }
+      ],
+      "distribution": "not included; authorized source access required"
+    },
+    {
+      "format": "npy",
+      "shape": [
+        3503,
+        3,
+        224,
+        224
+      ],
+      "dtype": "float32",
+      "distribution": "not included; patient-level array"
+    },
+    {
+      "format": "npy",
+      "shape": [
+        3503,
+        2048
+      ],
+      "dtype": "float32",
+      "distribution": "not included; patient-level array"
+    },
+    {
+      "format": "npy",
+      "shape": [
+        3503,
+        12,
+        5000
+      ],
+      "dtype": "float32",
+      "distribution": "not included; patient-level array"
+    },
+    {
+      "format": "npy",
+      "shape": [
+        3503,
+        320
+      ],
+      "dtype": "float32",
+      "distribution": "not included; patient-level array"
+    },
+    {
+      "format": "npy",
+      "shape": [
+        3503,
+        100
+      ],
+      "dtype": "float32",
+      "distribution": "not included; patient-level array"
+    },
+    {
+      "format": "npy",
+      "shape": [
+        3503,
+        128
+      ],
+      "dtype": "float32",
+      "distribution": "not included; patient-level array"
+    },
+    {
+      "format": "npz",
+      "arrays": {
+        "combination_001": {
+          "shape": [
+            3503
+          ],
+          "dtype": "float32"
+        },
+        "combination_010": {
+          "shape": [
+            3503
+          ],
+          "dtype": "float32"
+        },
+        "combination_100": {
+          "shape": [
+            3503
+          ],
+          "dtype": "float32"
+        },
+        "combination_011": {
+          "shape": [
+            3503
+          ],
+          "dtype": "float32"
+        },
+        "combination_101": {
+          "shape": [
+            3503
+          ],
+          "dtype": "float32"
+        },
+        "combination_110": {
+          "shape": [
+            3503
+          ],
+          "dtype": "float32"
+        },
+        "combination_111": {
+          "shape": [
+            3503
+          ],
+          "dtype": "float32"
+        },
+        "rate_0.1": {
+          "shape": [
+            3503
+          ],
+          "dtype": "float32"
+        },
+        "rate_0.3": {
+          "shape": [
+            3503
+          ],
+          "dtype": "float32"
+        },
+        "rate_0.5": {
+          "shape": [
+            3503
+          ],
+          "dtype": "float32"
+        },
+        "rate_0.7": {
+          "shape": [
+            3503
+          ],
+          "dtype": "float32"
+        },
+        "rate_0.9": {
+          "shape": [
+            3503
+          ],
+          "dtype": "float32"
+        }
+      },
+      "distribution": "not included; individual predictions"
+    }
+  ],
+  "expected_admissions": {
+    "train": 5416,
+    "validation": 418,
+    "internal": 251,
+    "supplementary_candidates": 4345,
+    "supplementary_retained": 3503
+  },
+  "fitting_seeds": [
+    20260904,
+    20260905,
+    20260906,
+    20260907,
+    20260908
+  ],
+  "supplementary_bootstrap": {
+    "replicates": 2000,
+    "seed": 20260908
+  },
+  "mask_sensitivity_seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010
+  ]
+}

@@ -1,0 +1,29 @@
+﻿group,availability_mask,n_admissions,n_patients,deaths,mortality,sparse_note
+all_retrospectively_eligible,001,0,0,0,,no admissions
+all_retrospectively_eligible,010,0,0,0,,no admissions
+all_retrospectively_eligible,100,4,4,0,0.0,no deaths; discrimination not estimable
+all_retrospectively_eligible,011,0,0,0,,no admissions
+all_retrospectively_eligible,101,4,4,0,0.0,no deaths; discrimination not estimable
+all_retrospectively_eligible,110,834,825,19,0.022781774580335732,descriptive stratum counts; no stratum model selection
+all_retrospectively_eligible,111,0,0,0,,no admissions
+flagged_646_retrospectively_eligible,001,0,0,0,,no admissions
+flagged_646_retrospectively_eligible,010,0,0,0,,no admissions
+flagged_646_retrospectively_eligible,100,3,3,0,0.0,no deaths; discrimination not estimable
+flagged_646_retrospectively_eligible,011,0,0,0,,no admissions
+flagged_646_retrospectively_eligible,101,2,2,0,0.0,no deaths; discrimination not estimable
+flagged_646_retrospectively_eligible,110,641,635,18,0.028081123244929798,descriptive stratum counts; no stratum model selection
+flagged_646_retrospectively_eligible,111,0,0,0,,no admissions
+remaining_196_retrospectively_eligible,001,0,0,0,,no admissions
+remaining_196_retrospectively_eligible,010,0,0,0,,no admissions
+remaining_196_retrospectively_eligible,100,1,1,0,0.0,no deaths; discrimination not estimable
+remaining_196_retrospectively_eligible,011,0,0,0,,no admissions
+remaining_196_retrospectively_eligible,101,2,2,0,0.0,no deaths; discrimination not estimable
+remaining_196_retrospectively_eligible,110,193,191,1,0.0051813471502590676,descriptive stratum counts; no stratum model selection
+remaining_196_retrospectively_eligible,111,0,0,0,,no admissions
+actual_mask_110,001,0,0,0,,no admissions
+actual_mask_110,010,0,0,0,,no admissions
+actual_mask_110,100,0,0,0,,no admissions
+actual_mask_110,011,0,0,0,,no admissions
+actual_mask_110,101,0,0,0,,no admissions
+actual_mask_110,110,834,825,19,0.022781774580335732,descriptive stratum counts; no stratum model selection
+actual_mask_110,111,0,0,0,,no admissions

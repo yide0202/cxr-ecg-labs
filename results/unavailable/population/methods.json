@@ -1,0 +1,12 @@
+{
+  "scope": "Read-only Q2/Q3, no inference/training/split change.",
+  "analysis_unit": "admission; clusters=subject_id; same subject resampled jointly across retained/excluded groups",
+  "group_difference": "retained minus excluded; continuous means or binary proportions, not median differences",
+  "descriptive": "continuous n, mean, sample SD, median, linear Q1/Q3; binary n/N",
+  "SMD": "signed difference / sqrt((group1 variance + group0 variance)/2); binary variance=p*(1-p); undefined when denominator=0",
+  "CI": "2000 percentile patient-cluster bootstrap shared multinomial patient draws (all 4055 patients, retaining all admissions and both groups), 95% CI",
+  "p": "two-sided t test of OLS group coefficient with patient-cluster sandwich covariance (CR1 correction G/(G-1)*(N-1)/(N-2)), df G-1; descriptive unadjusted P, not original Holm family",
+  "bootstrap_seed": 20261128,
+  "source_references": [],
+  "severity": "Only observed pre-anchor numeric lab values may be described; no inferred illness-severity class or reconstructed SOFA/SAPS/APACHE."
+}

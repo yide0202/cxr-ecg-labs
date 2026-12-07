@@ -1,0 +1,10 @@
+﻿reason,admissions,patients,final_death_label_count,known_outcome_admissions,unknown_outcome_admissions,status
+protected_Symile_patient_initial_exclusion,55105,,,,,recorded_count_only_outcomes_not_read
+calendar_coverage_outside_or_uncertain,229050,111372,4512,229050,0,first_matching_reason_from_frozen_screening
+age_below18_or_unknown,0,0,0,0,0,first_matching_reason_from_frozen_screening
+outcome_unknown,0,0,0,0,0,first_matching_reason_from_frozen_screening
+death_timestamp_missing,2,2,2,2,0,first_matching_reason_from_frozen_screening
+death_at_or_before_t0,538,538,538,538,0,first_matching_reason_from_frozen_screening
+discharge_at_or_before_t0,38638,30890,21,38638,0,first_matching_reason_from_frozen_screening
+previous_evaluation_patient,9605,3611,204,9605,0,first_matching_reason_from_frozen_screening
+new_eligible,98293,64653,1756,98293,0,first_matching_reason_from_frozen_screening

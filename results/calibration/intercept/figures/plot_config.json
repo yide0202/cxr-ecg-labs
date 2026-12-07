@@ -1,0 +1,119 @@
+{
+  "model_fits": 0,
+  "recomputed_bins": false,
+  "smoothing": false,
+  "risk_bins": "original equal-width 15 bins [k/15,(k+1)/15), last includes1",
+  "empty_bins": "retained in CSV; no fabricated plot coordinates",
+  "sparse_marker": "hollow when bin has fewer than5 deaths, visual flag only; no exclusion",
+  "seed_colors": {
+    "20260904": "#0072B2",
+    "20260905": "#D55E00",
+    "20260906": "#009E73",
+    "20260907": "#CC79A7",
+    "20260908": "#E69F00"
+  },
+  "phases": {
+    "before": {
+      "ls": "--",
+      "marker": "o",
+      "alpha": 0.62
+    },
+    "after": {
+      "ls": "-",
+      "marker": "s",
+      "alpha": 0.95
+    }
+  },
+  "dpi": 300,
+  "formats": [
+    "PNG",
+    "vector PDF"
+  ],
+  "fixed_original_group": "same original3369; no patient reassignment",
+  "figures": [
+    {
+      "name": "internal251_overview_5seeds",
+      "caption": "internal251: original 15 equal-width probability bins, seven masks, five seeds. Open markers have fewer than five deaths; no values were removed except empty bins with undefined means.",
+      "png": "internal251_overview_5seeds.png",
+      "pdf": "internal251_overview_5seeds.pdf"
+    },
+    {
+      "name": "internal251_seed01_7masks",
+      "caption": "internal251: original 15 equal-width probability bins, seven masks, seed 20260904. Open markers have fewer than five deaths; no values were removed except empty bins with undefined means.",
+      "png": "internal251_seed01_7masks.png",
+      "pdf": "internal251_seed01_7masks.pdf"
+    },
+    {
+      "name": "internal251_seed02_7masks",
+      "caption": "internal251: original 15 equal-width probability bins, seven masks, seed 20260905. Open markers have fewer than five deaths; no values were removed except empty bins with undefined means.",
+      "png": "internal251_seed02_7masks.png",
+      "pdf": "internal251_seed02_7masks.pdf"
+    },
+    {
+      "name": "internal251_seed03_7masks",
+      "caption": "internal251: original 15 equal-width probability bins, seven masks, seed 20260906. Open markers have fewer than five deaths; no values were removed except empty bins with undefined means.",
+      "png": "internal251_seed03_7masks.png",
+      "pdf": "internal251_seed03_7masks.pdf"
+    },
+    {
+      "name": "internal251_seed04_7masks",
+      "caption": "internal251: original 15 equal-width probability bins, seven masks, seed 20260907. Open markers have fewer than five deaths; no values were removed except empty bins with undefined means.",
+      "png": "internal251_seed04_7masks.png",
+      "pdf": "internal251_seed04_7masks.pdf"
+    },
+    {
+      "name": "internal251_seed05_7masks",
+      "caption": "internal251: original 15 equal-width probability bins, seven masks, seed 20260908. Open markers have fewer than five deaths; no values were removed except empty bins with undefined means.",
+      "png": "internal251_seed05_7masks.png",
+      "pdf": "internal251_seed05_7masks.pdf"
+    },
+    {
+      "name": "supplementary3503_overview_5seeds",
+      "caption": "supplementary3503: original 15 equal-width probability bins, seven masks, five seeds. Open markers have fewer than five deaths; no values were removed except empty bins with undefined means.",
+      "png": "supplementary3503_overview_5seeds.png",
+      "pdf": "supplementary3503_overview_5seeds.pdf"
+    },
+    {
+      "name": "supplementary3503_seed01_7masks",
+      "caption": "supplementary3503: original 15 equal-width probability bins, seven masks, seed 20260904. Open markers have fewer than five deaths; no values were removed except empty bins with undefined means.",
+      "png": "supplementary3503_seed01_7masks.png",
+      "pdf": "supplementary3503_seed01_7masks.pdf"
+    },
+    {
+      "name": "supplementary3503_seed02_7masks",
+      "caption": "supplementary3503: original 15 equal-width probability bins, seven masks, seed 20260905. Open markers have fewer than five deaths; no values were removed except empty bins with undefined means.",
+      "png": "supplementary3503_seed02_7masks.png",
+      "pdf": "supplementary3503_seed02_7masks.pdf"
+    },
+    {
+      "name": "supplementary3503_seed03_7masks",
+      "caption": "supplementary3503: original 15 equal-width probability bins, seven masks, seed 20260906. Open markers have fewer than five deaths; no values were removed except empty bins with undefined means.",
+      "png": "supplementary3503_seed03_7masks.png",
+      "pdf": "supplementary3503_seed03_7masks.pdf"
+    },
+    {
+      "name": "supplementary3503_seed04_7masks",
+      "caption": "supplementary3503: original 15 equal-width probability bins, seven masks, seed 20260907. Open markers have fewer than five deaths; no values were removed except empty bins with undefined means.",
+      "png": "supplementary3503_seed04_7masks.png",
+      "pdf": "supplementary3503_seed04_7masks.pdf"
+    },
+    {
+      "name": "supplementary3503_seed05_7masks",
+      "caption": "supplementary3503: original 15 equal-width probability bins, seven masks, seed 20260908. Open markers have fewer than five deaths; no values were removed except empty bins with undefined means.",
+      "png": "supplementary3503_seed05_7masks.png",
+      "pdf": "supplementary3503_seed05_7masks.pdf"
+    },
+    {
+      "name": "supplementary3503_seed02_111_reassigned_curve",
+      "caption": "Complete-input calibration curves for seed02. After-recalibration bins are reassigned by the same original thresholds; these are not fixed patient groups. The left panel shows every non-empty bin and the right panel zooms into 0–15%.",
+      "png": "supplementary3503_seed02_111_reassigned_curve.png",
+      "pdf": "supplementary3503_seed02_111_reassigned_curve.pdf"
+    },
+    {
+      "name": "supplementary3503_seed02_fixed_original3369",
+      "caption": "Fixed original lowest-risk group: 3,369 admissions and 140 deaths, before and after intercept recalibration. Bars always contain the same patients/admissions. Left intervals condition on fitted alpha; right intervals include independent validation-calibration and evaluation patient resampling.",
+      "png": "supplementary3503_seed02_fixed_original3369.png",
+      "pdf": "supplementary3503_seed02_fixed_original3369.pdf"
+    }
+  ]
+}

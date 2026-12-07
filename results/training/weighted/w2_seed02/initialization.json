@@ -1,0 +1,6 @@
+{
+  "seed": 20260905,
+  "fusion_checkpoint_loaded": false,
+  "teacher_loaded": false,
+  "encoders_in_optimizer": false
+}

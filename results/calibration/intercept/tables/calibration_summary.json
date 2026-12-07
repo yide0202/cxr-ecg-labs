@@ -1,0 +1,66 @@
+{
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "analysis_scope": "post hoc intercept-only recalibration; no new training, inference, fitting, or bootstrap performed by this builder",
+  "labels": {
+    "table_a29": "apptab:A29",
+    "table_a30": "apptab:A30",
+    "figure_a4": "appfig:A4"
+  },
+  "complete_supplementary_111": {
+    "mean_risk_before": 0.0340182054666281,
+    "mean_risk_after": 0.0557610542606023,
+    "mean_risk_before_percent": 3.40182054666281,
+    "mean_risk_after_percent": 5.57610542606023,
+    "relative_increase_percent": 63.91533149890567,
+    "relative_increase_74_8_is_correct": false,
+    "brier_before": 0.0476849602289986,
+    "brier_after": 0.045715072897162,
+    "brier_delta": -0.0019698873318366,
+    "brier_delta_fixed_alpha_ci95": [
+      -0.0031965460731813,
+      -0.000722474971401
+    ],
+    "brier_delta_two_source_ci95": [
+      -0.0030766118980495,
+      -5.7865823752964735e-05
+    ]
+  },
+  "supplementary_macro6": {
+    "brier_delta": -0.0005506424277598,
+    "brier_delta_fixed_alpha_ci95": [
+      -0.0017348960701837,
+      0.0006240797973337
+    ],
+    "brier_delta_two_source_ci95": [
+      -0.0021183978913843,
+      0.0021977559196033
+    ]
+  },
+  "internal_111_adverse_point_estimate": {
+    "brier_delta": 0.0038569833543584,
+    "brier_delta_fixed_alpha_ci95": [
+      -0.0025020933384809,
+      0.0106015218286946
+    ],
+    "brier_delta_two_source_ci95": [
+      -0.0031824619697601,
+      0.0144937723447294
+    ]
+  },
+  "fixed_original_seed02_lowrisk": {
+    "admissions": 3369,
+    "patients": 3173,
+    "deaths": 140,
+    "before_mean_risk": 0.0061459936858586,
+    "after_mean_risk": 0.0326222577445041,
+    "observed_mortality": 0.0415553576728999,
+    "before_bias": -0.0354093639870413,
+    "after_bias": -0.0089330999283958,
+    "bias_gap_reduction": 0.026476264058645504,
+    "bias_gap_reduction_percentage_points": 2.6476264058645507,
+    "relative_gap_reduction_percent": 74.77192775429397,
+    "the_74_8_percent_refers_to": "relative reduction of the original fixed-subgroup underestimation gap, not the 3.40% to 5.58% five-seed mean-risk change"
+  },
+  "ready_for_body": "In a post hoc validation-set intercept-only recalibration analysis, complete-input mean predicted risk in the 3,503-admission supplementary cohort increased from 3.40% to 5.58% (observed mortality, 5.91%), while Brier error decreased by 0.001970 (recalibrated minus original; fixed-alpha patient-cluster bootstrap 95% CI, -0.003197 to -0.000722; two-source CI including calibration-parameter uncertainty, -0.003077 to -0.000058). The six-incomplete-input macro Brier change was -0.000551 (fixed-alpha 95% CI, -0.001735 to 0.000624). In the historical 251-admission internal cohort, the complete-input Brier point estimate instead increased by 0.003857 (fixed-alpha 95% CI, -0.002502 to 0.010602)."
+}

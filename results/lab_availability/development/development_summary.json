@@ -1,0 +1,516 @@
+{
+  "status": "PASS",
+  "definition": {
+    "unit": "admission for feature summaries; distinct subject_id for patient counts",
+    "continuous": "median [25th,75th percentile], numpy linear quantiles among observed values",
+    "categorical": "n and percent of all admissions in cohort, plus missing count",
+    "age": "stored Symile age; verified equal anchor_age + admission_year - anchor_year, not reconstructed exact birth age",
+    "labs_count": "sum of actual 50 pre-imputation observed indicators from model inputs; 0 missing 1 observed",
+    "anchor_hours": "(frozen analysis_anchor - admittime) /3600",
+    "no_p_values": true,
+    "new_cohorts": false
+  },
+  "cohorts": {
+    "train": {
+      "counts": {
+        "admissions": 5416,
+        "patients": 4891,
+        "deaths": 514,
+        "event_rate_pct": 9.4903988183161
+      },
+      "continuous": {
+        "age": {
+          "valid_n": 5416,
+          "missing_n": 0,
+          "q1": 58.0,
+          "median": 69.0,
+          "q3": 80.0,
+          "min": 18.0,
+          "max": 99.0
+        },
+        "labs_observed_count": {
+          "valid_n": 5416,
+          "missing_n": 0,
+          "q1": 24.0,
+          "median": 29.0,
+          "q3": 35.0,
+          "min": 1.0,
+          "max": 50.0
+        },
+        "labs_missing_count": {
+          "valid_n": 5416,
+          "missing_n": 0,
+          "q1": 15.0,
+          "median": 21.0,
+          "q3": 26.0,
+          "min": 0.0,
+          "max": 49.0
+        },
+        "anchor_hours": {
+          "valid_n": 5416,
+          "missing_n": 0,
+          "q1": 31.184652777777778,
+          "median": 38.72027777777778,
+          "q3": 50.008472222222224,
+          "min": 24.0025,
+          "max": 71.99416666666667
+        },
+        "cxr_hours": {
+          "valid_n": 5416,
+          "missing_n": 0,
+          "q1": 31.184652777777778,
+          "median": 38.72027777777778,
+          "q3": 50.008472222222224,
+          "min": 24.0025,
+          "max": 71.99416666666667
+        },
+        "ecg_hours": {
+          "valid_n": 5416,
+          "missing_n": 0,
+          "q1": 2.25,
+          "median": 6.066666666666666,
+          "q3": 12.920833333333333,
+          "min": 0.0,
+          "max": 24.0
+        },
+        "labs_available_hours": {
+          "valid_n": 5416,
+          "missing_n": 0,
+          "q1": 8.145833333333334,
+          "median": 13.466666666666667,
+          "q3": 18.866666666666667,
+          "min": 0.016666666666666666,
+          "max": 45.3
+        }
+      },
+      "categorical": {
+        "gender": {
+          "denominator": 5416,
+          "missing_n": 0,
+          "levels": {
+            "F": {
+              "n": 2365,
+              "pct": 43.66691285081241
+            },
+            "M": {
+              "n": 3051,
+              "pct": 56.33308714918759
+            }
+          }
+        },
+        "admission_type": {
+          "denominator": 5416,
+          "missing_n": 0,
+          "levels": {
+            "AMBULATORY OBSERVATION": {
+              "n": 14,
+              "pct": 0.258493353028065
+            },
+            "DIRECT EMER.": {
+              "n": 312,
+              "pct": 5.760709010339734
+            },
+            "DIRECT OBSERVATION": {
+              "n": 49,
+              "pct": 0.9047267355982275
+            },
+            "ELECTIVE": {
+              "n": 212,
+              "pct": 3.914327917282127
+            },
+            "EU OBSERVATION": {
+              "n": 71,
+              "pct": 1.310930576070901
+            },
+            "EW EMER.": {
+              "n": 3155,
+              "pct": 58.2533234859675
+            },
+            "OBSERVATION ADMIT": {
+              "n": 529,
+              "pct": 9.767355982274742
+            },
+            "SURGICAL SAME DAY ADMISSION": {
+              "n": 364,
+              "pct": 6.72082717872969
+            },
+            "URGENT": {
+              "n": 710,
+              "pct": 13.109305760709011
+            }
+          }
+        },
+        "view_position": {
+          "denominator": 5416,
+          "missing_n": 0,
+          "levels": {
+            "AP": {
+              "n": 4705,
+              "pct": 86.87223042836041
+            },
+            "PA": {
+              "n": 711,
+              "pct": 13.127769571639586
+            }
+          }
+        }
+      },
+      "missing_values_of_50_item_matrix": 108717,
+      "total_lab_cells": 270800
+    },
+    "validation": {
+      "counts": {
+        "admissions": 418,
+        "patients": 416,
+        "deaths": 53,
+        "event_rate_pct": 12.679425837320574
+      },
+      "continuous": {
+        "age": {
+          "valid_n": 418,
+          "missing_n": 0,
+          "q1": 57.0,
+          "median": 70.0,
+          "q3": 81.0,
+          "min": 20.0,
+          "max": 98.0
+        },
+        "labs_observed_count": {
+          "valid_n": 418,
+          "missing_n": 0,
+          "q1": 25.0,
+          "median": 29.0,
+          "q3": 35.0,
+          "min": 1.0,
+          "max": 50.0
+        },
+        "labs_missing_count": {
+          "valid_n": 418,
+          "missing_n": 0,
+          "q1": 15.0,
+          "median": 21.0,
+          "q3": 25.0,
+          "min": 0.0,
+          "max": 49.0
+        },
+        "anchor_hours": {
+          "valid_n": 418,
+          "missing_n": 0,
+          "q1": 31.13652777777778,
+          "median": 38.01138888888889,
+          "q3": 50.48854166666667,
+          "min": 24.059444444444445,
+          "max": 71.46444444444444
+        },
+        "cxr_hours": {
+          "valid_n": 418,
+          "missing_n": 0,
+          "q1": 31.13652777777778,
+          "median": 38.01138888888889,
+          "q3": 50.48854166666667,
+          "min": 24.059444444444445,
+          "max": 71.46444444444444
+        },
+        "ecg_hours": {
+          "valid_n": 418,
+          "missing_n": 0,
+          "q1": 1.9333333333333333,
+          "median": 5.283333333333333,
+          "q3": 12.408333333333333,
+          "min": 0.0,
+          "max": 24.0
+        },
+        "labs_available_hours": {
+          "valid_n": 418,
+          "missing_n": 0,
+          "q1": 7.683333333333334,
+          "median": 13.575,
+          "q3": 18.583333333333332,
+          "min": 0.9833333333333333,
+          "max": 29.566666666666666
+        }
+      },
+      "categorical": {
+        "gender": {
+          "denominator": 418,
+          "missing_n": 0,
+          "levels": {
+            "F": {
+              "n": 183,
+              "pct": 43.7799043062201
+            },
+            "M": {
+              "n": 235,
+              "pct": 56.2200956937799
+            }
+          }
+        },
+        "admission_type": {
+          "denominator": 418,
+          "missing_n": 0,
+          "levels": {
+            "AMBULATORY OBSERVATION": {
+              "n": 1,
+              "pct": 0.23923444976076555
+            },
+            "DIRECT EMER.": {
+              "n": 22,
+              "pct": 5.263157894736842
+            },
+            "DIRECT OBSERVATION": {
+              "n": 6,
+              "pct": 1.4354066985645932
+            },
+            "ELECTIVE": {
+              "n": 14,
+              "pct": 3.349282296650718
+            },
+            "EU OBSERVATION": {
+              "n": 4,
+              "pct": 0.9569377990430622
+            },
+            "EW EMER.": {
+              "n": 251,
+              "pct": 60.04784688995215
+            },
+            "OBSERVATION ADMIT": {
+              "n": 49,
+              "pct": 11.722488038277511
+            },
+            "SURGICAL SAME DAY ADMISSION": {
+              "n": 25,
+              "pct": 5.980861244019139
+            },
+            "URGENT": {
+              "n": 46,
+              "pct": 11.004784688995215
+            }
+          }
+        },
+        "view_position": {
+          "denominator": 418,
+          "missing_n": 0,
+          "levels": {
+            "AP": {
+              "n": 355,
+              "pct": 84.92822966507177
+            },
+            "PA": {
+              "n": 63,
+              "pct": 15.07177033492823
+            }
+          }
+        }
+      },
+      "missing_values_of_50_item_matrix": 8293,
+      "total_lab_cells": 20900
+    },
+    "test": {
+      "counts": {
+        "admissions": 251,
+        "patients": 249,
+        "deaths": 23,
+        "event_rate_pct": 9.163346613545817
+      },
+      "continuous": {
+        "age": {
+          "valid_n": 251,
+          "missing_n": 0,
+          "q1": 55.0,
+          "median": 67.0,
+          "q3": 80.0,
+          "min": 18.0,
+          "max": 96.0
+        },
+        "labs_observed_count": {
+          "valid_n": 251,
+          "missing_n": 0,
+          "q1": 24.0,
+          "median": 29.0,
+          "q3": 35.0,
+          "min": 1.0,
+          "max": 50.0
+        },
+        "labs_missing_count": {
+          "valid_n": 251,
+          "missing_n": 0,
+          "q1": 15.0,
+          "median": 21.0,
+          "q3": 26.0,
+          "min": 0.0,
+          "max": 49.0
+        },
+        "anchor_hours": {
+          "valid_n": 251,
+          "missing_n": 0,
+          "q1": 29.703055555555558,
+          "median": 36.89111111111111,
+          "q3": 48.178472222222226,
+          "min": 24.009166666666665,
+          "max": 71.21277777777777
+        },
+        "cxr_hours": {
+          "valid_n": 251,
+          "missing_n": 0,
+          "q1": 29.703055555555558,
+          "median": 36.89111111111111,
+          "q3": 48.178472222222226,
+          "min": 24.009166666666665,
+          "max": 71.21277777777777
+        },
+        "ecg_hours": {
+          "valid_n": 251,
+          "missing_n": 0,
+          "q1": 2.5083333333333333,
+          "median": 4.983333333333333,
+          "q3": 11.525,
+          "min": 0.06666666666666667,
+          "max": 23.933333333333334
+        },
+        "labs_available_hours": {
+          "valid_n": 251,
+          "missing_n": 0,
+          "q1": 8.008333333333333,
+          "median": 13.383333333333333,
+          "q3": 18.59166666666667,
+          "min": 1.1666666666666667,
+          "max": 30.4
+        }
+      },
+      "categorical": {
+        "gender": {
+          "denominator": 251,
+          "missing_n": 0,
+          "levels": {
+            "F": {
+              "n": 93,
+              "pct": 37.05179282868526
+            },
+            "M": {
+              "n": 158,
+              "pct": 62.94820717131474
+            }
+          }
+        },
+        "admission_type": {
+          "denominator": 251,
+          "missing_n": 0,
+          "levels": {
+            "AMBULATORY OBSERVATION": {
+              "n": 0,
+              "pct": 0.0
+            },
+            "DIRECT EMER.": {
+              "n": 11,
+              "pct": 4.382470119521913
+            },
+            "DIRECT OBSERVATION": {
+              "n": 2,
+              "pct": 0.796812749003984
+            },
+            "ELECTIVE": {
+              "n": 10,
+              "pct": 3.9840637450199203
+            },
+            "EU OBSERVATION": {
+              "n": 2,
+              "pct": 0.796812749003984
+            },
+            "EW EMER.": {
+              "n": 147,
+              "pct": 58.56573705179283
+            },
+            "OBSERVATION ADMIT": {
+              "n": 31,
+              "pct": 12.350597609561753
+            },
+            "SURGICAL SAME DAY ADMISSION": {
+              "n": 23,
+              "pct": 9.163346613545817
+            },
+            "URGENT": {
+              "n": 25,
+              "pct": 9.9601593625498
+            }
+          }
+        },
+        "view_position": {
+          "denominator": 251,
+          "missing_n": 0,
+          "levels": {
+            "AP": {
+              "n": 215,
+              "pct": 85.65737051792829
+            },
+            "PA": {
+              "n": 36,
+              "pct": 14.342629482071715
+            }
+          }
+        }
+      },
+      "missing_values_of_50_item_matrix": 5067,
+      "total_lab_cells": 12550
+    }
+  },
+  "all_sources_unchanged": true,
+  "sources": [
+    {
+      "bytes": 7737657
+    },
+    {
+      "bytes": 1758055
+    },
+    {
+      "bytes": 509804
+    },
+    {
+      "bytes": 19653
+    },
+    {
+      "bytes": 1499476
+    },
+    {
+      "bytes": 127005
+    },
+    {
+      "bytes": 81104
+    },
+    {
+      "bytes": 2166528
+    },
+    {
+      "bytes": 167328
+    },
+    {
+      "bytes": 100528
+    },
+    {
+      "bytes": 545
+    },
+    {
+      "bytes": 548
+    },
+    {
+      "bytes": 1124
+    },
+    {
+      "bytes": 1343
+    },
+    {
+      "bytes": 8610
+    },
+    {
+      "bytes": 23846
+    }
+  ],
+  "checks": {
+    "source_cohort_matches_formal_frozen_splits": true,
+    "source_hadm_and_patient_ids_one_to_one": true,
+    "labels_and_admission_times_agree_with_source": true,
+    "age_formula_verified_all_source_rows": true,
+    "lab_indicators_exactly_match_formal_tensor_last_50": true,
+    "all_requested_demographic_and_measurement_fields_missing_n": 0,
+    "patient_splits_disjoint": true
+  }
+}

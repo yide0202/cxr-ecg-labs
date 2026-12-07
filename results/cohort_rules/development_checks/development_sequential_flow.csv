@@ -1,0 +1,12 @@
+﻿order,stage,entered_admissions,entered_patients,excluded_admissions,patients_in_excluded_admissions,patients_lost_entirely,remaining_admissions,remaining_patients
+0,Symile-MIMIC v1.0.0 paired source,11622,9573,0,0,0,11622,9573
+1,Assigned to inherited canonical splits,11622,9573,408,381,0,11214,9573
+2,Mortality label available and binary,11214,9573,0,0,0,11214,9573
+3,Patient/admission association complete,11214,9573,0,0,0,11214,9573
+4,Eligible AP/PA CXR at >24 to 72 h,11214,9573,0,0,0,11214,9573
+5,ECG available at 0 to 24 h,11214,9573,4776,4383,3733,6438,5840
+6,Candidate numeric Labs at 0 to 24 h,6438,5840,145,137,123,6293,5717
+7,Prediction anchor before discharge,6293,5717,134,124,102,6159,5615
+8,Recorded corrupt-input check,6159,5615,0,0,0,6159,5615
+9,At least one qualified ECG at 0 to 24 h,6159,5615,71,71,57,6088,5558
+10,At least one Labs value eligible at fixed anchor,6088,5558,3,3,2,6085,5556

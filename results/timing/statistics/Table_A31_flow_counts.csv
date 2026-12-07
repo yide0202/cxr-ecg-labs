@@ -1,0 +1,6 @@
+﻿step,admissions,patients,deaths
+original_candidates,4345,4055,226
+label_and_times_known,4345,4055,226
+at_risk_at_fixed24,3917,3674,168
+nonempty_actual_input,3917,3674,168
+common_original_and_fixed24,3917,3674,168

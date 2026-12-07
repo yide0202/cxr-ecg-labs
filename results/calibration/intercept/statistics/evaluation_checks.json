@@ -1,0 +1,17 @@
+{
+  "total_jobs": 70,
+  "total_point_diagnostic_GLM_calls": 280,
+  "total_bootstrap_diagnostic_GLM_calls": 280000,
+  "CITL_invalid": 0,
+  "Slope_invalid": 0,
+  "event_count": 0,
+  "max_invariance_error": {
+    "CITL_point_max_error": 2.55351295663786e-15,
+    "Slope_point_max_error": 1.7763568394002505e-15,
+    "AUROC_AUPRC_max_error": 0.0
+  },
+  "all_fixed_tie_groups_unchanged": true,
+  "two_source_rank_recomputations": 0,
+  "GLM_prediction_update": false,
+  "probability_clipping_used": false
+}

@@ -1,0 +1,4 @@
+﻿split,admissions,patients,deaths
+test,251,249,23
+train,5416,4891,514
+validation,418,416,53

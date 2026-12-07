@@ -1,0 +1,211 @@
+﻿group,variable,type,unit,known,missing,mean,sd,q25,median,q75,positive_count,admissions,patients,deaths,mortality
+all_nonempty,age,continuous,years,3917,0,64.58258871585397,17.695490129608558,53.0,66.0,79.0,,3917,3674,168,0.04288996681133521
+all_nonempty,labs_count_t24,continuous,count,3917,0,27.339800868011235,8.237516091621519,23.0,27.0,33.0,,3917,3674,168,0.04288996681133521
+all_nonempty,cxr_hours,continuous,hours_after_admission,3917,0,8.28571674751085,7.1081538096761765,2.040277777777778,6.2588888888888885,13.714444444444444,,3917,3674,168,0.04288996681133521
+all_nonempty,ecg_hours,continuous,hours_after_admission,3909,8,7.868777180864671,6.7094696505753255,2.1666666666666665,5.65,13.266666666666667,,3917,3674,168,0.04288996681133521
+all_nonempty,Labs_charttime_min_hours,continuous,hours_after_admission,3897,20,6.1962193140022235,5.4266915043469615,1.8666666666666667,4.65,9.183333333333334,,3917,3674,168,0.04288996681133521
+all_nonempty,Labs_charttime_max_hours,continuous,hours_after_admission,3897,20,10.608639124112566,6.065401682848709,5.616666666666666,10.333333333333334,15.216666666666667,,3917,3674,168,0.04288996681133521
+all_nonempty,Labs_storetime_min_hours,continuous,hours_after_admission,3897,20,6.993409460268582,5.654973816913145,2.466666666666667,5.45,10.3,,3917,3674,168,0.04288996681133521
+all_nonempty,Labs_storetime_max_hours,continuous,hours_after_admission,3897,20,12.407338978701565,6.12059193129264,7.266666666666667,12.433333333333334,17.166666666666668,,3917,3674,168,0.04288996681133521
+all_nonempty,gender=F,binary,proportion,3917,0,0.4725555271891754,0.4993099730898388,0.0,0.0,1.0,1851.0,3917,3674,168,0.04288996681133521
+all_nonempty,gender=M,binary,proportion,3917,0,0.5274444728108246,0.4993099730898388,0.0,1.0,1.0,2066.0,3917,3674,168,0.04288996681133521
+all_nonempty,cxr_view=AP,binary,proportion,3917,0,0.7365330610160837,0.4405697047016145,0.0,1.0,1.0,2885.0,3917,3674,168,0.04288996681133521
+all_nonempty,cxr_view=PA,binary,proportion,3917,0,0.26346693898391627,0.4405697047016145,0.0,0.0,1.0,1032.0,3917,3674,168,0.04288996681133521
+all_nonempty,admission_type=AMBULATORY OBSERVATION,binary,proportion,3917,0,0.005361245851416901,0.07303331168871295,0.0,0.0,0.0,21.0,3917,3674,168,0.04288996681133521
+all_nonempty,admission_type=DIRECT EMER.,binary,proportion,3917,0,0.06254786826653051,0.2421788714778205,0.0,0.0,0.0,245.0,3917,3674,168,0.04288996681133521
+all_nonempty,admission_type=DIRECT OBSERVATION,binary,proportion,3917,0,0.024253255042124073,0.15385407965705378,0.0,0.0,0.0,95.0,3917,3674,168,0.04288996681133521
+all_nonempty,admission_type=ELECTIVE,binary,proportion,3917,0,0.014807250446770488,0.12079619617242127,0.0,0.0,0.0,58.0,3917,3674,168,0.04288996681133521
+all_nonempty,admission_type=EU OBSERVATION,binary,proportion,3917,0,0.09037528720959918,0.28675527443749427,0.0,0.0,0.0,354.0,3917,3674,168,0.04288996681133521
+all_nonempty,admission_type=EW EMER.,binary,proportion,3917,0,0.547868266530508,0.49776689783734857,0.0,1.0,1.0,2146.0,3917,3674,168,0.04288996681133521
+all_nonempty,admission_type=OBSERVATION ADMIT,binary,proportion,3917,0,0.10748021444983406,0.30976235154103515,0.0,0.0,0.0,421.0,3917,3674,168,0.04288996681133521
+all_nonempty,admission_type=SURGICAL SAME DAY ADMISSION,binary,proportion,3917,0,0.019657901455195304,0.13883943812234398,0.0,0.0,0.0,77.0,3917,3674,168,0.04288996681133521
+all_nonempty,admission_type=URGENT,binary,proportion,3917,0,0.12764871074802145,0.3337408473248864,0.0,0.0,0.0,500.0,3917,3674,168,0.04288996681133521
+111,age,continuous,years,3889,0,64.5937258935459,17.701239224712044,53.0,66.0,79.0,,3889,3648,168,0.04319876574955001
+111,labs_count_t24,continuous,count,3889,0,27.48032913345333,8.024408898058988,23.0,28.0,33.0,,3889,3648,168,0.04319876574955001
+111,cxr_hours,continuous,hours_after_admission,3889,0,8.30618232336219,7.113558286611621,2.0430555555555556,6.286944444444444,13.7625,,3889,3648,168,0.04319876574955001
+111,ecg_hours,continuous,hours_after_admission,3889,0,7.869538013199623,6.714352956198996,2.1666666666666665,5.65,13.266666666666667,,3889,3648,168,0.04319876574955001
+111,Labs_charttime_min_hours,continuous,hours_after_admission,3889,0,6.197291505956973,5.425254886334621,1.8833333333333333,4.65,9.183333333333334,,3889,3648,168,0.04319876574955001
+111,Labs_charttime_max_hours,continuous,hours_after_admission,3889,0,10.613872460786837,6.063693791236532,5.633333333333334,10.35,15.216666666666667,,3889,3648,168,0.04319876574955001
+111,Labs_storetime_min_hours,continuous,hours_after_admission,3889,0,6.994908716893803,5.6534619375802135,2.466666666666667,5.466666666666667,10.3,,3889,3648,168,0.04319876574955001
+111,Labs_storetime_max_hours,continuous,hours_after_admission,3889,0,12.41340104568441,6.1183149570141975,7.3,12.433333333333334,17.166666666666668,,3889,3648,168,0.04319876574955001
+111,gender=F,binary,proportion,3889,0,0.47235793263049625,0.49929952934028343,0.0,0.0,1.0,1837.0,3889,3648,168,0.04319876574955001
+111,gender=M,binary,proportion,3889,0,0.5276420673695037,0.49929952934028343,0.0,1.0,1.0,2052.0,3889,3648,168,0.04319876574955001
+111,cxr_view=AP,binary,proportion,3889,0,0.7366932373360761,0.440484054678444,0.0,1.0,1.0,2865.0,3889,3648,168,0.04319876574955001
+111,cxr_view=PA,binary,proportion,3889,0,0.2633067626639239,0.440484054678444,0.0,0.0,1.0,1024.0,3889,3648,168,0.04319876574955001
+111,admission_type=AMBULATORY OBSERVATION,binary,proportion,3889,0,0.0053998457186937516,0.073294397702308,0.0,0.0,0.0,21.0,3889,3648,168,0.04319876574955001
+111,admission_type=DIRECT EMER.,binary,proportion,3889,0,0.06274106454101311,0.2425278293458295,0.0,0.0,0.0,244.0,3889,3648,168,0.04319876574955001
+111,admission_type=DIRECT OBSERVATION,binary,proportion,3889,0,0.024170737978914888,0.1535987626725642,0.0,0.0,0.0,94.0,3889,3648,168,0.04319876574955001
+111,admission_type=ELECTIVE,binary,proportion,3889,0,0.014913859604011315,0.12122382215285726,0.0,0.0,0.0,58.0,3889,3648,168,0.04319876574955001
+111,admission_type=EU OBSERVATION,binary,proportion,3889,0,0.0892260221136539,0.285106367021312,0.0,0.0,0.0,347.0,3889,3648,168,0.04319876574955001
+111,admission_type=EW EMER.,binary,proportion,3889,0,0.5482129082026228,0.4977340836560461,0.0,1.0,1.0,2132.0,3889,3648,168,0.04319876574955001
+111,admission_type=OBSERVATION ADMIT,binary,proportion,3889,0,0.10748264335304705,0.3097657148828437,0.0,0.0,0.0,418.0,3889,3648,168,0.04319876574955001
+111,admission_type=SURGICAL SAME DAY ADMISSION,binary,proportion,3889,0,0.01979943430187709,0.13932841893427617,0.0,0.0,0.0,77.0,3889,3648,168,0.04319876574955001
+111,admission_type=URGENT,binary,proportion,3889,0,0.1280534841861661,0.3341923210170633,0.0,0.0,0.0,498.0,3889,3648,168,0.04319876574955001
+non111_nonempty,age,continuous,years,28,0,63.035714285714285,17.115040262137953,50.5,63.0,74.25,,28,28,0,0.0
+non111_nonempty,labs_count_t24,continuous,count,28,0,7.821428571428571,13.095245310243325,0.0,0.0,18.25,,28,28,0,0.0
+non111_nonempty,cxr_hours,continuous,hours_after_admission,28,0,5.443194444444444,5.7349532129286835,1.642777777777778,3.4440277777777775,7.043263888888889,,28,28,0,0.0
+non111_nonempty,ecg_hours,continuous,hours_after_admission,20,8,7.720833333333334,5.826577227925711,2.3708333333333336,6.2,13.233333333333334,,28,28,0,0.0
+non111_nonempty,Labs_charttime_min_hours,continuous,hours_after_admission,8,20,5.675000000000001,6.481052971473665,0.8791666666666667,3.308333333333333,8.004166666666666,,28,28,0,0.0
+non111_nonempty,Labs_charttime_max_hours,continuous,hours_after_admission,8,20,8.064583333333333,6.792528794244078,2.470833333333333,5.166666666666666,15.691666666666666,,28,28,0,0.0
+non111_nonempty,Labs_storetime_min_hours,continuous,hours_after_admission,8,20,6.264583333333334,6.740545627554409,1.8708333333333333,3.908333333333333,8.3,,28,28,0,0.0
+non111_nonempty,Labs_storetime_max_hours,continuous,hours_after_admission,8,20,9.460416666666667,6.953159253973054,3.291666666666667,7.0,16.950000000000003,,28,28,0,0.0
+non111_nonempty,gender=F,binary,proportion,28,0,0.5,0.5091750772173156,0.0,0.5,1.0,14.0,28,28,0,0.0
+non111_nonempty,gender=M,binary,proportion,28,0,0.5,0.5091750772173156,0.0,0.5,1.0,14.0,28,28,0,0.0
+non111_nonempty,cxr_view=AP,binary,proportion,28,0,0.7142857142857143,0.4600437062282362,0.0,1.0,1.0,20.0,28,28,0,0.0
+non111_nonempty,cxr_view=PA,binary,proportion,28,0,0.2857142857142857,0.4600437062282362,0.0,0.0,1.0,8.0,28,28,0,0.0
+non111_nonempty,admission_type=AMBULATORY OBSERVATION,binary,proportion,28,0,0.0,0.0,0.0,0.0,0.0,0.0,28,28,0,0.0
+non111_nonempty,admission_type=DIRECT EMER.,binary,proportion,28,0,0.03571428571428571,0.18898223650461365,0.0,0.0,0.0,1.0,28,28,0,0.0
+non111_nonempty,admission_type=DIRECT OBSERVATION,binary,proportion,28,0,0.03571428571428571,0.18898223650461365,0.0,0.0,0.0,1.0,28,28,0,0.0
+non111_nonempty,admission_type=ELECTIVE,binary,proportion,28,0,0.0,0.0,0.0,0.0,0.0,0.0,28,28,0,0.0
+non111_nonempty,admission_type=EU OBSERVATION,binary,proportion,28,0,0.25,0.44095855184409843,0.0,0.0,0.25,7.0,28,28,0,0.0
+non111_nonempty,admission_type=EW EMER.,binary,proportion,28,0,0.5,0.5091750772173156,0.0,0.5,1.0,14.0,28,28,0,0.0
+non111_nonempty,admission_type=OBSERVATION ADMIT,binary,proportion,28,0,0.10714285714285714,0.314970394174356,0.0,0.0,0.0,3.0,28,28,0,0.0
+non111_nonempty,admission_type=SURGICAL SAME DAY ADMISSION,binary,proportion,28,0,0.0,0.0,0.0,0.0,0.0,0.0,28,28,0,0.0
+non111_nonempty,admission_type=URGENT,binary,proportion,28,0,0.07142857142857142,0.262265264156481,0.0,0.0,0.0,2.0,28,28,0,0.0
+000,age,continuous,years,0,0,,,,,,,0,0,0,
+000,labs_count_t24,continuous,count,0,0,,,,,,,0,0,0,
+000,cxr_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+000,ecg_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+000,Labs_charttime_min_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+000,Labs_charttime_max_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+000,Labs_storetime_min_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+000,Labs_storetime_max_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+000,gender=F,binary,proportion,0,0,,,,,,0.0,0,0,0,
+000,gender=M,binary,proportion,0,0,,,,,,0.0,0,0,0,
+000,cxr_view=AP,binary,proportion,0,0,,,,,,0.0,0,0,0,
+000,cxr_view=PA,binary,proportion,0,0,,,,,,0.0,0,0,0,
+000,admission_type=AMBULATORY OBSERVATION,binary,proportion,0,0,,,,,,0.0,0,0,0,
+000,admission_type=DIRECT EMER.,binary,proportion,0,0,,,,,,0.0,0,0,0,
+000,admission_type=DIRECT OBSERVATION,binary,proportion,0,0,,,,,,0.0,0,0,0,
+000,admission_type=ELECTIVE,binary,proportion,0,0,,,,,,0.0,0,0,0,
+000,admission_type=EU OBSERVATION,binary,proportion,0,0,,,,,,0.0,0,0,0,
+000,admission_type=EW EMER.,binary,proportion,0,0,,,,,,0.0,0,0,0,
+000,admission_type=OBSERVATION ADMIT,binary,proportion,0,0,,,,,,0.0,0,0,0,
+000,admission_type=SURGICAL SAME DAY ADMISSION,binary,proportion,0,0,,,,,,0.0,0,0,0,
+000,admission_type=URGENT,binary,proportion,0,0,,,,,,0.0,0,0,0,
+001,age,continuous,years,0,0,,,,,,,0,0,0,
+001,labs_count_t24,continuous,count,0,0,,,,,,,0,0,0,
+001,cxr_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+001,ecg_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+001,Labs_charttime_min_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+001,Labs_charttime_max_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+001,Labs_storetime_min_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+001,Labs_storetime_max_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+001,gender=F,binary,proportion,0,0,,,,,,0.0,0,0,0,
+001,gender=M,binary,proportion,0,0,,,,,,0.0,0,0,0,
+001,cxr_view=AP,binary,proportion,0,0,,,,,,0.0,0,0,0,
+001,cxr_view=PA,binary,proportion,0,0,,,,,,0.0,0,0,0,
+001,admission_type=AMBULATORY OBSERVATION,binary,proportion,0,0,,,,,,0.0,0,0,0,
+001,admission_type=DIRECT EMER.,binary,proportion,0,0,,,,,,0.0,0,0,0,
+001,admission_type=DIRECT OBSERVATION,binary,proportion,0,0,,,,,,0.0,0,0,0,
+001,admission_type=ELECTIVE,binary,proportion,0,0,,,,,,0.0,0,0,0,
+001,admission_type=EU OBSERVATION,binary,proportion,0,0,,,,,,0.0,0,0,0,
+001,admission_type=EW EMER.,binary,proportion,0,0,,,,,,0.0,0,0,0,
+001,admission_type=OBSERVATION ADMIT,binary,proportion,0,0,,,,,,0.0,0,0,0,
+001,admission_type=SURGICAL SAME DAY ADMISSION,binary,proportion,0,0,,,,,,0.0,0,0,0,
+001,admission_type=URGENT,binary,proportion,0,0,,,,,,0.0,0,0,0,
+010,age,continuous,years,0,0,,,,,,,0,0,0,
+010,labs_count_t24,continuous,count,0,0,,,,,,,0,0,0,
+010,cxr_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+010,ecg_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+010,Labs_charttime_min_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+010,Labs_charttime_max_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+010,Labs_storetime_min_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+010,Labs_storetime_max_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+010,gender=F,binary,proportion,0,0,,,,,,0.0,0,0,0,
+010,gender=M,binary,proportion,0,0,,,,,,0.0,0,0,0,
+010,cxr_view=AP,binary,proportion,0,0,,,,,,0.0,0,0,0,
+010,cxr_view=PA,binary,proportion,0,0,,,,,,0.0,0,0,0,
+010,admission_type=AMBULATORY OBSERVATION,binary,proportion,0,0,,,,,,0.0,0,0,0,
+010,admission_type=DIRECT EMER.,binary,proportion,0,0,,,,,,0.0,0,0,0,
+010,admission_type=DIRECT OBSERVATION,binary,proportion,0,0,,,,,,0.0,0,0,0,
+010,admission_type=ELECTIVE,binary,proportion,0,0,,,,,,0.0,0,0,0,
+010,admission_type=EU OBSERVATION,binary,proportion,0,0,,,,,,0.0,0,0,0,
+010,admission_type=EW EMER.,binary,proportion,0,0,,,,,,0.0,0,0,0,
+010,admission_type=OBSERVATION ADMIT,binary,proportion,0,0,,,,,,0.0,0,0,0,
+010,admission_type=SURGICAL SAME DAY ADMISSION,binary,proportion,0,0,,,,,,0.0,0,0,0,
+010,admission_type=URGENT,binary,proportion,0,0,,,,,,0.0,0,0,0,
+100,age,continuous,years,0,0,,,,,,,0,0,0,
+100,labs_count_t24,continuous,count,0,0,,,,,,,0,0,0,
+100,cxr_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+100,ecg_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+100,Labs_charttime_min_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+100,Labs_charttime_max_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+100,Labs_storetime_min_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+100,Labs_storetime_max_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+100,gender=F,binary,proportion,0,0,,,,,,0.0,0,0,0,
+100,gender=M,binary,proportion,0,0,,,,,,0.0,0,0,0,
+100,cxr_view=AP,binary,proportion,0,0,,,,,,0.0,0,0,0,
+100,cxr_view=PA,binary,proportion,0,0,,,,,,0.0,0,0,0,
+100,admission_type=AMBULATORY OBSERVATION,binary,proportion,0,0,,,,,,0.0,0,0,0,
+100,admission_type=DIRECT EMER.,binary,proportion,0,0,,,,,,0.0,0,0,0,
+100,admission_type=DIRECT OBSERVATION,binary,proportion,0,0,,,,,,0.0,0,0,0,
+100,admission_type=ELECTIVE,binary,proportion,0,0,,,,,,0.0,0,0,0,
+100,admission_type=EU OBSERVATION,binary,proportion,0,0,,,,,,0.0,0,0,0,
+100,admission_type=EW EMER.,binary,proportion,0,0,,,,,,0.0,0,0,0,
+100,admission_type=OBSERVATION ADMIT,binary,proportion,0,0,,,,,,0.0,0,0,0,
+100,admission_type=SURGICAL SAME DAY ADMISSION,binary,proportion,0,0,,,,,,0.0,0,0,0,
+100,admission_type=URGENT,binary,proportion,0,0,,,,,,0.0,0,0,0,
+011,age,continuous,years,0,0,,,,,,,0,0,0,
+011,labs_count_t24,continuous,count,0,0,,,,,,,0,0,0,
+011,cxr_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+011,ecg_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+011,Labs_charttime_min_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+011,Labs_charttime_max_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+011,Labs_storetime_min_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+011,Labs_storetime_max_hours,continuous,hours_after_admission,0,0,,,,,,,0,0,0,
+011,gender=F,binary,proportion,0,0,,,,,,0.0,0,0,0,
+011,gender=M,binary,proportion,0,0,,,,,,0.0,0,0,0,
+011,cxr_view=AP,binary,proportion,0,0,,,,,,0.0,0,0,0,
+011,cxr_view=PA,binary,proportion,0,0,,,,,,0.0,0,0,0,
+011,admission_type=AMBULATORY OBSERVATION,binary,proportion,0,0,,,,,,0.0,0,0,0,
+011,admission_type=DIRECT EMER.,binary,proportion,0,0,,,,,,0.0,0,0,0,
+011,admission_type=DIRECT OBSERVATION,binary,proportion,0,0,,,,,,0.0,0,0,0,
+011,admission_type=ELECTIVE,binary,proportion,0,0,,,,,,0.0,0,0,0,
+011,admission_type=EU OBSERVATION,binary,proportion,0,0,,,,,,0.0,0,0,0,
+011,admission_type=EW EMER.,binary,proportion,0,0,,,,,,0.0,0,0,0,
+011,admission_type=OBSERVATION ADMIT,binary,proportion,0,0,,,,,,0.0,0,0,0,
+011,admission_type=SURGICAL SAME DAY ADMISSION,binary,proportion,0,0,,,,,,0.0,0,0,0,
+011,admission_type=URGENT,binary,proportion,0,0,,,,,,0.0,0,0,0,
+101,age,continuous,years,8,0,64.375,17.73565818988885,54.75,65.5,72.75,,8,8,0,0.0
+101,labs_count_t24,continuous,count,8,0,27.375,7.049569389078213,23.5,26.5,30.75,,8,8,0,0.0
+101,cxr_hours,continuous,hours_after_admission,8,0,5.017430555555556,6.66540690767859,1.5007638888888888,2.194166666666667,5.340486111111111,,8,8,0,0.0
+101,ecg_hours,continuous,hours_after_admission,0,8,,,,,,,8,8,0,0.0
+101,Labs_charttime_min_hours,continuous,hours_after_admission,8,0,5.675000000000001,6.481052971473665,0.8791666666666667,3.308333333333333,8.004166666666666,,8,8,0,0.0
+101,Labs_charttime_max_hours,continuous,hours_after_admission,8,0,8.064583333333333,6.792528794244078,2.470833333333333,5.166666666666666,15.691666666666666,,8,8,0,0.0
+101,Labs_storetime_min_hours,continuous,hours_after_admission,8,0,6.264583333333334,6.740545627554409,1.8708333333333333,3.908333333333333,8.3,,8,8,0,0.0
+101,Labs_storetime_max_hours,continuous,hours_after_admission,8,0,9.460416666666667,6.953159253973054,3.291666666666667,7.0,16.950000000000003,,8,8,0,0.0
+101,gender=F,binary,proportion,8,0,0.625,0.5175491695067657,0.0,1.0,1.0,5.0,8,8,0,0.0
+101,gender=M,binary,proportion,8,0,0.375,0.5175491695067657,0.0,0.0,1.0,3.0,8,8,0,0.0
+101,cxr_view=AP,binary,proportion,8,0,0.875,0.3535533905932738,1.0,1.0,1.0,7.0,8,8,0,0.0
+101,cxr_view=PA,binary,proportion,8,0,0.125,0.3535533905932738,0.0,0.0,0.0,1.0,8,8,0,0.0
+101,admission_type=AMBULATORY OBSERVATION,binary,proportion,8,0,0.0,0.0,0.0,0.0,0.0,0.0,8,8,0,0.0
+101,admission_type=DIRECT EMER.,binary,proportion,8,0,0.125,0.3535533905932738,0.0,0.0,0.0,1.0,8,8,0,0.0
+101,admission_type=DIRECT OBSERVATION,binary,proportion,8,0,0.0,0.0,0.0,0.0,0.0,0.0,8,8,0,0.0
+101,admission_type=ELECTIVE,binary,proportion,8,0,0.0,0.0,0.0,0.0,0.0,0.0,8,8,0,0.0
+101,admission_type=EU OBSERVATION,binary,proportion,8,0,0.0,0.0,0.0,0.0,0.0,0.0,8,8,0,0.0
+101,admission_type=EW EMER.,binary,proportion,8,0,0.625,0.5175491695067657,0.0,1.0,1.0,5.0,8,8,0,0.0
+101,admission_type=OBSERVATION ADMIT,binary,proportion,8,0,0.25,0.4629100498862757,0.0,0.0,0.25,2.0,8,8,0,0.0
+101,admission_type=SURGICAL SAME DAY ADMISSION,binary,proportion,8,0,0.0,0.0,0.0,0.0,0.0,0.0,8,8,0,0.0
+101,admission_type=URGENT,binary,proportion,8,0,0.0,0.0,0.0,0.0,0.0,0.0,8,8,0,0.0
+110,age,continuous,years,20,0,62.5,17.300745344455084,50.5,62.0,74.25,,20,20,0,0.0
+110,labs_count_t24,continuous,count,20,0,0.0,0.0,0.0,0.0,0.0,,20,20,0,0.0
+110,cxr_hours,continuous,hours_after_admission,20,0,5.6135,5.501185336857988,1.7981944444444444,3.6033333333333335,7.043263888888889,,20,20,0,0.0
+110,ecg_hours,continuous,hours_after_admission,20,0,7.720833333333334,5.826577227925711,2.3708333333333336,6.2,13.233333333333334,,20,20,0,0.0
+110,Labs_charttime_min_hours,continuous,hours_after_admission,0,20,,,,,,,20,20,0,0.0
+110,Labs_charttime_max_hours,continuous,hours_after_admission,0,20,,,,,,,20,20,0,0.0
+110,Labs_storetime_min_hours,continuous,hours_after_admission,0,20,,,,,,,20,20,0,0.0
+110,Labs_storetime_max_hours,continuous,hours_after_admission,0,20,,,,,,,20,20,0,0.0
+110,gender=F,binary,proportion,20,0,0.45,0.5104177855340405,0.0,0.0,1.0,9.0,20,20,0,0.0
+110,gender=M,binary,proportion,20,0,0.55,0.5104177855340405,0.0,1.0,1.0,11.0,20,20,0,0.0
+110,cxr_view=AP,binary,proportion,20,0,0.65,0.4893604849295929,0.0,1.0,1.0,13.0,20,20,0,0.0
+110,cxr_view=PA,binary,proportion,20,0,0.35,0.4893604849295929,0.0,0.0,1.0,7.0,20,20,0,0.0
+110,admission_type=AMBULATORY OBSERVATION,binary,proportion,20,0,0.0,0.0,0.0,0.0,0.0,0.0,20,20,0,0.0
+110,admission_type=DIRECT EMER.,binary,proportion,20,0,0.0,0.0,0.0,0.0,0.0,0.0,20,20,0,0.0
+110,admission_type=DIRECT OBSERVATION,binary,proportion,20,0,0.05,0.22360679774997894,0.0,0.0,0.0,1.0,20,20,0,0.0
+110,admission_type=ELECTIVE,binary,proportion,20,0,0.0,0.0,0.0,0.0,0.0,0.0,20,20,0,0.0
+110,admission_type=EU OBSERVATION,binary,proportion,20,0,0.35,0.48936048492959283,0.0,0.0,1.0,7.0,20,20,0,0.0
+110,admission_type=EW EMER.,binary,proportion,20,0,0.45,0.5104177855340405,0.0,0.0,1.0,9.0,20,20,0,0.0
+110,admission_type=OBSERVATION ADMIT,binary,proportion,20,0,0.05,0.22360679774997894,0.0,0.0,0.0,1.0,20,20,0,0.0
+110,admission_type=SURGICAL SAME DAY ADMISSION,binary,proportion,20,0,0.0,0.0,0.0,0.0,0.0,0.0,20,20,0,0.0
+110,admission_type=URGENT,binary,proportion,20,0,0.1,0.30779350562554625,0.0,0.0,0.0,2.0,20,20,0,0.0

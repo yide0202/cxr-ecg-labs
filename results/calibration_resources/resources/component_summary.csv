@@ -1,0 +1,7 @@
+﻿component,parameter_count_per_seed,model_payload_bytes_per_seed,saved_model_tensor_bytes_per_seed,full_checkpoint_file_bytes_min,full_checkpoint_file_bytes_max,all5_full_checkpoint_bytes
+CXR encoder,23508032,94245032,94253228,214143371,214143435,1070716983
+ECG encoder,6919584,27694360,27695644,83133131,83135947,415672823
+Labs encoder,29440,117760,118276,381077,382741,1908713
+Unified fusion,585729,2342916,2343428,7083339,7083339,35416695
+Seven-specific fusion bank,1477895,5911580,5911580,17860523,17860523,89302615
+Weighted fusion teacher / baseline,370692,1482768,1482768,4476589,4476589,22382945

@@ -1,0 +1,36 @@
+{
+  "status": "FROZEN_BEFORE_CALIBRATED_EVALUATION",
+  "rule": {
+    "n_bins": 15,
+    "code": "np.minimum((p*15).astype(int),14)",
+    "lowest": "[0,1/15)",
+    "last": "[14/15,1]",
+    "display": "0.0–6.7 percent is rounded display only",
+    "score_probability": "scipy.special.expit(saved_logits.astype(float64))",
+    "clipping_for_binning": false
+  },
+  "original_evidence": {
+    "original_binning_lines": [
+      38,
+      40,
+      49,
+      53
+    ],
+    "paper_lines": [
+      101,
+      220,
+      227,
+      253,
+      255
+    ]
+  },
+  "focal_cohort": "supplementary3503",
+  "focal_seed": 20260905,
+  "focal_combination": "111",
+  "fixed_original_lowest_bin_case_file": "audit/seed02_complete_lowrisk_3369_cases.csv",
+  "comparisons": [
+    "same original3369 admissions before/after",
+    "all3503 admissions regrouped with the original exact15bin rule after calibration"
+  ],
+  "no_new_risk_thresholds": true
+}

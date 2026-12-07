@@ -1,0 +1,730 @@
+{
+  "main_nodes": {
+    "0": {
+      "train": {
+        "AUPRC": {
+          "mean": 0.12532748950767636,
+          "sample_sd": 0.06892451429535887
+        },
+        "classification_BCE": {
+          "mean": 0.763754807534872,
+          "sample_sd": 0.3097858333024282
+        },
+        "Brier": {
+          "mean": 0.2798780999328274,
+          "sample_sd": 0.13984757709416412
+        }
+      },
+      "validation": {
+        "AUPRC": {
+          "mean": 0.1731029240885504,
+          "sample_sd": 0.07051999661167534
+        },
+        "classification_BCE": {
+          "mean": 0.7660678111757623,
+          "sample_sd": 0.2858203778717796
+        },
+        "Brier": {
+          "mean": 0.2810600422313514,
+          "sample_sd": 0.12917267470821464
+        }
+      }
+    },
+    "1": {
+      "train": {
+        "AUPRC": {
+          "mean": 0.15665764697640677,
+          "sample_sd": 0.06413638190310418
+        },
+        "classification_BCE": {
+          "mean": 0.5038187162293933,
+          "sample_sd": 0.13987218191258358
+        },
+        "Brier": {
+          "mean": 0.1631051496546843,
+          "sample_sd": 0.0612098527505743
+        }
+      },
+      "validation": {
+        "AUPRC": {
+          "mean": 0.19841905400551424,
+          "sample_sd": 0.07333062540550243
+        },
+        "classification_BCE": {
+          "mean": 0.5297883736271378,
+          "sample_sd": 0.11686898219306412
+        },
+        "Brier": {
+          "mean": 0.1739553786308146,
+          "sample_sd": 0.05256655770581828
+        }
+      }
+    },
+    "5": {
+      "train": {
+        "AUPRC": {
+          "mean": 0.2872507034273172,
+          "sample_sd": 0.08446844604537905
+        },
+        "classification_BCE": {
+          "mean": 0.32015275474644617,
+          "sample_sd": 0.021992412961949537
+        },
+        "Brier": {
+          "mean": 0.08888605546821923,
+          "sample_sd": 0.005988464021498532
+        }
+      },
+      "validation": {
+        "AUPRC": {
+          "mean": 0.3155220191544592,
+          "sample_sd": 0.06197372624312683
+        },
+        "classification_BCE": {
+          "mean": 0.3924366068894154,
+          "sample_sd": 0.020456500548711093
+        },
+        "Brier": {
+          "mean": 0.1135651605691402,
+          "sample_sd": 0.004749837725775207
+        }
+      }
+    },
+    "10": {
+      "train": {
+        "AUPRC": {
+          "mean": 0.36193123784420067,
+          "sample_sd": 0.07234909805973452
+        },
+        "classification_BCE": {
+          "mean": 0.303914413219412,
+          "sample_sd": 0.01868981395755644
+        },
+        "Brier": {
+          "mean": 0.08380864418379172,
+          "sample_sd": 0.0042855797451831325
+        }
+      },
+      "validation": {
+        "AUPRC": {
+          "mean": 0.3793929609374685,
+          "sample_sd": 0.035024002885501594
+        },
+        "classification_BCE": {
+          "mean": 0.3868390866721845,
+          "sample_sd": 0.030311528108587425
+        },
+        "Brier": {
+          "mean": 0.11053742130612809,
+          "sample_sd": 0.006287949196183789
+        }
+      }
+    },
+    "25": {
+      "train": {
+        "AUPRC": {
+          "mean": 0.44617132187018005,
+          "sample_sd": 0.040263057391514055
+        },
+        "classification_BCE": {
+          "mean": 0.27396747484692474,
+          "sample_sd": 0.013795761588029786
+        },
+        "Brier": {
+          "mean": 0.07778204284271427,
+          "sample_sd": 0.0034340851183435094
+        }
+      },
+      "validation": {
+        "AUPRC": {
+          "mean": 0.4409368840894454,
+          "sample_sd": 0.022667976410959894
+        },
+        "classification_BCE": {
+          "mean": 0.36610222593085484,
+          "sample_sd": 0.02059973281134541
+        },
+        "Brier": {
+          "mean": 0.10574028028345128,
+          "sample_sd": 0.0038963381080834073
+        }
+      }
+    },
+    "50": {
+      "train": {
+        "AUPRC": {
+          "mean": 0.4833147245250499,
+          "sample_sd": 0.03224867809608865
+        },
+        "classification_BCE": {
+          "mean": 0.2589395628930688,
+          "sample_sd": 0.022702464763053976
+        },
+        "Brier": {
+          "mean": 0.07362255432894506,
+          "sample_sd": 0.005052453459727123
+        }
+      },
+      "validation": {
+        "AUPRC": {
+          "mean": 0.4492839380985282,
+          "sample_sd": 0.016958240372953674
+        },
+        "classification_BCE": {
+          "mean": 0.3807207363456403,
+          "sample_sd": 0.0393156003655239
+        },
+        "Brier": {
+          "mean": 0.10549561777644886,
+          "sample_sd": 0.006138185230986048
+        }
+      }
+    },
+    "100": {
+      "train": {
+        "AUPRC": {
+          "mean": 0.5090641482687227,
+          "sample_sd": 0.02520810754567845
+        },
+        "classification_BCE": {
+          "mean": 0.24213809546008055,
+          "sample_sd": 0.024654237813540588
+        },
+        "Brier": {
+          "mean": 0.06676860563104062,
+          "sample_sd": 0.00528354355164365
+        }
+      },
+      "validation": {
+        "AUPRC": {
+          "mean": 0.4412849367526463,
+          "sample_sd": 0.018401762073241682
+        },
+        "classification_BCE": {
+          "mean": 0.381248447717588,
+          "sample_sd": 0.037421548047969926
+        },
+        "Brier": {
+          "mean": 0.10214101211978033,
+          "sample_sd": 0.0056169215438002995
+        }
+      }
+    },
+    "200": {
+      "train": {
+        "AUPRC": {
+          "mean": 0.5351411821919182,
+          "sample_sd": 0.03240251618499195
+        },
+        "classification_BCE": {
+          "mean": 0.22324554273756977,
+          "sample_sd": 0.007606410071164446
+        },
+        "Brier": {
+          "mean": 0.06344294761960237,
+          "sample_sd": 0.002397668858618015
+        }
+      },
+      "validation": {
+        "AUPRC": {
+          "mean": 0.4436422664996524,
+          "sample_sd": 0.03819344647272837
+        },
+        "classification_BCE": {
+          "mean": 0.35357145337824875,
+          "sample_sd": 0.028698097680523678
+        },
+        "Brier": {
+          "mean": 0.09745225451210203,
+          "sample_sd": 0.004138445703108583
+        }
+      }
+    },
+    "339": {
+      "train": {
+        "AUPRC": {
+          "mean": 0.5600572847575529,
+          "sample_sd": 0.03046141695884123
+        },
+        "classification_BCE": {
+          "mean": 0.21817607093880337,
+          "sample_sd": 0.020863856659049114
+        },
+        "Brier": {
+          "mean": 0.06304323970163939,
+          "sample_sd": 0.0074598382262221685
+        }
+      },
+      "validation": {
+        "AUPRC": {
+          "mean": 0.4538956810636363,
+          "sample_sd": 0.01619934516729355
+        },
+        "classification_BCE": {
+          "mean": 0.3528634750551956,
+          "sample_sd": 0.02045233701951054
+        },
+        "Brier": {
+          "mean": 0.09774803911220982,
+          "sample_sd": 0.004118670547678362
+        }
+      }
+    }
+  },
+  "probe_fixed50": {
+    "train": {
+      "AUPRC": {
+        "mean": 0.6884308852735754,
+        "sample_sd": 0.015966747300377986
+      },
+      "classification_BCE": {
+        "mean": 0.22142298523985415,
+        "sample_sd": 0.009338193185518807
+      },
+      "Brier": {
+        "mean": 0.05616435220415078,
+        "sample_sd": 0.0026014392528641585
+      }
+    },
+    "validation": {
+      "AUPRC": {
+        "mean": 0.3701442716719618,
+        "sample_sd": 0.01690899269350439
+      },
+      "classification_BCE": {
+        "mean": 0.3525841153310962,
+        "sample_sd": 0.009232237642110373
+      },
+      "Brier": {
+        "mean": 0.10337305265764947,
+        "sample_sd": 0.001990320138061926
+      }
+    }
+  },
+  "probe_best": {
+    "train": {
+      "AUPRC": {
+        "mean": 0.555578348846969,
+        "sample_sd": 0.04504048145171746
+      },
+      "classification_BCE": {
+        "mean": 0.5649941803556191,
+        "sample_sd": 0.04017677759639577
+      },
+      "Brier": {
+        "mean": 0.18940480745473465,
+        "sample_sd": 0.018079054876272295
+      }
+    },
+    "validation": {
+      "AUPRC": {
+        "mean": 0.4135948300384878,
+        "sample_sd": 0.02905478511195354
+      },
+      "classification_BCE": {
+        "mean": 0.598072241527262,
+        "sample_sd": 0.03392411728784773
+      },
+      "Brier": {
+        "mean": 0.2019073154173626,
+        "sample_sd": 0.014284798269585947
+      }
+    }
+  },
+  "endpoints": {
+    "train": {
+      "best": {
+        "AUPRC": {
+          "mean": 0.5677665943448066,
+          "sample_sd": 0.030610355940390046
+        },
+        "classification_BCE": {
+          "mean": 0.21620785668016113,
+          "sample_sd": 0.022802967374837526
+        },
+        "Brier": {
+          "mean": 0.062472801822740745,
+          "sample_sd": 0.007969354557655193
+        }
+      },
+      "last": {
+        "AUPRC": {
+          "mean": 0.7223993728831953,
+          "sample_sd": 0.014431463816946861
+        },
+        "classification_BCE": {
+          "mean": 0.1516911724621587,
+          "sample_sd": 0.016732795559295136
+        },
+        "Brier": {
+          "mean": 0.042701108726107564,
+          "sample_sd": 0.004667937048551325
+        }
+      }
+    },
+    "validation": {
+      "best": {
+        "AUPRC": {
+          "mean": 0.4553691827435796,
+          "sample_sd": 0.01403808042803776
+        },
+        "classification_BCE": {
+          "mean": 0.35672467449643974,
+          "sample_sd": 0.01886411282926211
+        },
+        "Brier": {
+          "mean": 0.09833977884738929,
+          "sample_sd": 0.0039039950713030953
+        }
+      },
+      "last": {
+        "AUPRC": {
+          "mean": 0.3938265910743491,
+          "sample_sd": 0.031917139164131164
+        },
+        "classification_BCE": {
+          "mean": 0.48271099152366437,
+          "sample_sd": 0.032011380645225455
+        },
+        "Brier": {
+          "mean": 0.1141525065441813,
+          "sample_sd": 0.008272172899574555
+        }
+      }
+    }
+  },
+  "main_observed_peak_nodes": [
+    {
+      "seed": 20260904,
+      "completed_batches": 100,
+      "AUPRC": 0.4472975053852282
+    },
+    {
+      "seed": 20260905,
+      "completed_batches": 339,
+      "AUPRC": 0.4666832047649059
+    },
+    {
+      "seed": 20260906,
+      "completed_batches": 200,
+      "AUPRC": 0.487211913108013
+    },
+    {
+      "seed": 20260907,
+      "completed_batches": 100,
+      "AUPRC": 0.466203224674783
+    },
+    {
+      "seed": 20260908,
+      "completed_batches": 50,
+      "AUPRC": 0.4392211286391772
+    }
+  ],
+  "probe_seeds": [
+    {
+      "seed": 20260904,
+      "best_epoch": 2,
+      "best_train": {
+        "AUPRC": 0.5222876495638841,
+        "classification_BCE": 0.5892096567744646,
+        "Brier": 0.2003725222513878
+      },
+      "best_validation": {
+        "AUPRC": 0.3938988498406357,
+        "classification_BCE": 0.632730101922616,
+        "Brier": 0.2114086627803286
+      },
+      "last_train": {
+        "AUPRC": 0.6752988065930383,
+        "classification_BCE": 0.2299428956219241,
+        "Brier": 0.0585811056947984
+      },
+      "last_validation": {
+        "AUPRC": 0.3416234495533316,
+        "classification_BCE": 0.3670494419312638,
+        "Brier": 0.1058824756542929
+      },
+      "epoch45_train": {
+        "AUPRC": 0.6738535951339036,
+        "classification_BCE": 0.2324131502335473,
+        "Brier": 0.0592411884250896
+      },
+      "epoch45_validation": {
+        "AUPRC": 0.3389961812481039,
+        "classification_BCE": 0.3683086804617336,
+        "Brier": 0.1063083986220255
+      },
+      "final_lr": 6.25e-06,
+      "last5_train_eval_BCE_change": -0.0024702546116232016
+    },
+    {
+      "seed": 20260905,
+      "best_epoch": 4,
+      "best_train": {
+        "AUPRC": 0.6065780570117802,
+        "classification_BCE": 0.5071371246178124,
+        "Brier": 0.1635245152077678
+      },
+      "best_validation": {
+        "AUPRC": 0.3956136514731299,
+        "classification_BCE": 0.5588053940609242,
+        "Brier": 0.1842002702222659
+      },
+      "last_train": {
+        "AUPRC": 0.6993162620134546,
+        "classification_BCE": 0.2084156784923244,
+        "Brier": 0.0526927832139644
+      },
+      "last_validation": {
+        "AUPRC": 0.3703227919731769,
+        "classification_BCE": 0.3470216200296233,
+        "Brier": 0.1035515611807442
+      },
+      "epoch45_train": {
+        "AUPRC": 0.6977489839340038,
+        "classification_BCE": 0.2111508118506142,
+        "Brier": 0.0533799217699777
+      },
+      "epoch45_validation": {
+        "AUPRC": 0.3719532034287311,
+        "classification_BCE": 0.3479685033137571,
+        "Brier": 0.1037938660456368
+      },
+      "final_lr": 6.25e-06,
+      "last5_train_eval_BCE_change": -0.002735133358289815
+    },
+    {
+      "seed": 20260906,
+      "best_epoch": 3,
+      "best_train": {
+        "AUPRC": 0.5930072933425738,
+        "classification_BCE": 0.5442547085894814,
+        "Brier": 0.179974676605892
+      },
+      "best_validation": {
+        "AUPRC": 0.4381979537466503,
+        "classification_BCE": 0.5712048686338133,
+        "Brier": 0.1916661929636228
+      },
+      "last_train": {
+        "AUPRC": 0.7108715140028323,
+        "classification_BCE": 0.2148640870038671,
+        "Brier": 0.0541014395650043
+      },
+      "last_validation": {
+        "AUPRC": 0.3848606272629674,
+        "classification_BCE": 0.3425869593718973,
+        "Brier": 0.1004518780181049
+      },
+      "epoch45_train": {
+        "AUPRC": 0.7100756744416677,
+        "classification_BCE": 0.2173686699832655,
+        "Brier": 0.0547201121005536
+      },
+      "epoch45_validation": {
+        "AUPRC": 0.3851838658406174,
+        "classification_BCE": 0.3433543020197285,
+        "Brier": 0.1007466838378936
+      },
+      "final_lr": 6.25e-06,
+      "last5_train_eval_BCE_change": -0.002504582979398401
+    },
+    {
+      "seed": 20260907,
+      "best_epoch": 2,
+      "best_train": {
+        "AUPRC": 0.5552519504924283,
+        "classification_BCE": 0.5746619979512902,
+        "Brier": 0.1934485077382601
+      },
+      "best_validation": {
+        "AUPRC": 0.4515538847417284,
+        "classification_BCE": 0.595878689950462,
+        "Brier": 0.2028426734153114
+      },
+      "last_train": {
+        "AUPRC": 0.6815993470307372,
+        "classification_BCE": 0.2257215820401017,
+        "Brier": 0.0575475274476344
+      },
+      "last_validation": {
+        "AUPRC": 0.3801808021874805,
+        "classification_BCE": 0.3528088498482381,
+        "Brier": 0.1027983112565068
+      },
+      "epoch45_train": {
+        "AUPRC": 0.6805686293887877,
+        "classification_BCE": 0.2279798480056018,
+        "Brier": 0.0580839486227169
+      },
+      "epoch45_validation": {
+        "AUPRC": 0.3787067678096777,
+        "classification_BCE": 0.3538443238319267,
+        "Brier": 0.1031129455498861
+      },
+      "final_lr": 6.25e-06,
+      "last5_train_eval_BCE_change": -0.002258265965500106
+    },
+    {
+      "seed": 20260908,
+      "best_epoch": 1,
+      "best_train": {
+        "AUPRC": 0.5007667938241784,
+        "classification_BCE": 0.6097074138450467,
+        "Brier": 0.2097038154703655
+      },
+      "best_validation": {
+        "AUPRC": 0.3887098103902947,
+        "classification_BCE": 0.6317421530684942,
+        "Brier": 0.2194187777052843
+      },
+      "last_train": {
+        "AUPRC": 0.6750684967278147,
+        "classification_BCE": 0.2281706830410535,
+        "Brier": 0.0578989050993524
+      },
+      "last_validation": {
+        "AUPRC": 0.3737336873828526,
+        "classification_BCE": 0.3534537054744584,
+        "Brier": 0.1041810371785985
+      },
+      "epoch45_train": {
+        "AUPRC": 0.674117719358363,
+        "classification_BCE": 0.2299869980808927,
+        "Brier": 0.0583020249555344
+      },
+      "epoch45_validation": {
+        "AUPRC": 0.3790083175469112,
+        "classification_BCE": 0.3540535465011172,
+        "Brier": 0.1043722197505287
+      },
+      "final_lr": 6.25e-06,
+      "last5_train_eval_BCE_change": -0.0018163150398392003
+    }
+  ],
+  "old_epochs": [
+    {
+      "seed": 20260904,
+      "last_epoch": 16,
+      "best_epoch": 1
+    },
+    {
+      "seed": 20260905,
+      "last_epoch": 16,
+      "best_epoch": 1
+    },
+    {
+      "seed": 20260906,
+      "last_epoch": 16,
+      "best_epoch": 1
+    },
+    {
+      "seed": 20260907,
+      "last_epoch": 16,
+      "best_epoch": 1
+    },
+    {
+      "seed": 20260908,
+      "last_epoch": 17,
+      "best_epoch": 2
+    }
+  ],
+  "cohort": {
+    "train": {
+      "admissions": 5416,
+      "patients": 4891,
+      "positives": 514,
+      "prevalence": 0.09490398818316101
+    },
+    "validation": {
+      "admissions": 418,
+      "patients": 416,
+      "positives": 53,
+      "prevalence": 0.12679425837320574
+    }
+  },
+  "late_paired_changes": [
+    {
+      "seed": 20260904,
+      "train_AUPRC_last_minus_epoch1": 0.18831982185981033,
+      "train_classification_BCE_last_minus_epoch1": -0.1026214166833582,
+      "train_Brier_last_minus_epoch1": -0.0343467455147991,
+      "validation_AUPRC_last_minus_epoch1": -0.08413729335707948,
+      "validation_classification_BCE_last_minus_epoch1": 0.17814867308862997,
+      "validation_Brier_last_minus_epoch1": 0.022101155908337694
+    },
+    {
+      "seed": 20260905,
+      "train_AUPRC_last_minus_epoch1": 0.15579078117709366,
+      "train_classification_BCE_last_minus_epoch1": -0.0369811038769958,
+      "train_Brier_last_minus_epoch1": -0.010716071309737403,
+      "validation_AUPRC_last_minus_epoch1": -0.0796145351038296,
+      "validation_classification_BCE_last_minus_epoch1": 0.13928625585745424,
+      "validation_Brier_last_minus_epoch1": 0.025263103988355212
+    },
+    {
+      "seed": 20260906,
+      "train_AUPRC_last_minus_epoch1": 0.14541208847425746,
+      "train_classification_BCE_last_minus_epoch1": -0.0803989352199184,
+      "train_Brier_last_minus_epoch1": -0.023573029378899497,
+      "validation_AUPRC_last_minus_epoch1": -0.028626158583907657,
+      "validation_classification_BCE_last_minus_epoch1": 0.10582922992673172,
+      "validation_Brier_last_minus_epoch1": 0.006295018153677001
+    },
+    {
+      "seed": 20260907,
+      "train_AUPRC_last_minus_epoch1": 0.15031403802346033,
+      "train_classification_BCE_last_minus_epoch1": -0.06085032842612681,
+      "train_Brier_last_minus_epoch1": -0.0180302824310508,
+      "validation_AUPRC_last_minus_epoch1": -0.0906923042768793,
+      "validation_classification_BCE_last_minus_epoch1": 0.10689876337381932,
+      "validation_Brier_last_minus_epoch1": 0.01679073953030749
+    },
+    {
+      "seed": 20260908,
+      "train_AUPRC_last_minus_epoch1": 0.1718737110935895,
+      "train_classification_BCE_last_minus_epoch1": -0.05157270817682419,
+      "train_Brier_last_minus_epoch1": -0.015044526243172297,
+      "validation_AUPRC_last_minus_epoch1": -0.017275158624740106,
+      "validation_classification_BCE_last_minus_epoch1": 0.11907466009570877,
+      "validation_Brier_last_minus_epoch1": 0.011572319579179993
+    }
+  ],
+  "old_online_training_quantities": [
+    {
+      "seed": 20260904,
+      "first_BCE": 0.23989479165617789,
+      "last_BCE": 0.11455971658012473,
+      "first_MSE": 0.025571474919654155,
+      "last_MSE": 0.03811539591565318
+    },
+    {
+      "seed": 20260905,
+      "first_BCE": 0.22042567570153157,
+      "last_BCE": 0.1109645098799969,
+      "first_MSE": 0.02147801967721279,
+      "last_MSE": 0.028620614358429625
+    },
+    {
+      "seed": 20260906,
+      "first_BCE": 0.21194666871688214,
+      "last_BCE": 0.10299388892182385,
+      "first_MSE": 0.02603055508720033,
+      "last_MSE": 0.030165191204725873
+    },
+    {
+      "seed": 20260907,
+      "first_BCE": 0.22118228163839795,
+      "last_BCE": 0.12272994202304428,
+      "first_MSE": 0.029982624056656533,
+      "last_MSE": 0.03387131095500876
+    },
+    {
+      "seed": 20260908,
+      "first_BCE": 0.22205880694806665,
+      "last_BCE": 0.11664151680137153,
+      "first_MSE": 0.033658634516334614,
+      "last_MSE": 0.0399928662628343
+    }
+  ]
+}

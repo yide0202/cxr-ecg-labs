@@ -1,0 +1,53 @@
+{
+  "meaning": "Categorical method identity only; colour does not encode performance, input modality, or evidence quality. The same method colour is used for its marker, label, leader and confidence interval.",
+  "unchanged_our_model": "#24587B",
+  "methods": [
+    {
+      "method": "proposed",
+      "label": "Our model",
+      "colour": "#24587B",
+      "marker": "o"
+    },
+    {
+      "method": "combination_specific",
+      "label": "Separate models",
+      "colour": "#A4584A",
+      "marker": "s"
+    },
+    {
+      "method": "medfuse_style",
+      "label": "MedFuse (adapted)",
+      "colour": "#926484",
+      "marker": "^"
+    },
+    {
+      "method": "drfuse_style",
+      "label": "DrFuse (adapted)",
+      "colour": "#6F64A0",
+      "marker": "D"
+    },
+    {
+      "method": "zerofill_concat",
+      "label": "Zero-filled concatenation",
+      "colour": "#887344",
+      "marker": "v"
+    },
+    {
+      "method": "zerofill_transformer",
+      "label": "Zero-filled Transformer",
+      "colour": "#527969",
+      "marker": "P"
+    },
+    {
+      "method": "zerofill_weighted",
+      "label": "Zero-filled weighted fusion",
+      "colour": "#547A8C",
+      "marker": "X"
+    }
+  ],
+  "reserved_input_colours_not_reused": [
+    "#0072B2",
+    "#D59625",
+    "#009E73"
+  ]
+}

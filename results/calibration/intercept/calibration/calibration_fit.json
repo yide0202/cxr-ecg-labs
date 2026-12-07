@@ -1,0 +1,41 @@
+{
+  "status": "COMPLETE",
+  "method": "intercept-only logistic recalibration",
+  "slope_fixed": 1.0,
+  "calibration_rows": 418,
+  "calibration_patients": 416,
+  "calibration_deaths": 53,
+  "seeds": [
+    20260904,
+    20260905,
+    20260906,
+    20260907,
+    20260908
+  ],
+  "combinations": [
+    "001",
+    "010",
+    "100",
+    "011",
+    "101",
+    "110",
+    "111"
+  ],
+  "parameters": {
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 20261129,
+    "maxiter": 100,
+    "tol": 1E-10
+  },
+  "point_fit_calls": 35,
+  "bootstrap_fit_calls": 70000,
+  "invalid_bootstrap_fits": 0,
+  "single_class_draws_rejected": 0,
+  "artifacts": {},
+  "elapsed_seconds": 135.07679559999815,
+  "model_training_runs": 0,
+  "model_inference_calls": 0,
+  "evaluation_data_read": false,
+  "parameter_changes_after_evaluation_forbidden": true,
+  "preexisting_validation_selection_use": true
+}

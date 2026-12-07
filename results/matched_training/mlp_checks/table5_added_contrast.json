@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "purpose": "New descriptive derivation to preserve Table 5 MLP-minus-Our-model column definition; not the prelocked teacher-free comparison.",
+  "seeds": [
+    20260904,
+    20260905,
+    20260906,
+    20260907,
+    20260908
+  ],
+  "cohort": {
+    "admissions": 3503,
+    "patients": 3295,
+    "deaths": 207
+  },
+  "replicates": 2000,
+  "original_bootstrap_seed": 20260908,
+  "original_counts_equal": true,
+  "results": [
+    {
+      "condition": "macro6_incomplete",
+      "metric": "AUPRC",
+      "mlp_mean": 0.3001455469358094,
+      "mlp_ci_low": 0.2602246935374919,
+      "mlp_ci_high": 0.34744401200476854,
+      "our_model_mean": 0.311029310047798,
+      "delta_mlp_minus_our_model": -0.010883763111988676,
+      "delta_ci_low": -0.019398505568373962,
+      "delta_ci_high": -0.0029888376400798223
+    },
+    {
+      "condition": "macro6_incomplete",
+      "metric": "Brier",
+      "mlp_mean": 0.05299577402579936,
+      "mlp_ci_low": 0.04784914986677649,
+      "mlp_ci_high": 0.05834481227618268,
+      "our_model_mean": 0.050830432202137864,
+      "delta_mlp_minus_our_model": 0.0021653418236614887,
+      "delta_ci_low": 0.0011031028619611508,
+      "delta_ci_high": 0.003156906499154387
+    }
+  ]
+}

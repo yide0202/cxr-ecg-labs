@@ -1,0 +1,685 @@
+{
+  "created": "2026-11-04T17:10:51.930006+08:00",
+  "scope": "Read-only selected best-checkpoint inventory for current Table A5A; 15 frozen-source + 75 fusion files. Teacher roles alias five weighted baseline files. Not entire project storage.",
+  "no_training": true,
+  "no_forward_inference": true,
+  "no_checkpoint_export": true,
+  "torch_loading": "weights_only=True, mmap=True, cpu; only NumPy reconstruct/ndarray/dtype scalar allowlist; no project imports",
+  "source_counts": {
+    "cxr": 23508032,
+    "ecg": 6919584,
+    "labs": 29440
+  },
+  "methods": [
+    {
+      "method": "combination_001",
+      "role": "fusion",
+      "seeds": 5,
+      "active_parameters": [
+        33153
+      ],
+      "excluded_parameters": [
+        0
+      ],
+      "model_tensor_bytes": [
+        132612
+      ],
+      "active_inference_tensor_bytes": [
+        132612
+      ],
+      "full_checkpoint_bytes_by_seed": {
+        "seed01": 414165,
+        "seed02": 414165,
+        "seed03": 414165,
+        "seed04": 414165,
+        "seed05": 414165
+      },
+      "all5_checkpoint_bytes": 2070825
+    },
+    {
+      "method": "combination_010",
+      "role": "fusion",
+      "seeds": 5,
+      "active_parameters": [
+        57729
+      ],
+      "excluded_parameters": [
+        0
+      ],
+      "model_tensor_bytes": [
+        230916
+      ],
+      "active_inference_tensor_bytes": [
+        230916
+      ],
+      "full_checkpoint_bytes_by_seed": {
+        "seed01": 709077,
+        "seed02": 709077,
+        "seed03": 709077,
+        "seed04": 709077,
+        "seed05": 709077
+      },
+      "all5_checkpoint_bytes": 3545385
+    },
+    {
+      "method": "combination_011",
+      "role": "fusion",
+      "seeds": 5,
+      "active_parameters": [
+        90625
+      ],
+      "excluded_parameters": [
+        0
+      ],
+      "model_tensor_bytes": [
+        362500
+      ],
+      "active_inference_tensor_bytes": [
+        362500
+      ],
+      "full_checkpoint_bytes_by_seed": {
+        "seed01": 1106125,
+        "seed02": 1106125,
+        "seed03": 1106125,
+        "seed04": 1106125,
+        "seed05": 1106125
+      },
+      "all5_checkpoint_bytes": 5530625
+    },
+    {
+      "method": "combination_100",
+      "role": "fusion",
+      "seeds": 5,
+      "active_parameters": [
+        278913
+      ],
+      "excluded_parameters": [
+        0
+      ],
+      "model_tensor_bytes": [
+        1115652
+      ],
+      "active_inference_tensor_bytes": [
+        1115652
+      ],
+      "full_checkpoint_bytes_by_seed": {
+        "seed01": 3363285,
+        "seed02": 3363285,
+        "seed03": 3363285,
+        "seed04": 3363285,
+        "seed05": 3363285
+      },
+      "all5_checkpoint_bytes": 16816425
+    },
+    {
+      "method": "combination_101",
+      "role": "fusion",
+      "seeds": 5,
+      "active_parameters": [
+        311809
+      ],
+      "excluded_parameters": [
+        0
+      ],
+      "model_tensor_bytes": [
+        1247236
+      ],
+      "active_inference_tensor_bytes": [
+        1247236
+      ],
+      "full_checkpoint_bytes_by_seed": {
+        "seed01": 3760333,
+        "seed02": 3760333,
+        "seed03": 3760333,
+        "seed04": 3760333,
+        "seed05": 3760333
+      },
+      "all5_checkpoint_bytes": 18801665
+    },
+    {
+      "method": "combination_110",
+      "role": "fusion",
+      "seeds": 5,
+      "active_parameters": [
+        336385
+      ],
+      "excluded_parameters": [
+        0
+      ],
+      "model_tensor_bytes": [
+        1345540
+      ],
+      "active_inference_tensor_bytes": [
+        1345540
+      ],
+      "full_checkpoint_bytes_by_seed": {
+        "seed01": 4055245,
+        "seed02": 4055245,
+        "seed03": 4055245,
+        "seed04": 4055245,
+        "seed05": 4055245
+      },
+      "all5_checkpoint_bytes": 20276225
+    },
+    {
+      "method": "combination_111",
+      "role": "fusion",
+      "seeds": 5,
+      "active_parameters": [
+        369281
+      ],
+      "excluded_parameters": [
+        0
+      ],
+      "model_tensor_bytes": [
+        1477124
+      ],
+      "active_inference_tensor_bytes": [
+        1477124
+      ],
+      "full_checkpoint_bytes_by_seed": {
+        "seed01": 4452293,
+        "seed02": 4452293,
+        "seed03": 4452293,
+        "seed04": 4452293,
+        "seed05": 4452293
+      },
+      "all5_checkpoint_bytes": 22261465
+    },
+    {
+      "method": "complete_concat",
+      "role": "fusion",
+      "seeds": 5,
+      "active_parameters": [
+        369281
+      ],
+      "excluded_parameters": [
+        0
+      ],
+      "model_tensor_bytes": [
+        1477124
+      ],
+      "active_inference_tensor_bytes": [
+        1477124
+      ],
+      "full_checkpoint_bytes_by_seed": {
+        "seed01": 4452549,
+        "seed02": 4452549,
+        "seed03": 4452549,
+        "seed04": 4452549,
+        "seed05": 4452549
+      },
+      "all5_checkpoint_bytes": 22262745
+    },
+    {
+      "method": "complete_transformer",
+      "role": "fusion",
+      "seeds": 5,
+      "active_parameters": [
+        585345
+      ],
+      "excluded_parameters": [
+        0
+      ],
+      "model_tensor_bytes": [
+        2341380
+      ],
+      "active_inference_tensor_bytes": [
+        2341380
+      ],
+      "full_checkpoint_bytes_by_seed": {
+        "seed01": 7075467,
+        "seed02": 7075467,
+        "seed03": 7075467,
+        "seed04": 7075467,
+        "seed05": 7075467
+      },
+      "all5_checkpoint_bytes": 35377335
+    },
+    {
+      "method": "cxr",
+      "role": "frozen_source",
+      "seeds": 5,
+      "active_parameters": [
+        23508032
+      ],
+      "excluded_parameters": [
+        2049
+      ],
+      "model_tensor_bytes": [
+        94253228
+      ],
+      "active_inference_tensor_bytes": [
+        94245032
+      ],
+      "full_checkpoint_bytes_by_seed": {
+        "seed01": 214143371,
+        "seed02": 214143371,
+        "seed03": 214143435,
+        "seed04": 214143435,
+        "seed05": 214143371
+      },
+      "all5_checkpoint_bytes": 1070716983
+    },
+    {
+      "method": "drfuse_style",
+      "role": "fusion",
+      "seeds": 5,
+      "active_parameters": [
+        772357
+      ],
+      "excluded_parameters": [
+        0
+      ],
+      "model_tensor_bytes": [
+        3089428
+      ],
+      "active_inference_tensor_bytes": [
+        3089428
+      ],
+      "full_checkpoint_bytes_by_seed": {
+        "seed01": 9314379,
+        "seed02": 9314379,
+        "seed03": 9314379,
+        "seed04": 9314379,
+        "seed05": 9314379
+      },
+      "all5_checkpoint_bytes": 46571895
+    },
+    {
+      "method": "ecg",
+      "role": "frozen_source",
+      "seeds": 5,
+      "active_parameters": [
+        6919584
+      ],
+      "excluded_parameters": [
+        321
+      ],
+      "model_tensor_bytes": [
+        27695644
+      ],
+      "active_inference_tensor_bytes": [
+        27694360
+      ],
+      "full_checkpoint_bytes_by_seed": {
+        "seed01": 83134987,
+        "seed02": 83135947,
+        "seed03": 83133131,
+        "seed04": 83135051,
+        "seed05": 83133707
+      },
+      "all5_checkpoint_bytes": 415672823
+    },
+    {
+      "method": "labs",
+      "role": "frozen_source",
+      "seeds": 5,
+      "active_parameters": [
+        29440
+      ],
+      "excluded_parameters": [
+        129
+      ],
+      "model_tensor_bytes": [
+        118276
+      ],
+      "active_inference_tensor_bytes": [
+        117760
+      ],
+      "full_checkpoint_bytes_by_seed": {
+        "seed01": 381077,
+        "seed02": 382037,
+        "seed03": 382741,
+        "seed04": 381461,
+        "seed05": 381397
+      },
+      "all5_checkpoint_bytes": 1908713
+    },
+    {
+      "method": "medfuse_style",
+      "role": "fusion",
+      "seeds": 5,
+      "active_parameters": [
+        452097
+      ],
+      "excluded_parameters": [
+        0
+      ],
+      "model_tensor_bytes": [
+        1808388
+      ],
+      "active_inference_tensor_bytes": [
+        1808388
+      ],
+      "full_checkpoint_bytes_by_seed": {
+        "seed01": 5448576,
+        "seed02": 5448576,
+        "seed03": 5448576,
+        "seed04": 5448576,
+        "seed05": 5448576
+      },
+      "all5_checkpoint_bytes": 27242880
+    },
+    {
+      "method": "proposed",
+      "role": "fusion",
+      "seeds": 5,
+      "active_parameters": [
+        585729
+      ],
+      "excluded_parameters": [
+        128
+      ],
+      "model_tensor_bytes": [
+        2343428
+      ],
+      "active_inference_tensor_bytes": [
+        2342916
+      ],
+      "full_checkpoint_bytes_by_seed": {
+        "seed01": 7083339,
+        "seed02": 7083339,
+        "seed03": 7083339,
+        "seed04": 7083339,
+        "seed05": 7083339
+      },
+      "all5_checkpoint_bytes": 35416695
+    },
+    {
+      "method": "proposed_no_consistency",
+      "role": "fusion",
+      "seeds": 5,
+      "active_parameters": [
+        585729
+      ],
+      "excluded_parameters": [
+        128
+      ],
+      "model_tensor_bytes": [
+        2343428
+      ],
+      "active_inference_tensor_bytes": [
+        2342916
+      ],
+      "full_checkpoint_bytes_by_seed": {
+        "seed01": 7083403,
+        "seed02": 7083403,
+        "seed03": 7083403,
+        "seed04": 7083403,
+        "seed05": 7083403
+      },
+      "all5_checkpoint_bytes": 35417015
+    },
+    {
+      "method": "shared_masked_mlp",
+      "role": "fusion",
+      "seeds": 5,
+      "active_parameters": [
+        369665
+      ],
+      "excluded_parameters": [
+        0
+      ],
+      "model_tensor_bytes": [
+        1478660
+      ],
+      "active_inference_tensor_bytes": [
+        1478660
+      ],
+      "full_checkpoint_bytes_by_seed": {
+        "seed01": 4457829,
+        "seed02": 4457829,
+        "seed03": 4457829,
+        "seed04": 4457829,
+        "seed05": 4457829
+      },
+      "all5_checkpoint_bytes": 22289145
+    },
+    {
+      "method": "weighted_fusion",
+      "role": "fusion",
+      "seeds": 5,
+      "active_parameters": [
+        370692
+      ],
+      "excluded_parameters": [
+        0
+      ],
+      "model_tensor_bytes": [
+        1482768
+      ],
+      "active_inference_tensor_bytes": [
+        1482768
+      ],
+      "full_checkpoint_bytes_by_seed": {
+        "seed01": 4476589,
+        "seed02": 4476589,
+        "seed03": 4476589,
+        "seed04": 4476589,
+        "seed05": 4476589
+      },
+      "all5_checkpoint_bytes": 22382945
+    }
+  ],
+  "per_seed": [
+    {
+      "seed": 20260904,
+      "source_unique_checkpoint_count": 3,
+      "source_active_parameters": 30457056,
+      "source_active_inference_tensor_bytes": 122057152,
+      "source_full_checkpoint_bytes": 297659435,
+      "unified_fusion_parameters": 585729,
+      "unified_fusion_full_checkpoint_bytes": 7083339,
+      "unified_fusion_stored_model_tensor_bytes": 2343428,
+      "unified_fusion_active_inference_tensor_bytes": 2342916,
+      "separate_fusion_bank_parameters": 1477895,
+      "separate_fusion_bank_full_checkpoint_bytes": 17860523,
+      "separate_fusion_bank_inference_tensor_bytes": 5911580,
+      "shared_unified_parameters": 31042785,
+      "shared_separate_parameters": 31934951,
+      "shared_unified_inference_tensor_bytes": 124400068,
+      "shared_separate_inference_tensor_bytes": 127968732,
+      "shared_unified_full_checkpoint_bytes": 304742774,
+      "shared_separate_full_checkpoint_bytes": 315519958,
+      "independent_required_modality_source_instances": 12,
+      "independent_required_modality_parameters": 123306119,
+      "independent_required_modality_inference_tensor_bytes": 494140188,
+      "independent_required_modality_full_checkpoint_logical_bytes": 1208498263
+    },
+    {
+      "seed": 20260905,
+      "source_unique_checkpoint_count": 3,
+      "source_active_parameters": 30457056,
+      "source_active_inference_tensor_bytes": 122057152,
+      "source_full_checkpoint_bytes": 297661355,
+      "unified_fusion_parameters": 585729,
+      "unified_fusion_full_checkpoint_bytes": 7083339,
+      "unified_fusion_stored_model_tensor_bytes": 2343428,
+      "unified_fusion_active_inference_tensor_bytes": 2342916,
+      "separate_fusion_bank_parameters": 1477895,
+      "separate_fusion_bank_full_checkpoint_bytes": 17860523,
+      "separate_fusion_bank_inference_tensor_bytes": 5911580,
+      "shared_unified_parameters": 31042785,
+      "shared_separate_parameters": 31934951,
+      "shared_unified_inference_tensor_bytes": 124400068,
+      "shared_separate_inference_tensor_bytes": 127968732,
+      "shared_unified_full_checkpoint_bytes": 304744694,
+      "shared_separate_full_checkpoint_bytes": 315521878,
+      "independent_required_modality_source_instances": 12,
+      "independent_required_modality_parameters": 123306119,
+      "independent_required_modality_inference_tensor_bytes": 494140188,
+      "independent_required_modality_full_checkpoint_logical_bytes": 1208505943
+    },
+    {
+      "seed": 20260906,
+      "source_unique_checkpoint_count": 3,
+      "source_active_parameters": 30457056,
+      "source_active_inference_tensor_bytes": 122057152,
+      "source_full_checkpoint_bytes": 297659307,
+      "unified_fusion_parameters": 585729,
+      "unified_fusion_full_checkpoint_bytes": 7083339,
+      "unified_fusion_stored_model_tensor_bytes": 2343428,
+      "unified_fusion_active_inference_tensor_bytes": 2342916,
+      "separate_fusion_bank_parameters": 1477895,
+      "separate_fusion_bank_full_checkpoint_bytes": 17860523,
+      "separate_fusion_bank_inference_tensor_bytes": 5911580,
+      "shared_unified_parameters": 31042785,
+      "shared_separate_parameters": 31934951,
+      "shared_unified_inference_tensor_bytes": 124400068,
+      "shared_separate_inference_tensor_bytes": 127968732,
+      "shared_unified_full_checkpoint_bytes": 304742646,
+      "shared_separate_full_checkpoint_bytes": 315519830,
+      "independent_required_modality_source_instances": 12,
+      "independent_required_modality_parameters": 123306119,
+      "independent_required_modality_inference_tensor_bytes": 494140188,
+      "independent_required_modality_full_checkpoint_logical_bytes": 1208497751
+    },
+    {
+      "seed": 20260907,
+      "source_unique_checkpoint_count": 3,
+      "source_active_parameters": 30457056,
+      "source_active_inference_tensor_bytes": 122057152,
+      "source_full_checkpoint_bytes": 297659947,
+      "unified_fusion_parameters": 585729,
+      "unified_fusion_full_checkpoint_bytes": 7083339,
+      "unified_fusion_stored_model_tensor_bytes": 2343428,
+      "unified_fusion_active_inference_tensor_bytes": 2342916,
+      "separate_fusion_bank_parameters": 1477895,
+      "separate_fusion_bank_full_checkpoint_bytes": 17860523,
+      "separate_fusion_bank_inference_tensor_bytes": 5911580,
+      "shared_unified_parameters": 31042785,
+      "shared_separate_parameters": 31934951,
+      "shared_unified_inference_tensor_bytes": 124400068,
+      "shared_separate_inference_tensor_bytes": 127968732,
+      "shared_unified_full_checkpoint_bytes": 304743286,
+      "shared_separate_full_checkpoint_bytes": 315520470,
+      "independent_required_modality_source_instances": 12,
+      "independent_required_modality_parameters": 123306119,
+      "independent_required_modality_inference_tensor_bytes": 494140188,
+      "independent_required_modality_full_checkpoint_logical_bytes": 1208500311
+    },
+    {
+      "seed": 20260908,
+      "source_unique_checkpoint_count": 3,
+      "source_active_parameters": 30457056,
+      "source_active_inference_tensor_bytes": 122057152,
+      "source_full_checkpoint_bytes": 297658475,
+      "unified_fusion_parameters": 585729,
+      "unified_fusion_full_checkpoint_bytes": 7083339,
+      "unified_fusion_stored_model_tensor_bytes": 2343428,
+      "unified_fusion_active_inference_tensor_bytes": 2342916,
+      "separate_fusion_bank_parameters": 1477895,
+      "separate_fusion_bank_full_checkpoint_bytes": 17860523,
+      "separate_fusion_bank_inference_tensor_bytes": 5911580,
+      "shared_unified_parameters": 31042785,
+      "shared_separate_parameters": 31934951,
+      "shared_unified_inference_tensor_bytes": 124400068,
+      "shared_separate_inference_tensor_bytes": 127968732,
+      "shared_unified_full_checkpoint_bytes": 304741814,
+      "shared_separate_full_checkpoint_bytes": 315518998,
+      "independent_required_modality_source_instances": 12,
+      "independent_required_modality_parameters": 123306119,
+      "independent_required_modality_inference_tensor_bytes": 494140188,
+      "independent_required_modality_full_checkpoint_logical_bytes": 1208494423
+    }
+  ],
+  "teacher": [
+    {
+      "seed": 20260904,
+      "same_as_weighted_baseline": true,
+      "additional_unique_checkpoint_count_if_baseline_retained": 0,
+      "active_fusion_parameters": 370692,
+      "active_tensor_bytes": 1482768,
+      "full_checkpoint_bytes": 4476589,
+      "cache_file_bytes": 21792,
+      "cache_payload_bytes": 21664,
+      "cache_dtype": "float32",
+      "cache_shape": [
+        5416
+      ],
+      "training_only_for_student": true,
+      "student_inference_teacher_count": 0
+    },
+    {
+      "seed": 20260905,
+      "same_as_weighted_baseline": true,
+      "additional_unique_checkpoint_count_if_baseline_retained": 0,
+      "active_fusion_parameters": 370692,
+      "active_tensor_bytes": 1482768,
+      "full_checkpoint_bytes": 4476589,
+      "cache_file_bytes": 21792,
+      "cache_payload_bytes": 21664,
+      "cache_dtype": "float32",
+      "cache_shape": [
+        5416
+      ],
+      "training_only_for_student": true,
+      "student_inference_teacher_count": 0
+    },
+    {
+      "seed": 20260906,
+      "same_as_weighted_baseline": true,
+      "additional_unique_checkpoint_count_if_baseline_retained": 0,
+      "active_fusion_parameters": 370692,
+      "active_tensor_bytes": 1482768,
+      "full_checkpoint_bytes": 4476589,
+      "cache_file_bytes": 21792,
+      "cache_payload_bytes": 21664,
+      "cache_dtype": "float32",
+      "cache_shape": [
+        5416
+      ],
+      "training_only_for_student": true,
+      "student_inference_teacher_count": 0
+    },
+    {
+      "seed": 20260907,
+      "same_as_weighted_baseline": true,
+      "additional_unique_checkpoint_count_if_baseline_retained": 0,
+      "active_fusion_parameters": 370692,
+      "active_tensor_bytes": 1482768,
+      "full_checkpoint_bytes": 4476589,
+      "cache_file_bytes": 21792,
+      "cache_payload_bytes": 21664,
+      "cache_dtype": "float32",
+      "cache_shape": [
+        5416
+      ],
+      "training_only_for_student": true,
+      "student_inference_teacher_count": 0
+    },
+    {
+      "seed": 20260908,
+      "same_as_weighted_baseline": true,
+      "additional_unique_checkpoint_count_if_baseline_retained": 0,
+      "active_fusion_parameters": 370692,
+      "active_tensor_bytes": 1482768,
+      "full_checkpoint_bytes": 4476589,
+      "cache_file_bytes": 21792,
+      "cache_payload_bytes": 21664,
+      "cache_dtype": "float32",
+      "cache_shape": [
+        5416
+      ],
+      "training_only_for_student": true,
+      "student_inference_teacher_count": 0
+    }
+  ],
+  "issues": [],
+  "limitations": [
+    "Byte counts use logical file length, not allocated disk space. Existing best checkpoints include optimizer/training metadata and RNG states.",
+    "Inference tensor bytes sum required model parameters and registered buffers, excluding source classifiers and the inactive NULL token; no inference package was exported or measured.",
+    "Independent packaging values are logical replication scenarios; they are not additional files found on disk. Each modality occurs in four of seven nonempty routes; required-modality bundles contain 12 source instances total.",
+    "No runtime resident memory, activation memory, latency, throughput, FLOPs, energy or deployment-cost claim follows from this inventory.",
+    "Five seeds are distinct fits, not a required five-model ensemble. No teacher is a student inference dependency.",
+    "Source SHA values reuse the P1-07 verified audit; fusion SHA values were recomputed now. Global duplicate copies elsewhere on disk and last checkpoints are outside this selected-inventory scope."
+  ],
+  "field_definitions": {
+    "file_bytes": "Actual selected checkpoint logical file length, includes training state, metadata and serialization; not allocated disk bytes.",
+    "active_parameters": "Encoder embedding parameters or fusion trained parameters. Excludes unused source classifiers and inactive hard-mask NULL token. DrFuse retains auxiliary trained heads as in its model state.",
+    "active_inference_tensor_bytes": "Logical model-state tensor payload after excluding explicit unused source classifiers/NULL only; includes registered encoder buffers. This is not an exported inference file or minimum/pruned graph, and not resident memory. DrFuse auxiliary heads remain included.",
+    "stored_model_tensor_bytes": "All tensors in checkpoint model mapping, including unused heads/NULL and buffers; excludes optimizer and all non-model entries.",
+    "independent_required_modality": "Hypothetical independent packs containing only each route required encoders; 12 encoder instances, each modality appears four times. No such packs exported or found as additional files. Not required simultaneous loading."
+  }
+}

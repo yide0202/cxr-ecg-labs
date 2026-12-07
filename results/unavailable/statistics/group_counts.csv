@@ -1,0 +1,5 @@
+﻿group,n_admissions,n_patients,deaths,mortality,death_patients
+all_retrospectively_eligible,842,833,19,0.022565320665083134,19
+flagged_646_retrospectively_eligible,646,640,18,0.02786377708978328,18
+remaining_196_retrospectively_eligible,196,194,1,0.00510204081632653,1
+actual_mask_110,834,825,19,0.022781774580335732,19

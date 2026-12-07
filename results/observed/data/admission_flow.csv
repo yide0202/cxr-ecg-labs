@@ -1,0 +1,7 @@
+stage,admissions,patients,deaths
+after_all_Symile_patient_exclusion,376126,171160,7033
+documented_conservative_calendar_2011_2016,147076,88211,2521
+adult,147076,88211,2521
+outcome_and_death_time_known,147074,88210,2519
+alive_and_still_admitted_at24h,107898,68264,1960
+prior_evaluation_patients_excluded,98293,64653,1756

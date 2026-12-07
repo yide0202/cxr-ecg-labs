@@ -1,0 +1,5 @@
+﻿method,seed,fusion_checkpoints,fusion_parameters,fusion_retained_parameters,inactive_hard_NULL_parameters,retained_library_parameters,shared_encoder_parameters,total_library_parameters,fusion_weights_bytes,shared_encoder_weights_bytes,total_inference_weights_bytes,unused_encoder_classifier_heads_excluded,hard_NULL128_excluded_from_active_but_retained_in_weight_file,teacher_optimizer_excluded
+our,20260904,1,585729,585857,128,31042913,30457056,31042785,2354804,122177585,124532389,True,True,True
+separate,20260904,7,1477895,1477895,0,31934951,30457056,31934951,5932011,122177585,128109596,True,True,True
+drfuse_restored,20260904,1,772357,772357,0,31229413,30457056,31229413,3098249,122177585,125275834,True,True,True
+w2,20260904,1,370692,370692,0,30827748,30457056,30827748,1488179,122177585,123665764,True,True,True

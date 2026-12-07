@@ -1,0 +1,29 @@
+{
+  "method": "Flex-MoE (adapted)",
+  "config": {
+    "hidden_dim": 128,
+    "num_patches": 16,
+    "num_experts": 16,
+    "top_k": 4,
+    "num_routers": 1,
+    "num_layers_fus": 1,
+    "num_layers_pred": 1,
+    "num_heads": 4,
+    "dropout": 0.5,
+    "gate_loss_weight": 0.01,
+    "input_dims": {
+      "cxr": 2048,
+      "ecg": 320,
+      "labs": 128
+    },
+    "output_dim": 1
+  },
+  "official_source_sha256": {
+    "vendor/Flex-MoE/models.py": "b48603d90347c5a635bd89910f449bade169d10fc6d56fa9948f02190fe6c32a",
+    "vendor/Flex-MoE/moe_module.py": "91356e2762b86959d744ae6027ab6954ff60e535b64bce88f43de0e9e716772a",
+    "vendor/Flex-MoE/data.py": "0868fdf7ea3e89b9be696b83db51c0ec190fb58b4f8ec55421c793e68d75e510",
+    "vendor/Flex-MoE/main.py": "3bf4aee4f73bdb1b15117ad5c743bbc146b9f3ec9f30d5f93411368eaf812cfa",
+    "vendor/fastmoe/fmoe/gates/base_gate.py": "03c480999f1907b49bc1de10ac22117f6caf72a8623a6636c5011a0875b13f8f",
+    "vendor/fastmoe/fmoe/gates/noisy_gate.py": "3a175ebf7e137cb446a2240eef2228ef30e90d4abb39dde6865af8463d8673ad"
+  }
+}

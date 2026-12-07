@@ -1,0 +1,436 @@
+{
+  "status": "PASS",
+  "starting_resource": "Symile-MIMIC v1.0.0 symile_mimic_data.csv, not all MIMIC admissions",
+  "starting_admissions": 11622,
+  "starting_patients": 9573,
+  "source_splits": [
+    {
+      "split": "test",
+      "admissions": 464,
+      "patients": 461
+    },
+    {
+      "split": "train",
+      "admissions": 10000,
+      "patients": 8374
+    },
+    {
+      "split": "validation",
+      "admissions": 750,
+      "patients": 738
+    }
+  ],
+  "sequential_flow": [
+    {
+      "order": 0,
+      "stage": "Symile-MIMIC v1.0.0 paired source",
+      "entered_admissions": 11622,
+      "entered_patients": 9573,
+      "excluded_admissions": 0,
+      "patients_in_excluded_admissions": 0,
+      "patients_lost_entirely": 0,
+      "remaining_admissions": 11622,
+      "remaining_patients": 9573
+    },
+    {
+      "order": 1,
+      "stage": "Assigned to inherited canonical splits",
+      "entered_admissions": 11622,
+      "entered_patients": 9573,
+      "excluded_admissions": 408,
+      "patients_in_excluded_admissions": 381,
+      "patients_lost_entirely": 0,
+      "remaining_admissions": 11214,
+      "remaining_patients": 9573
+    },
+    {
+      "order": 2,
+      "stage": "Mortality label available and binary",
+      "entered_admissions": 11214,
+      "entered_patients": 9573,
+      "excluded_admissions": 0,
+      "patients_in_excluded_admissions": 0,
+      "patients_lost_entirely": 0,
+      "remaining_admissions": 11214,
+      "remaining_patients": 9573
+    },
+    {
+      "order": 3,
+      "stage": "Patient/admission association complete",
+      "entered_admissions": 11214,
+      "entered_patients": 9573,
+      "excluded_admissions": 0,
+      "patients_in_excluded_admissions": 0,
+      "patients_lost_entirely": 0,
+      "remaining_admissions": 11214,
+      "remaining_patients": 9573
+    },
+    {
+      "order": 4,
+      "stage": "Eligible AP/PA CXR at >24 to 72 h",
+      "entered_admissions": 11214,
+      "entered_patients": 9573,
+      "excluded_admissions": 0,
+      "patients_in_excluded_admissions": 0,
+      "patients_lost_entirely": 0,
+      "remaining_admissions": 11214,
+      "remaining_patients": 9573
+    },
+    {
+      "order": 5,
+      "stage": "ECG available at 0 to 24 h",
+      "entered_admissions": 11214,
+      "entered_patients": 9573,
+      "excluded_admissions": 4776,
+      "patients_in_excluded_admissions": 4383,
+      "patients_lost_entirely": 3733,
+      "remaining_admissions": 6438,
+      "remaining_patients": 5840
+    },
+    {
+      "order": 6,
+      "stage": "Candidate numeric Labs at 0 to 24 h",
+      "entered_admissions": 6438,
+      "entered_patients": 5840,
+      "excluded_admissions": 145,
+      "patients_in_excluded_admissions": 137,
+      "patients_lost_entirely": 123,
+      "remaining_admissions": 6293,
+      "remaining_patients": 5717
+    },
+    {
+      "order": 7,
+      "stage": "Prediction anchor before discharge",
+      "entered_admissions": 6293,
+      "entered_patients": 5717,
+      "excluded_admissions": 134,
+      "patients_in_excluded_admissions": 124,
+      "patients_lost_entirely": 102,
+      "remaining_admissions": 6159,
+      "remaining_patients": 5615
+    },
+    {
+      "order": 8,
+      "stage": "Recorded corrupt-input check",
+      "entered_admissions": 6159,
+      "entered_patients": 5615,
+      "excluded_admissions": 0,
+      "patients_in_excluded_admissions": 0,
+      "patients_lost_entirely": 0,
+      "remaining_admissions": 6159,
+      "remaining_patients": 5615
+    },
+    {
+      "order": 9,
+      "stage": "At least one qualified ECG at 0 to 24 h",
+      "entered_admissions": 6159,
+      "entered_patients": 5615,
+      "excluded_admissions": 71,
+      "patients_in_excluded_admissions": 71,
+      "patients_lost_entirely": 57,
+      "remaining_admissions": 6088,
+      "remaining_patients": 5558
+    },
+    {
+      "order": 10,
+      "stage": "At least one Labs value eligible at fixed anchor",
+      "entered_admissions": 6088,
+      "entered_patients": 5558,
+      "excluded_admissions": 3,
+      "patients_in_excluded_admissions": 3,
+      "patients_lost_entirely": 2,
+      "remaining_admissions": 6085,
+      "remaining_patients": 5556
+    }
+  ],
+  "final_splits": [
+    {
+      "split": "test",
+      "admissions": 251,
+      "patients": 249,
+      "deaths": 23
+    },
+    {
+      "split": "train",
+      "admissions": 5416,
+      "patients": 4891,
+      "deaths": 514
+    },
+    {
+      "split": "validation",
+      "admissions": 418,
+      "patients": 416,
+      "deaths": 53
+    }
+  ],
+  "ecg_qualified_reselections": 53,
+  "split_reassigned": 0,
+  "patient_overlap": 0,
+  "unassigned_source_admissions": 408,
+  "unassigned_source_patients": 381,
+  "checks": [
+    {
+      "check": "metadata_unique_admissions",
+      "pass": true
+    },
+    {
+      "check": "exclusion_unique_admissions",
+      "pass": true
+    },
+    {
+      "check": "master_unique_admissions",
+      "pass": true
+    },
+    {
+      "check": "official_unique_admissions",
+      "pass": true
+    },
+    {
+      "check": "early6159_unique_admissions",
+      "pass": true
+    },
+    {
+      "check": "quality6088_unique_admissions",
+      "pass": true
+    },
+    {
+      "check": "final6085_unique_admissions",
+      "pass": true
+    },
+    {
+      "check": "source_metadata_rows_11622",
+      "pass": true
+    },
+    {
+      "check": "metadata_exclusion_ID_sets",
+      "pass": true
+    },
+    {
+      "check": "exclusion_metadata_subject_id",
+      "pass": true
+    },
+    {
+      "check": "exclusion_metadata_hospital_expire_flag",
+      "pass": true
+    },
+    {
+      "check": "official_master_IDs",
+      "pass": true
+    },
+    {
+      "check": "official_split_inheritance",
+      "pass": true
+    },
+    {
+      "check": "official_patient_binding",
+      "pass": true
+    },
+    {
+      "check": "official_SHA256SUMS_symile_mimic_data.csv",
+      "pass": true
+    },
+    {
+      "check": "official_SHA256SUMS_train.csv",
+      "pass": true
+    },
+    {
+      "check": "official_SHA256SUMS_val.csv",
+      "pass": true
+    },
+    {
+      "check": "official_SHA256SUMS_test.csv",
+      "pass": true
+    },
+    {
+      "check": "saved_flow_stage_1",
+      "pass": true
+    },
+    {
+      "check": "saved_flow_stage_2",
+      "pass": true
+    },
+    {
+      "check": "saved_flow_stage_3",
+      "pass": true
+    },
+    {
+      "check": "saved_flow_stage_4",
+      "pass": true
+    },
+    {
+      "check": "saved_flow_stage_5",
+      "pass": true
+    },
+    {
+      "check": "saved_flow_stage_6",
+      "pass": true
+    },
+    {
+      "check": "saved_flow_stage_7",
+      "pass": true
+    },
+    {
+      "check": "saved_flow_stage_8",
+      "pass": true
+    },
+    {
+      "check": "6159_exact_saved_history",
+      "pass": true
+    },
+    {
+      "check": "saved_flow_stage_9",
+      "pass": true
+    },
+    {
+      "check": "6088_exact_saved_quality",
+      "pass": true
+    },
+    {
+      "check": "6088_included_flag",
+      "pass": true
+    },
+    {
+      "check": "quality_71_exact_log",
+      "pass": true
+    },
+    {
+      "check": "quality_53_replaced",
+      "pass": true
+    },
+    {
+      "check": "g3_3_exact_difference",
+      "pass": true
+    },
+    {
+      "check": "g3_3_final_disjoint",
+      "pass": true
+    },
+    {
+      "check": "active_pointer_hash",
+      "pass": true
+    },
+    {
+      "check": "6085_exact_final",
+      "pass": true
+    },
+    {
+      "check": "sequential_arithmetic",
+      "pass": true
+    },
+    {
+      "check": "early_subject_id_inherited",
+      "pass": true
+    },
+    {
+      "check": "early_split_inherited",
+      "pass": true
+    },
+    {
+      "check": "early_hospital_expire_flag_inherited",
+      "pass": true
+    },
+    {
+      "check": "early_patients_single_split",
+      "pass": true
+    },
+    {
+      "check": "quality_subject_id_inherited",
+      "pass": true
+    },
+    {
+      "check": "quality_split_inherited",
+      "pass": true
+    },
+    {
+      "check": "quality_hospital_expire_flag_inherited",
+      "pass": true
+    },
+    {
+      "check": "quality_patients_single_split",
+      "pass": true
+    },
+    {
+      "check": "final_subject_id_inherited",
+      "pass": true
+    },
+    {
+      "check": "final_split_inherited",
+      "pass": true
+    },
+    {
+      "check": "final_hospital_expire_flag_inherited",
+      "pass": true
+    },
+    {
+      "check": "final_patients_single_split",
+      "pass": true
+    },
+    {
+      "check": "final_train_validation_no_patient_overlap",
+      "pass": true
+    },
+    {
+      "check": "final_train_test_no_patient_overlap",
+      "pass": true
+    },
+    {
+      "check": "final_validation_test_no_patient_overlap",
+      "pass": true
+    },
+    {
+      "check": "mainline_train_source_hash",
+      "pass": true
+    },
+    {
+      "check": "mainline_validation_source_hash",
+      "pass": true
+    },
+    {
+      "check": "mainline_test_source_hash",
+      "pass": true
+    },
+    {
+      "check": "ecg_window_missing_agrees_index",
+      "pass": true
+    },
+    {
+      "check": "cxr_window_missing_agrees_index",
+      "pass": true
+    },
+    {
+      "check": "labs_window_missing_agrees_index",
+      "pass": true
+    },
+    {
+      "check": "CXR_window_and_view",
+      "pass": true
+    },
+    {
+      "check": "ECG_window_file_pairs",
+      "pass": true
+    },
+    {
+      "check": "unassigned_only_prior_split_patients",
+      "pass": true
+    }
+  ],
+  "raw_sources_unchanged": true,
+  "evidence_limits": [
+    "The reconstructable starting universe is the released Symile-MIMIC paired metadata; upstream whole-MIMIC-to-Symile attrition counts are not present in these frozen local audit files. No subtraction from a different MIMIC universe is used.",
+    "Historical internal/test development access is unchanged; this audit cannot restore an untouched holdout.",
+    "Saved corrupt_input flag was initialized False; zero in that bookkeeping column is not by itself an independent all-file integrity audit. CXR/ECG availability and later signal-quality evidence are reported separately."
+  ],
+  "official_source": {
+    "published": "2025-01-28",
+    "doi": "10.13026/3vvj-s428",
+    "web_verified": true
+  },
+  "code_locations": {
+    "source_split": "src/data/_build_split_audits_core.py:22-33,210-248; official code/create_dataset_splits.py:107-122",
+    "labels": "src/data/build_split_audits.py:20-27",
+    "sequential_flags": "src/data/build_temporal_cohort.py:426-513",
+    "CXR_ECG_windows": "src/data/build_temporal_cohort.py:235-281",
+    "quality_revision": "src/data/commit_ecg_revision.py:25-50,79-94",
+    "g3_labs_revision": "src/data/repair_g3_labs.py; 05_configs/labs_data_revision.json"
+  }
+}

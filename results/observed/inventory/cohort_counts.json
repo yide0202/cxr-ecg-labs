@@ -1,0 +1,40 @@
+{
+  "status": "ADMISSION_BASE_LOCKED",
+  "original_admissions": 431231,
+  "protected_patient_admissions_excluded_before_outcome_interpretation": 55105,
+  "protected_unique_patients": 9573,
+  "previous_evaluation_unique_patients": 4055,
+  "base_eligible_including_history": {
+    "admissions": 107898,
+    "patients": 68264,
+    "deaths": 1960
+  },
+  "historical_overlap": {
+    "admissions": 9605,
+    "patients": 3611,
+    "deaths": 204
+  },
+  "new_base": {
+    "admissions": 98293,
+    "patients": 64653,
+    "deaths": 1756
+  },
+  "roles": {
+    "evaluation": {
+      "admissions": 78522,
+      "patients": 51723,
+      "deaths": 1395
+    },
+    "reserved_calibration": {
+      "admissions": 19771,
+      "patients": 12930,
+      "deaths": 361
+    }
+  },
+  "source_patients_metadata_semantics": "age uses anchor_age + shifted admission year - anchor_year; age>89 topcoded; calendar range must lie entirely2011-2016",
+  "CXR_collection_scope": "ED-selected patient source; absent records do not prove hospital did not perform examination",
+  "no_modality_presence_filter": true,
+  "no_model_inference_or_metric_access": true,
+  "internal251_artifacts_read": false,
+  "files": {}
+}

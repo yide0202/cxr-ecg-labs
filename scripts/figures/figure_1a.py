@@ -1,0 +1,27 @@
+from common import *
+source=R/'results/observed/inventory/cohort_counts.json';q=json.loads(source.read_text())
+descsrc=R/'results/case_mix/statistics/group_counts.csv';d=pd.read_csv(descsrc,dtype={'group':str}).set_index('group')
+masksrc=R/'results/observed/data/actual_mask_counts.csv';m=pd.read_csv(masksrc,dtype={'mask':str});m['mask']=m['mask'].str.zfill(3)
+n=lambda v:f'{int(v):,}'
+cal=q['roles']['reserved_calibration'];ev=q['roles']['evaluation'];base=q['base_eligible_including_history'];new=q['new_base']
+caln=m.loc[(m.scope=='reserved_calibration')&(m['mask']!='000'),'admissions'].sum();evn=m.loc[(m.scope=='evaluation')&(m['mask']!='000'),'admissions'].sum()
+assert int(caln)==16448 and int(evn)==65331
+orig=R/'assets/Figure_1a.pdf';w=float(PdfReader(orig).pages[0].mediabox.width)
+fig,ax=panel_canvas(w,570)
+ax.text(55,24,'Fixed-24 h evaluation and descriptive case mix',fontweight='bold',fontsize=23,color=BLUE,va='center')
+box(ax,55,60,440,70,'MIMIC admissions with linkable source records\n'+n(q['original_admissions'])+' admissions',size=18)
+box(ax,590,60,440,70,'Exclude original Symile patients\n'+n(q['original_admissions']-q['protected_patient_admissions_excluded_before_outcome_interpretation'])+' admissions',size=18)
+arrow(ax,[(495,95),(590,95)])
+box(ax,180,175,730,85,'2011–2016 joint coverage; adults; known outcome and required death time\nAlive and hospitalized at 24 h\n'+n(base['admissions'])+' admissions from '+n(base['patients'])+' patients',size=17)
+arrow(ax,[(810,130),(810,153),(545,153),(545,175)])
+box(ax,55,310,400,104,'Descriptive case-mix analysis\nRetain eligible historical patients\n'+n(d.loc['111','admissions'])+' complete; '+n(d.loc['non111_nonempty','admissions'])+' nonempty incomplete\n'+n(d.loc['000','admissions'])+' all-empty',color=TEAL,size=17)
+box(ax,515,310,515,104,'New-patient prediction and calibration\nExclude all admissions of historical evaluation patients\n'+n(new['admissions'])+' admissions from '+n(new['patients'])+' patients',color=PURPLE,size=17)
+arrow(ax,[(545,260),(545,285),(255,285),(255,310)],TEAL)
+arrow(ax,[(545,260),(545,285),(772.5,285),(772.5,310)],PURPLE)
+box(ax,515,460,247,75,'Reserved calibration\n'+n(cal['admissions'])+' admissions\n'+n(caln)+' with nonempty inputs',color=PURPLE,size=16)
+box(ax,783,460,247,75,'Evaluation\n'+n(ev['admissions'])+' admissions\n'+n(evn)+' with nonempty inputs',color=PURPLE,size=16)
+arrow(ax,[(772.5,414),(772.5,438),(638.5,438),(638.5,460)],PURPLE)
+arrow(ax,[(772.5,414),(772.5,438),(906.5,438),(906.5,460)],PURPLE)
+ax.text(55,525,'000 retained for coverage;\nno model prediction',fontsize=17,color='#4A5660',ha='left',va='center',linespacing=1.2)
+panel=F/'cohort_panel.pdf';fig.savefig(panel);fig.savefig(F/'cohort_panel.svg');plt.close(fig)
+compose_vertical(orig,panel,S/'Figure_1a.pdf');render('Figure_1a')
